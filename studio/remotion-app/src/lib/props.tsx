@@ -15,14 +15,13 @@ export const Finish: React.FC<{tint?: string; tintOpacity?: number; vignette?: n
   const oy = (f * 71) % 1024;
   return (
     <>
-      <AbsoluteFill style={{background: tint, opacity: tintOpacity, mixBlendMode: 'soft-light'}} />
+      <AbsoluteFill style={{background: tint, opacity: tintOpacity * 0.55}} />
       <AbsoluteFill
         style={{
           backgroundImage: `url(${staticFile('grain.png')})`,
           backgroundSize: '1024px 1024px',
           backgroundPosition: `${ox}px ${oy}px`,
-          opacity: 0.09,
-          mixBlendMode: 'overlay',
+          opacity: 0.05,
         }}
       />
       <AbsoluteFill

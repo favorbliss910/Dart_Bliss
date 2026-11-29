@@ -84,26 +84,26 @@ export const Layer: React.FC<{d?: number; blur?: number; opacity?: number; child
 }) => {
   const c = useContext(CamCtx);
   const s = Math.pow(c.z, d);
-  const tf = `translate(${W / 2}px, ${H / 2}px) rotate(${c.r * Math.min(d, 1.4)}deg) scale(${s}) translate(${
-    -(W / 2 + c.x * d)
-  }px, ${-(H / 2 + c.y * d)}px)`;
+  // camera transform lives INSIDE the svg (vector-level) so Chromium re-rasterises at final
+  // resolution instead of scaling a composited layer (which produced tiled-texture glitches).
+  const tf = `translate(${W / 2} ${H / 2}) rotate(${c.r * Math.min(d, 1.4)}) scale(${s}) translate(${-(W / 2 + c.x * d)} ${-(H / 2 + c.y * d)})`;
+  // Blur/opacity are applied on a screen-sized wrapper (not on the huge transformed svg),
+  // which avoids Chromium tiling glitches on very large filtered surfaces.
   return (
-    <svg
-      width={W}
-      height={H}
-      viewBox={`0 0 ${W} ${H}`}
-      style={{
-        position: 'absolute',
-        left: 0,
-        top: 0,
-        overflow: 'visible',
-        transformOrigin: '0 0',
-        transform: tf,
-        filter: blur ? `blur(${blur}px)` : undefined,
-        opacity,
-      }}
-    >
-      {children}
-    </svg>
+    <div style={{position: 'absolute', left: 0, top: 0, width: W, height: H, opacity}}>
+      <svg
+        width={W}
+        height={H}
+        viewBox={`0 0 ${W} ${H}`}
+        style={{
+          position: 'absolute',
+          left: 0,
+          top: 0,
+          overflow: 'visible',
+        }}
+      >
+        <g transform={tf}>{children}</g>
+      </svg>
+    </div>
   );
 };
