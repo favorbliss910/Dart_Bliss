@@ -1,0 +1,128 @@
+[
+ {
+  "id": "hook",
+  "text": "An engineer drilled a hole through an airplane window on purpose and got laughed out of the room.",
+  "start": 0.0,
+  "end": 4.53
+ },
+ {
+  "id": "altitude",
+  "text": "It all started with a scary problem, jets fly 7 miles up, where the air is too thin to breathe,",
+  "start": 4.53,
+  "end": 9.95
+ },
+ {
+  "id": "balloon",
+  "text": "so the cabin is pumped full of air, like a giant balloon and that air never stops pushing outward. On every wall, including every window, one cracked window up there and everything goes wrong.",
+  "start": 9.95,
+  "end": 20.73
+ },
+ {
+  "id": "drill",
+  "text": "So the engineer gets the job of designing one and he does what any sane person would do, he grabs a drill.",
+  "start": 20.73,
+  "end": 26.3
+ },
+ {
+  "id": "layers",
+  "text": "A plane window has three layers, a thick outside pane, a middle pane, and a thin inside one you can touch.",
+  "start": 26.3,
+  "end": 30.89
+ },
+ {
+  "id": "hole",
+  "text": "In the middle one, he drills a hole the size of a pencil tip, then he smiles at it like it's his newborn baby.",
+  "start": 30.89,
+  "end": 34.78
+ },
+ {
+  "id": "breathe",
+  "text": "When they ask why, he says it needs to breathe. Strangely, even in the freezer test room, his window never fogs. Nobody notices.",
+  "start": 34.78,
+  "end": 44.55
+ },
+ {
+  "id": "boss",
+  "text": "The boss walks in, looks at it, and goes, is that a window or a salt shaker? The whole room cracks up, the engineer just nods.",
+  "start": 44.55,
+  "end": 49.75
+ },
+ {
+  "id": "joke",
+  "text": "He keeps glancing at the thick outside pane, the one nobody ever talks about. By the end of the week, it's the joke of the factory, a mechanic draws a little face around the hole.",
+  "start": 49.75,
+  "end": 59.03
+ },
+ {
+  "id": "pilots",
+  "text": "Test pilots refuse to sit near it. Other teams are building fat, solid windows and calling them the real ones. Then the test report lands and it's worse, air is leaking through the hole, slowly, but it's leaking.",
+  "start": 59.03,
+  "end": 70.01
+ },
+ {
+  "id": "wait",
+  "text": "Wait, what? Who builds a leak into a plane on purpose? But that's not the strange part, the air isn't escaping outside, it only slips into the thin gap behind the middle pane, and he's smiling like that's the plan.",
+  "start": 70.01,
+  "end": 81.65
+ },
+ {
+  "id": "praise",
+  "text": "By the end of the month, they've had enough, meanwhile, the fat windows are getting all the praise. Maybe next he'll cut a door in the floor, says the boss, and everyone laughs harder than ever.",
+  "start": 81.65,
+  "end": 90.68
+ },
+ {
+  "id": "cupholders",
+  "text": "The engineer gets moved to cupholders, his window ends up in a corner, still wearing its silly little hole.",
+  "start": 90.68,
+  "end": 96.06
+ },
+ {
+  "id": "test",
+  "text": "Then one night, the crew tests every window at double, the pressure of a real flight, the pressure climbs higher, higher, still, a white crack races across the outer pane. Nobody breathes.",
+  "start": 96.06,
+  "end": 106.62
+ },
+ {
+  "id": "holds",
+  "text": "The needle holds, the air stays in, the middle pane doesn't even flinch. Nobody's laughing anymore?",
+  "start": 106.62,
+  "end": 110.86
+ },
+ {
+  "id": "equal",
+  "text": "You see, that tiny hole lets cabin air flow into the gap, so the middle pane gets pushed equally from both sides. Equal push, no strain.",
+  "start": 110.86,
+  "end": 120.22
+ },
+ {
+  "id": "spare",
+  "text": "That leaves the thick outer pane carrying the whole load, while the middle pane sits there like a brand new spare.",
+  "start": 120.22,
+  "end": 124.53
+ },
+ {
+  "id": "fog",
+  "text": "The hole also lets moisture escape, which is why your window doesn't fog.",
+  "start": 124.53,
+  "end": 128.31
+ },
+ {
+  "id": "kids",
+  "text": "Think of two kids pushing on a door with the same strength. The door doesn't move in real life,",
+  "start": 128.31,
+  "end": 133.24
+ },
+ {
+  "id": "bleed",
+  "text": "it's called a bleed hole, and it's about two feet from your face on your next flight.",
+  "start": 133.24,
+  "end": 137.37
+ },
+ {
+  "id": "end",
+  "text": "Everyone said he'd weaken the window, he'd actually built its backup. Turns out, the safest window on the plane is the one with the hole.",
+  "start": 137.37,
+  "end": 144.74
+ }
+]

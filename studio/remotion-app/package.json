@@ -1,0 +1,25 @@
+{
+  "name": "remotion-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render src/index.ts Main out/video.mp4 --codec=h264 --width=2560 --height=1440 --fps=60 --browser-executable=/opt/pw-browsers/chromium"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.547",
+    "@remotion/lottie": "^4.0.547",
+    "@remotion/media-utils": "^4.0.547",
+    "@remotion/motion-blur": "^4.0.547",
+    "@remotion/noise": "^4.0.547",
+    "@remotion/paths": "^4.0.547",
+    "@remotion/renderer": "^4.0.547",
+    "@remotion/shapes": "^4.0.547",
+    "@remotion/transitions": "^4.0.547",
+    "@types/react": "^19.3.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.547",
+    "typescript": "^7.0.2"
+  }
+}
