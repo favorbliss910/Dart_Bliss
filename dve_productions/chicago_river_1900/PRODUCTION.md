@@ -1,6 +1,6 @@
 # Chicago river reversal | 1900
 
-**Dynamic Visual Engine production package** · style `DVE-INK-01` · story prefix `CHI` · 27 scenes · 30 assets · narration ≈ 450 words (voiceover: 131.0 s, Chatterbox expressive; `05_ANIMATION/voiceover/`).
+**Dynamic Visual Engine production package** · style `DVE-INK-01` · story prefix `CHI` · 27 scenes · 32 assets · narration ≈ 450 words (voiceover: 131.0 s, Chatterbox expressive; `05_ANIMATION/voiceover/`).
 
 > Generated from `source.yaml` by `../build.py`. Edit the YAML, then rebuild; do not hand-edit this file.
 
@@ -97,6 +97,8 @@ Status for every asset: **PROPOSED / v01**. Generate it, review it against secti
 | LOC-206 | location | Courtroom, c. 1900 | Marble columns; tall bench in dark wood; red drapes; a long counsel table at front; high windows with dusty light shafts. | - | `CHI_LOC206_PLATE_v01.png` | CHI-S16 |
 | LOC-207 | location | Canal control gate at dawn, January 1900 | Massive timber-and-iron sluice gate across the channel; a large iron hand-wheel on a walkway at left; snow on banks; thin ice at edges; pale pink-blue dawn sky. | - | `CHI_LOC207_PLATE_v01.png` | CHI-S19, CHI-S20 |
 | LOC-208 | location | Present-day canal with electric barrier | Straight concrete-walled modern canal; small grey equipment buildings on one bank; a line of low steel posts and cables across the channel; clean blue water; green trees; bright daylight. | - | `CHI_LOC208_PLATE_v01.png` | CHI-S25, CHI-S26, CHI-S27 |
+| PROP-208 | prop | Pancake-flat city (visual gag for S10) | Miniature 1890s Chicago (brick blocks, grain elevators, river, tiny bridges) sitting dead level on a giant golden pancake on a white plate, butter pat, low side view. | - | `CHI_PROP208_PLATE_v01.png` | CHI-S10 |
+| DIAG-203 | diagram | Route map - Chicago to St. Louis (S14) | Parchment map of Illinois; Lake Michigan top right; one river line from Chicago southwest to the Mississippi on the western border; brick-city icons at Chicago and St. Louis; no labels. | - | `CHI_DIAG203_DIAG_v01.png` | CHI-S14 |
 | PROP-201 | prop | Engineering plan (rolled and unrolled) | Cream paper with blue-ink map lines: a lake on the right, a long straight canal line heading left; paper curls at the ends; no words. | - | `CHI_PROP201_FRONT_v01.png` | CHI-S05, CHI-S06 |
 | PROP-203 | prop | 1890s newspaper (blank) | Folded broadsheet; masthead area and columns left blank grey bars; one large blank framed panel for a cartoon. | - | `CHI_PROP203_FRONT_v01.png` | CHI-S13, CHI-S17 |
 | PROP-204 | prop | Glass of murky water / glass of clean water | Simple cylindrical period glass tumbler; two variants: cloudy olive-brown water with floating specks, and clear blue-tinted water with a highlight. | - | `CHI_PROP204_FRONT_v01.png` | CHI-S03, CHI-S21 |
@@ -240,6 +242,18 @@ Illustrate a canal control gate near Chicago at dawn in January 1900: a massive 
 
 ```text
 Illustrate a present-day straight industrial canal in Illinois: smooth concrete walls, clean blue-green water, a row of small grey equipment buildings on the right bank, a line of low steel posts with cables crossing the channel just below the surface, a barge far in the distance, green trees and bright daylight. No readable signs. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
+```
+
+#### PROP-208 · Pancake-flat city (visual gag for S10)
+
+```text
+A playful visual metaphor: a miniature 1890s Chicago with red-brick buildings, grain elevators, a little river and tiny iron bridges sitting perfectly level on top of an enormous flat golden pancake on a white plate, a pat of butter on one edge, seen from a low side angle so the flatness reads clearly, soft warm background. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
+```
+
+#### DIAG-203 · Route map - Chicago to St. Louis (S14)
+
+```text
+A simple illustrated parchment-style map of the state of Illinois and its neighbours: blue Lake Michigan at the top right, a single blue river line running from the Chicago area southwest across the state to join a wide Mississippi River on the western border, small brick-city icons at Chicago and at St. Louis. No labels, letters or numbers. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
 #### PROP-201 · Engineering plan (rolled and unrolled)
@@ -473,7 +487,7 @@ Close-up portrait of a tall lean engineer with an elongated rounded head, neat c
 
 - **Composition:** Miniature 1890s Chicago skyline sitting on top of a giant golden pancake on a plate; level horizon.
 - **Lighting:** Bright, cheerful.
-- **Attach:** none
+- **Attach:** `CHI_PROP208_PLATE_v01.png`
 - **Layers (far → near):** soft gradient bg → pancake plate → mini city → butter → editor spirit-level overlay
 
 ```text
@@ -525,7 +539,7 @@ A fan of 1890s cream newspapers with blank grey column bars, the top paper showi
 
 - **Composition:** Simple illustrated map of Illinois with river lines; a line travels from Chicago down to St. Louis.
 - **Lighting:** Flat map light, parchment.
-- **Attach:** none
+- **Attach:** `CHI_DIAG203_DIAG_v01.png`
 - **Layers (far → near):** parchment map → river lines → travelling murky line → city icons → editor labels
 
 ```text

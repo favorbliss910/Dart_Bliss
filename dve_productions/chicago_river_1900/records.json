@@ -302,6 +302,36 @@
       "prompt": "Illustrate a present-day straight industrial canal in Illinois: smooth concrete walls, clean blue-green water, a row of small grey equipment buildings on the right bank, a line of low steel posts with cables crossing the channel just below the surface, a barge far in the distance, green trees and bright daylight. No readable signs. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
+      "asset_id": "PROP-208",
+      "category": "prop",
+      "role": "Pancake-flat city (visual gag for S10)",
+      "description": "",
+      "identity_lock": "Miniature 1890s Chicago (brick blocks, grain elevators, river, tiny bridges) sitting dead level on a giant golden pancake on a white plate, butter pat, low side view.",
+      "wardrobe_lock": null,
+      "reference": "CHI_PROP208_PLATE_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "CHI-S10"
+      ],
+      "prompt": "A playful visual metaphor: a miniature 1890s Chicago with red-brick buildings, grain elevators, a little river and tiny iron bridges sitting perfectly level on top of an enormous flat golden pancake on a white plate, a pat of butter on one edge, seen from a low side angle so the flatness reads clearly, soft warm background. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "DIAG-203",
+      "category": "diagram",
+      "role": "Route map - Chicago to St. Louis (S14)",
+      "description": "",
+      "identity_lock": "Parchment map of Illinois; Lake Michigan top right; one river line from Chicago southwest to the Mississippi on the western border; brick-city icons at Chicago and St. Louis; no labels.",
+      "wardrobe_lock": null,
+      "reference": "CHI_DIAG203_DIAG_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "CHI-S14"
+      ],
+      "prompt": "A simple illustrated parchment-style map of the state of Illinois and its neighbours: blue Lake Michigan at the top right, a single blue river line running from the Chicago area southwest across the state to join a wide Mississippi River on the western border, small brick-city icons at Chicago and at St. Louis. No labels, letters or numbers. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
       "asset_id": "PROP-201",
       "category": "prop",
       "role": "Engineering plan (rolled and unrolled)",
@@ -342,7 +372,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_PROP204_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "SKIPPED - not needed: CHAR-208's approved image already holds the glass",
       "used_in": [
         "CHI-S03",
         "CHI-S21"
@@ -392,7 +422,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_PROP207_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "SKIPPED - not needed: the diggers' approved images already carry their tools",
       "used_in": [
         "CHI-S12",
         "CHI-S18"
@@ -469,7 +499,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_FX201_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "SKIPPED - not needed: the renderer draws the flow streaks",
       "used_in": [
         "CHI-S01",
         "CHI-S02",
@@ -848,12 +878,16 @@
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
       "location_id": null,
       "character_ids": [],
-      "prop_ids": [],
+      "prop_ids": [
+        "PROP-208"
+      ],
       "visual_goal": "Pancake-flat city gag.",
       "composition": "Miniature 1890s Chicago skyline sitting on top of a giant golden pancake on a plate; level horizon.",
       "lighting": "Bright, cheerful.",
       "image_prompt": "A playful visual metaphor: a miniature 1890s Chicago with brick buildings, grain elevators, a river and tiny bridges sitting perfectly level on top of an enormous flat golden pancake on a white plate, a pat of butter like a hill-less landmark, viewed from a low side angle so the flatness reads clearly. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
-      "references_to_attach": [],
+      "references_to_attach": [
+        "CHI_PROP208_PLATE_v01.png"
+      ],
       "animation_action": "Pancake plate slides in; butter pat melts slightly; a spirit-level bubble overlay centres.",
       "camera_motion": "Low orbit around the plate (yaw -12 → 10) with pitch near 0 to stress flatness.",
       "layers": [
@@ -997,12 +1031,16 @@
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
       "location_id": null,
       "character_ids": [],
-      "prop_ids": [],
+      "prop_ids": [
+        "DIAG-203"
+      ],
       "visual_goal": "Route: Chicago → canal → Illinois River → Mississippi → St. Louis.",
       "composition": "Simple illustrated map of Illinois with river lines; a line travels from Chicago down to St. Louis.",
       "lighting": "Flat map light, parchment.",
       "image_prompt": "A simple illustrated parchment-style map of the state of Illinois and its neighbours, with a blue Lake Michigan at the top right, a blue river line running from the Chicago area southwest across the state to join a wide Mississippi River on the western border, and a small brick city icon where St. Louis sits. No labels or text. Verify outlines against a real map before use. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
-      "references_to_attach": [],
+      "references_to_attach": [
+        "CHI_DIAG203_DIAG_v01.png"
+      ],
       "animation_action": "A murky-brown line draws from Chicago down the river path to St. Louis (PathMeasure, 1.5 s); St. Louis icon pops.",
       "camera_motion": "Camera tilts and tracks along the path (target follows line head), roll 0.",
       "layers": [

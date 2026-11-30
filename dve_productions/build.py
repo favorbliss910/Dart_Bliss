@@ -336,8 +336,13 @@ def write_generation_sheet(folder, story, asset_records):
          "Every prompt asks for a vertical image. If Gemini returns a square one, add \"Make it a tall vertical 9:16 "
          "image\" as a follow-up. A solid key-colour background on characters and props is intentional: it gets "
          "removed later.\n"]
-    n = 0
     done = {p.name for p in ref_dir.glob("*.png")}
+    todo = [a for a in asset_records if a["reference"] not in done and not a["status"].startswith("SKIPPED")]
+    if todo:
+        L.append(f"## Still needed ({len(todo)})\n")
+        L += [f"- `{a['reference']}`: {a['role']} (scenes {', '.join(x.split('-')[1] for x in a['used_in'])})" for a in todo]
+        L.append("")
+    n = 0
     for title, cats in GEN_ORDER:
         group = [a for a in asset_records if a["category"] in cats]
         if not group:

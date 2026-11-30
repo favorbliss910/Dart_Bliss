@@ -12,6 +12,19 @@
 
 Every prompt asks for a vertical image. If Gemini returns a square one, add "Make it a tall vertical 9:16 image" as a follow-up. A solid key-colour background on characters and props is intentional: it gets removed later.
 
+## Still needed (10)
+
+- `CHI_CHAR201_FRONT_v01.png`: Chief engineer (fictional stand-in) (scenes S05, S06, S07, S09, S19, S23)
+- `CHI_CHAR202_FRONT_v01.png`: Sarcastic alderman (scenes S05, S07, S08)
+- `CHI_CHAR205_FRONT_v01.png`: St. Louis citizen (outraged, and the tiny man with the cup) (scenes S15, S17)
+- `CHI_LOC207_PLATE_v01.png`: Canal control gate at dawn, January 1900 (scenes S19, S20)
+- `CHI_PROP208_PLATE_v01.png`: Pancake-flat city (visual gag for S10) (scenes S10)
+- `CHI_DIAG203_DIAG_v01.png`: Route map - Chicago to St. Louis (S14) (scenes S14)
+- `CHI_PROP203_FRONT_v01.png`: 1890s newspaper (blank) (scenes S13, S17)
+- `CHI_PROP205_FRONT_v01.png`: Court order papers (scenes S16, S18, S19)
+- `CHI_PROP206_FRONT_v01.png`: The stick / twig (recurring) (scenes S01, S11, S20)
+- `CHI_CART201_FRONT_v01.png`: Newspaper cartoon - man pushing a river uphill with a broom (scenes S13)
+
 ## 1. Characters
 
 ### 1. [ ] CHAR-201 · Chief engineer (fictional stand-in)
@@ -223,7 +236,17 @@ Generate an image: Illustrate a present-day straight industrial canal in Illinoi
 
 ## 4. Props
 
-### 19. [x] PROP-201 · Engineering plan (rolled and unrolled)
+### 19. [ ] PROP-208 · Pancake-flat city (visual gag for S10)
+
+- **Save as:** `CHI_PROP208_PLATE_v01.png`
+- **Must match:** Miniature 1890s Chicago (brick blocks, grain elevators, river, tiny bridges) sitting dead level on a giant golden pancake on a white plate, butter pat, low side view.
+- **Used in:** CHI-S10
+
+```text
+Generate an image: A playful visual metaphor: a miniature 1890s Chicago with red-brick buildings, grain elevators, a little river and tiny iron bridges sitting perfectly level on top of an enormous flat golden pancake on a white plate, a pat of butter on one edge, seen from a low side angle so the flatness reads clearly, soft warm background. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
+```
+
+### 20. [x] PROP-201 · Engineering plan (rolled and unrolled)
 
 - **Save as:** `CHI_PROP201_FRONT_v01.png`
 - **Status:** APPROVED / v01
@@ -234,7 +257,7 @@ Generate an image: Illustrate a present-day straight industrial canal in Illinoi
 Generate an image: A large period engineering plan on cream paper, shown half unrolled with curled ends, blue-ink line drawing of a lake shoreline on the right and a long straight canal line heading left across a simple map, a few survey marks, no words or numbers. Three-quarter top view. Key colour background: solid leaf green. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 20. [ ] PROP-203 · 1890s newspaper (blank)
+### 21. [ ] PROP-203 · 1890s newspaper (blank)
 
 - **Save as:** `CHI_PROP203_FRONT_v01.png`
 - **Must match:** Folded broadsheet; masthead area and columns left blank grey bars; one large blank framed panel for a cartoon.
@@ -244,9 +267,10 @@ Generate an image: A large period engineering plan on cream paper, shown half un
 Generate an image: A folded 1890s broadsheet newspaper seen from the front, cream newsprint, the masthead and columns indicated only by blank grey bars, one large empty framed rectangle on the front page reserved for a cartoon. Slightly crumpled edges. No letters at all. Key colour background: solid cobalt blue. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 21. [ ] PROP-204 · Glass of murky water / glass of clean water
+### 22. [ ] PROP-204 · Glass of murky water / glass of clean water
 
 - **Save as:** `CHI_PROP204_FRONT_v01.png`
+- **Status:** SKIPPED - not needed: CHAR-208's approved image already holds the glass
 - **Must match:** Simple cylindrical period glass tumbler; two variants: cloudy olive-brown water with floating specks, and clear blue-tinted water with a highlight.
 - **Used in:** CHI-S03, CHI-S21
 
@@ -254,7 +278,7 @@ Generate an image: A folded 1890s broadsheet newspaper seen from the front, crea
 Generate an image: Two simple cylindrical glass drinking tumblers side by side: the left filled with cloudy olive-brown water with a few floating specks, the right filled with clear water with a cool blue tint and a crisp highlight. Same glass design, three-quarter view. Key colour background: solid sun yellow. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 22. [ ] PROP-205 · Court order papers
+### 23. [ ] PROP-205 · Court order papers
 
 - **Save as:** `CHI_PROP205_FRONT_v01.png`
 - **Must match:** A short stack of cream legal papers tied with red ribbon; a blank red wax seal; no text.
@@ -264,7 +288,7 @@ Generate an image: Two simple cylindrical glass drinking tumblers side by side: 
 Generate an image: A short stack of cream legal documents tied with a red ribbon and a blank red wax seal, corners slightly fluttering as if carried in a hurry. No text, only blank lines. Key colour background: solid leaf green. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 23. [ ] PROP-206 · The stick / twig (recurring)
+### 24. [ ] PROP-206 · The stick / twig (recurring)
 
 - **Save as:** `CHI_PROP206_FRONT_v01.png`
 - **Must match:** Short forked brown twig with one small green leaf; optional two tiny dot eyes for close-ups; floats flat.
@@ -274,9 +298,10 @@ Generate an image: A short stack of cream legal documents tied with a red ribbon
 Generate an image: A short forked brown twig with one small bright green leaf at its tip, floating flat, with two tiny black dot eyes near the thick end giving it a bored, thoughtful look. Simple, charming, readable at small size. Top-down three- quarter view. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 24. [ ] PROP-207 · Shovels, picks and wheelbarrow set
+### 25. [ ] PROP-207 · Shovels, picks and wheelbarrow set
 
 - **Save as:** `CHI_PROP207_FRONT_v01.png`
+- **Status:** SKIPPED - not needed: the diggers' approved images already carry their tools
 - **Must match:** Period steel shovel, pickaxe, wooden wheelbarrow with iron wheel; worn wood handles.
 - **Used in:** CHI-S12, CHI-S18
 
@@ -286,7 +311,7 @@ Generate an image: A set of 1890s digging tools arranged with space between them
 
 ## 5. In-world cartoons
 
-### 25. [ ] CART-201 · Newspaper cartoon - man pushing a river uphill with a broom
+### 26. [ ] CART-201 · Newspaper cartoon - man pushing a river uphill with a broom
 
 - **Save as:** `CHI_CART201_FRONT_v01.png`
 - **Must match:** Cream newsprint panel; a tiny man in a bowler hat sweeping a wavy ribbon of river up a steep hill; exaggerated effort lines.
@@ -296,7 +321,7 @@ Generate an image: A set of 1890s digging tools arranged with space between them
 Generate an image: A single original editorial cartoon panel in the same studio style but restricted to near-black ink and cream newsprint with light grey tone: a small determined man in a bowler hat pushing a long wavy ribbon of river up a steep hill using a household broom, sweat drops and effort lines, the river spilling back over the broom. Simple rectangular frame, no caption, no lettering. Vertical 4:5 panel. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 26. [x] CART-202 · Newspaper cartoon - giant faucet over tiny St. Louis man
+### 27. [x] CART-202 · Newspaper cartoon - giant faucet over tiny St. Louis man
 
 - **Save as:** `CHI_CART202_FRONT_v01.png`
 - **Status:** APPROVED / v01 (used as-is; known quirk: the tin cup has a face)
@@ -309,7 +334,17 @@ Generate an image: A single original editorial cartoon panel restricted to near-
 
 ## 6. Diagrams
 
-### 27. [x] DIAG-201 · Gravity cross-section - lake, divide, canal, Mississippi
+### 28. [ ] DIAG-203 · Route map - Chicago to St. Louis (S14)
+
+- **Save as:** `CHI_DIAG203_DIAG_v01.png`
+- **Must match:** Parchment map of Illinois; Lake Michigan top right; one river line from Chicago southwest to the Mississippi on the western border; brick-city icons at Chicago and St. Louis; no labels.
+- **Used in:** CHI-S14
+
+```text
+Generate an image: A simple illustrated parchment-style map of the state of Illinois and its neighbours: blue Lake Michigan at the top right, a single blue river line running from the Chicago area southwest across the state to join a wide Mississippi River on the western border, small brick-city icons at Chicago and at St. Louis. No labels, letters or numbers. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
+```
+
+### 29. [x] DIAG-201 · Gravity cross-section - lake, divide, canal, Mississippi
 
 - **Save as:** `CHI_DIAG201_DIAG_v01.png`
 - **Status:** APPROVED / v01 (used as-is; known quirk: the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Used for both S22 and S23)
@@ -320,7 +355,7 @@ Generate an image: A single original editorial cartoon panel restricted to near-
 Generate an image: Educational 2D side cross-section diagram: on the right a blue lake, in the middle a very small low bump of brown earth representing a continental divide, a canal cut straight through the bump with its bed lower than the lake surface so blue water fills it, and on the left a long gentle downward slope of land carrying a blue river away toward the left edge. Clean layered earth bands, simple sky. Exaggerate nothing but the shape clarity. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 28. [x] DIAG-202 · Bathtub drain analogy
+### 30. [x] DIAG-202 · Bathtub drain analogy
 
 - **Save as:** `CHI_DIAG202_DIAG_v01.png`
 - **Status:** APPROVED / v01
@@ -333,9 +368,10 @@ Generate an image: Educational cartoon cutaway of a white clawfoot bathtub seen 
 
 ## 7. Effects
 
-### 29. [ ] FX-201 · Water flow streaks and ripples
+### 31. [ ] FX-201 · Water flow streaks and ripples
 
 - **Save as:** `CHI_FX201_FRONT_v01.png`
+- **Status:** SKIPPED - not needed: the renderer draws the flow streaks
 - **Must match:** Graphic white-and-light-blue flow streaks and concentric ripples, isolated.
 - **Used in:** CHI-S01, CHI-S02, CHI-S20, CHI-S21, CHI-S23, CHI-S25, CHI-S27
 
@@ -343,7 +379,7 @@ Generate an image: Educational cartoon cutaway of a white clawfoot bathtub seen 
 Generate an image: Isolated water effect elements: a set of curved white and pale blue flow streaks, small concentric ripple rings and a few droplets, all following one consistent left-to-right motion direction, arranged with space between them. No environment. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 30. [x] FX-202 · Electric pulse in water
+### 32. [x] FX-202 · Electric pulse in water
 
 - **Save as:** `CHI_FX202_FRONT_v01.png`
 - **Status:** APPROVED / v01

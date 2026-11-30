@@ -320,6 +320,26 @@ assets:
       channel just below the surface, a barge far in the distance, green trees and bright daylight. No readable signs.
       {PLATE_FMT} {STYLE} {NEG}
   # ---------------- props, diagrams, effects ----------------
+  - id: PROP-208
+    category: prop
+    role: Pancake-flat city (visual gag for S10)
+    view: PLATE
+    identity_lock: "Miniature 1890s Chicago (brick blocks, grain elevators, river, tiny bridges) sitting dead level on a giant golden pancake on a white plate, butter pat, low side view."
+    prompt: >-
+      A playful visual metaphor: a miniature 1890s Chicago with red-brick buildings, grain elevators, a little river and
+      tiny iron bridges sitting perfectly level on top of an enormous flat golden pancake on a white plate, a pat of
+      butter on one edge, seen from a low side angle so the flatness reads clearly, soft warm background. {PLATE_FMT}
+      {STYLE} {NEG}
+  - id: DIAG-203
+    category: diagram
+    role: Route map - Chicago to St. Louis (S14)
+    view: DIAG
+    identity_lock: "Parchment map of Illinois; Lake Michigan top right; one river line from Chicago southwest to the Mississippi on the western border; brick-city icons at Chicago and St. Louis; no labels."
+    prompt: >-
+      A simple illustrated parchment-style map of the state of Illinois and its neighbours: blue Lake Michigan at the
+      top right, a single blue river line running from the Chicago area southwest across the state to join a wide
+      Mississippi River on the western border, small brick-city icons at Chicago and at St. Louis. No labels, letters or
+      numbers. {DIAG_FMT} {STYLE} {NEG}
   - id: PROP-201
     status: "APPROVED / v01"
     category: prop
@@ -338,6 +358,7 @@ assets:
       by blank grey bars, one large empty framed rectangle on the front page reserved for a cartoon. Slightly crumpled
       edges. No letters at all. Key colour background: solid cobalt blue. {PROP_FMT} {STYLE} {NEG}
   - id: PROP-204
+    status: "SKIPPED - not needed: CHAR-208's approved image already holds the glass"
     category: prop
     role: Glass of murky water / glass of clean water
     identity_lock: "Simple cylindrical period glass tumbler; two variants: cloudy olive-brown water with floating specks, and clear blue-tinted water with a highlight."
@@ -363,6 +384,7 @@ assets:
       near the thick end giving it a bored, thoughtful look. Simple, charming, readable at small size. Top-down three-
       quarter view. Key colour background: solid hot pink. {PROP_FMT} {STYLE} {NEG}
   - id: PROP-207
+    status: "SKIPPED - not needed: the diggers' approved images already carry their tools"
     category: prop
     role: Shovels, picks and wheelbarrow set
     identity_lock: "Period steel shovel, pickaxe, wooden wheelbarrow with iron wheel; worn wood handles."
@@ -413,6 +435,7 @@ assets:
       spiral of water swirling into the open drain hole, the rubber plug on its chain pulled out and resting on the
       rim, a small wave line showing flow toward the drain. Simple pale background. {DIAG_FMT} {STYLE} {NEG}
   - id: FX-201
+    status: "SKIPPED - not needed: the renderer draws the flow streaks"
     category: effect
     role: Water flow streaks and ripples
     identity_lock: "Graphic white-and-light-blue flow streaks and concentric ripples, isolated."
@@ -634,7 +657,7 @@ scenes:
     scene_type: visual metaphor
     location_id: null
     character_ids: []
-    prop_ids: []
+    prop_ids: [PROP-208]
     visual_goal: "Pancake-flat city gag."
     composition: "Miniature 1890s Chicago skyline sitting on top of a giant golden pancake on a plate; level horizon."
     lighting: "Bright, cheerful."
@@ -720,7 +743,7 @@ scenes:
     scene_type: map infographic
     location_id: null
     character_ids: []
-    prop_ids: []
+    prop_ids: [DIAG-203]
     visual_goal: "Route: Chicago → canal → Illinois River → Mississippi → St. Louis."
     composition: "Simple illustrated map of Illinois with river lines; a line travels from Chicago down to St. Louis."
     lighting: "Flat map light, parchment."
