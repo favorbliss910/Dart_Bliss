@@ -127,7 +127,7 @@ assets:
       dark frock coat, a gold watch fob and black boots. Thumbs hooked in his waistcoat pockets, leaning back. Key
       colour background: solid leaf green. {CHAR_FMT} {STYLE} {NEG}
   - id: CHAR-203
-    status: "FIX NEEDED v01 - he holds an extra bare pole in his left hand; he should hold only the shovel"
+    status: "APPROVED / v01 (used as-is; known quirk: he holds an extra bare pole in his left hand)"
     category: human
     role: Canal digger, young labourer
     description: Energetic foreground worker for the digging montage.
@@ -141,7 +141,7 @@ assets:
       boots, with mud on the knees. He grips a long-handled steel shovel. Key colour background: solid hot pink.
       {CHAR_FMT} {STYLE} {NEG}
   - id: CHAR-204
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: human
     role: Canal digger, veteran labourer
     description: Wiry older worker; contrast silhouette to CHAR-203.
@@ -167,7 +167,7 @@ assets:
       tie and a straw boater hat, and holds a small tin drinking cup. Key colour background: solid cyan. {CHAR_FMT}
       {STYLE} {NEG}
   - id: CHAR-206
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: human
     role: Missouri lawyer
     description: Rushes to court; brisk, theatrical.
@@ -180,7 +180,7 @@ assets:
       striped trousers, a high white collar and a black cravat. He clutches a leather document case and a sheaf of
       blank papers, mid-stride as if hurrying. Key colour background: solid sun yellow. {CHAR_FMT} {STYLE} {NEG}
   - id: CHAR-207
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: human
     role: Gate operator
     description: Lifts the last gate on a cold January morning.
@@ -193,7 +193,7 @@ assets:
       brown wool coat, a red wool scarf, grey mittens and heavy boots. Both hands raised as if gripping a big wheel.
       Key colour background: solid hot pink. {CHAR_FMT} {STYLE} {NEG}
   - id: CHAR-208
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: human
     role: Worried citizen (mother at the tap)
     description: Grounds the epidemic beat in one human face; never shown ill.
@@ -206,7 +206,7 @@ assets:
       green skirt and a grey apron. She holds up a drinking glass of cloudy brownish water, inspecting it. Serious,
       non-comic mood. Key colour background: solid cobalt blue. {CHAR_FMT} {STYLE} {NEG}
   - id: CHAR-209
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: human
     role: Present-day fisheries biologist
     description: Modern bookend at the electric barrier.
@@ -220,7 +220,7 @@ assets:
       orange chest waders and a grey knit beanie, and holds a plain clipboard. Contemporary outdoor workwear with no
       logos. Key colour background: solid violet. {CHAR_FMT} {STYLE} {NEG}
   - id: CRT-201
-    status: "FIX NEEDED v01 - the eyes sit above the mouth like a normal fish; silver carp have low-set eyes below the mouth line"
+    status: "APPROVED / v01 (used as-is; known quirk: the eyes sit above the mouth like a normal fish)"
     category: creature
     role: Invasive carp (bighead/silver carp)
     description: The twist antagonists; slightly comic, determined swimmers.
@@ -233,7 +233,7 @@ assets:
       {STYLE} {NEG}
   # ---------------- locations ----------------
   - id: LOC-201
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: location
     role: Polluted Chicago riverfront, 1890s
     view: PLATE
@@ -244,7 +244,7 @@ assets:
       wooden docks with barrels, a stone sewer outfall pouring dark water in the right foreground, faint smoke from
       chimneys, a hazy grey-blue sky. Slightly grim but readable. {PLATE_FMT} {STYLE} {NEG}
   - id: LOC-202
-    status: "FIX NEEDED v01 - the brown plume billows up like a dust cloud; it should lie flat on the water, spreading from a river mouth at the left"
+    status: "APPROVED / v01 (used as-is; known quirk: the brown plume billows up like a dust cloud)"
     category: location
     role: Lake Michigan shoreline with water intake crib
     view: PLATE
@@ -255,7 +255,7 @@ assets:
       intake crib sitting offshore on the horizon line, a stone breakwater and a few sailboats, gulls, bright sky
       with soft clouds. {PLATE_FMT} {STYLE} {NEG}
   - id: LOC-203
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: location
     role: Canal construction cut, 1890s
     view: PLATE
@@ -267,7 +267,7 @@ assets:
       silhouettes and sparse greenery on the horizon. Oblique camera, warm daylight, clear foreground and midground
       for separate workers. {PLATE_FMT} {STYLE} {NEG}
   - id: LOC-204
-    status: "FIX NEEDED v01 - modern office swivel chairs on wheels and what looks like a microphone on the lectern; use 1890s wooden chairs and no microphone"
+    status: "APPROVED / v01 (used as-is; known quirk: modern office swivel chairs on wheels and what looks like a microphone on the lectern)"
     category: location
     role: City council chamber, 1890s
     view: PLATE
@@ -278,7 +278,7 @@ assets:
       green leather chairs, a large blank easel standing at front centre for a map. Plausible perspective, open floor
       space in front of the easel for characters, no people. {PLATE_FMT} {STYLE} {NEG}
   - id: LOC-205
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: location
     role: St. Louis riverfront on the Mississippi, 1890s
     view: PLATE
@@ -289,7 +289,7 @@ assets:
       warehouses, cotton bales and barrels, a long arched steel bridge far in the distance, sunny afternoon with puffy
       clouds. {PLATE_FMT} {STYLE} {NEG}
   - id: LOC-206
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: location
     role: Courtroom, c. 1900
     view: PLATE
@@ -309,7 +309,7 @@ assets:
       railings, thin ice at the water's edges, still dark water, pale pink-and-blue cold dawn sky, long blue shadows,
       bare trees. Quiet, tense, empty. {PLATE_FMT} {STYLE} {NEG}
   - id: LOC-208
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: location
     role: Present-day canal with electric barrier
     view: PLATE
@@ -321,7 +321,7 @@ assets:
       {PLATE_FMT} {STYLE} {NEG}
   # ---------------- props, diagrams, effects ----------------
   - id: PROP-201
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: prop
     role: Engineering plan (rolled and unrolled)
     identity_lock: "Cream paper with blue-ink map lines: a lake on the right, a long straight canal line heading left; paper curls at the ends; no words."
@@ -380,7 +380,7 @@ assets:
       steep hill using a household broom, sweat drops and effort lines, the river spilling back over the broom. Simple
       rectangular frame, no caption, no lettering. Vertical 4:5 panel. {STYLE} {NEG}
   - id: CART-202
-    status: "FIX NEEDED v01 - the tin cup has a face; it should be a plain cup"
+    status: "APPROVED / v01 (used as-is; known quirk: the tin cup has a face)"
     category: in-world cartoon
     role: Newspaper cartoon - giant faucet over tiny St. Louis man
     identity_lock: "Huge brass faucet at top left pouring a murky stream; tiny CHAR-205 at bottom right holding up his tin cup; blank plate on the faucet for an edited-in label."
@@ -391,7 +391,7 @@ assets:
       with a dismayed face. The faucet has a blank oval plate for a label to be added later. Simple rectangular frame,
       no caption, no lettering. Vertical 4:5 panel. {STYLE} {NEG}
   - id: DIAG-201
-    status: "FIX NEEDED v01 - the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Keep this image for S23 (after the cut); S22 needs a version with an uncut low bump"
+    status: "APPROVED / v01 (used as-is; known quirk: the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Used for both S22 and S23)"
     category: diagram
     role: Gravity cross-section - lake, divide, canal, Mississippi
     view: DIAG
@@ -403,7 +403,7 @@ assets:
       toward the left edge. Clean layered earth bands, simple sky. Exaggerate nothing but the shape clarity.
       {DIAG_FMT} {STYLE} {NEG}
   - id: DIAG-202
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: diagram
     role: Bathtub drain analogy
     view: DIAG
@@ -421,7 +421,7 @@ assets:
       and a few droplets, all following one consistent left-to-right motion direction, arranged with space between
       them. No environment. Key colour background: solid hot pink. {PROP_FMT} {STYLE} {NEG}
   - id: FX-202
-    status: "CANDIDATE v01 - Claude check passed, awaiting your approval"
+    status: "APPROVED / v01"
     category: effect
     role: Electric pulse in water
     identity_lock: "Soft cyan-white zig-zag pulses with small bubbles, contained low in the water; friendly not violent."

@@ -52,7 +52,7 @@
       "wardrobe_lock": "Grey flat cap, collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers, scuffed work boots; shovel.",
       "reference": "CHI_CHAR203_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "FIX NEEDED v01 - he holds an extra bare pole in his left hand; he should hold only the shovel",
+      "status": "APPROVED / v01 (used as-is; known quirk: he holds an extra bare pole in his left hand)",
       "used_in": [
         "CHI-S12",
         "CHI-S18"
@@ -68,7 +68,7 @@
       "wardrobe_lock": "Battered brown slouch hat, faded blue work shirt, leather vest, canvas trousers, heavy boots; pickaxe.",
       "reference": "CHI_CHAR204_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S12"
       ],
@@ -99,7 +99,7 @@
       "wardrobe_lock": "Black frock coat, grey striped trousers, high white collar, black cravat; leather document case and a sheaf of papers.",
       "reference": "CHI_CHAR206_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S16",
         "CHI-S18"
@@ -115,7 +115,7 @@
       "wardrobe_lock": "Dark navy wool knit cap, thick brown wool coat buttoned up, red wool scarf, grey mittens, heavy boots.",
       "reference": "CHI_CHAR207_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S19"
       ],
@@ -130,7 +130,7 @@
       "wardrobe_lock": "High-collared cream shirtwaist, long dark green skirt, grey apron; signature prop: glass of murky water (PROP-204).",
       "reference": "CHI_CHAR208_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S03",
         "CHI-S04",
@@ -147,7 +147,7 @@
       "wardrobe_lock": "Olive field jacket, orange chest waders, grey knit beanie; holds a tablet-free clipboard. Present-day only.",
       "reference": "CHI_CHAR209_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera. Appears only in chapter G.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S26"
       ],
@@ -162,7 +162,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CRT201_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "FIX NEEDED v01 - the eyes sit above the mouth like a normal fish; silver carp have low-set eyes below the mouth line",
+      "status": "APPROVED / v01 (used as-is; known quirk: the eyes sit above the mouth like a normal fish)",
       "used_in": [
         "CHI-S26",
         "CHI-S27"
@@ -178,7 +178,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC201_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S01",
         "CHI-S02",
@@ -197,7 +197,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC202_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "FIX NEEDED v01 - the brown plume billows up like a dust cloud; it should lie flat on the water, spreading from a river mouth at the left",
+      "status": "APPROVED / v01 (used as-is; known quirk: the brown plume billows up like a dust cloud)",
       "used_in": [
         "CHI-S03"
       ],
@@ -212,7 +212,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC203_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S12",
         "CHI-S18"
@@ -228,7 +228,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC204_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "FIX NEEDED v01 - modern office swivel chairs on wheels and what looks like a microphone on the lectern; use 1890s wooden chairs and no microphone",
+      "status": "APPROVED / v01 (used as-is; known quirk: modern office swivel chairs on wheels and what looks like a microphone on the lectern)",
       "used_in": [
         "CHI-S05",
         "CHI-S06",
@@ -247,7 +247,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC205_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S15"
       ],
@@ -262,7 +262,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC206_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S16"
       ],
@@ -293,7 +293,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC208_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S25",
         "CHI-S26",
@@ -310,7 +310,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_PROP201_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S05",
         "CHI-S06"
@@ -423,7 +423,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CART202_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "FIX NEEDED v01 - the tin cup has a face; it should be a plain cup",
+      "status": "APPROVED / v01 (used as-is; known quirk: the tin cup has a face)",
       "used_in": [
         "CHI-S17"
       ],
@@ -438,7 +438,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_DIAG201_DIAG_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "FIX NEEDED v01 - the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Keep this image for S23 (after the cut); S22 needs a version with an uncut low bump",
+      "status": "APPROVED / v01 (used as-is; known quirk: the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Used for both S22 and S23)",
       "used_in": [
         "CHI-S22",
         "CHI-S23"
@@ -454,7 +454,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_DIAG202_DIAG_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S24"
       ],
@@ -490,7 +490,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_FX202_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S26"
       ],

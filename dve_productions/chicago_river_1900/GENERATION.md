@@ -39,7 +39,7 @@ Generate an image: Create a single full-body original cartoon character: a Chica
 ### 3. [x] CHAR-203 · Canal digger, young labourer
 
 - **Save as:** `CHI_CHAR203_FRONT_v01.png`
-- **Status:** FIX NEEDED v01 - he holds an extra bare pole in his left hand; he should hold only the shovel
+- **Status:** APPROVED / v01 (used as-is; known quirk: he holds an extra bare pole in his left hand)
 - **Must match:** Young adult, broad shoulders, square jaw; soft-square head; fair freckled skin; short red-brown hair under cap; E02 eyes; gap-toothed grin when happy.
 - **Wardrobe / material:** Grey flat cap, collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers, scuffed work boots; shovel.
 - **Used in:** CHI-S12, CHI-S18
@@ -51,7 +51,7 @@ Generate an image: Create a single full-body original cartoon character: a young
 ### 4. [x] CHAR-204 · Canal digger, veteran labourer
 
 - **Save as:** `CHI_CHAR204_FRONT_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Older adult, short wiry body, slight stoop; long oval head; weathered fair skin with wrinkles; full grey beard; E04 soft almond eyes; bushy brows.
 - **Wardrobe / material:** Battered brown slouch hat, faded blue work shirt, leather vest, canvas trousers, heavy boots; pickaxe.
 - **Used in:** CHI-S12
@@ -74,7 +74,7 @@ Generate an image: Create a single full-body original cartoon character: an ordi
 ### 6. [x] CHAR-206 · Missouri lawyer
 
 - **Save as:** `CHI_CHAR206_FRONT_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Tall very thin body; long narrow head; pale fair skin; slick black centre-parted hair; E03 narrow eyes; pointed nose; pince-nez on a ribbon.
 - **Wardrobe / material:** Black frock coat, grey striped trousers, high white collar, black cravat; leather document case and a sheaf of papers.
 - **Used in:** CHI-S16, CHI-S18
@@ -86,7 +86,7 @@ Generate an image: Create a single full-body original cartoon character: a Misso
 ### 7. [x] CHAR-207 · Gate operator
 
 - **Save as:** `CHI_CHAR207_FRONT_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Young adult, compact sturdy body; round head; fair skin with rosy cold cheeks; curly blond hair poking from knit cap; E02 eyes; visible breath in cold scenes.
 - **Wardrobe / material:** Dark navy wool knit cap, thick brown wool coat buttoned up, red wool scarf, grey mittens, heavy boots.
 - **Used in:** CHI-S19
@@ -98,7 +98,7 @@ Generate an image: Create a single full-body original cartoon character: a young
 ### 8. [x] CHAR-208 · Worried citizen (mother at the tap)
 
 - **Save as:** `CHI_CHAR208_FRONT_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Young adult woman, slender; oval head; fair skin; dark brown hair in a high bun; E04 soft almond eyes; worried raised inner brows.
 - **Wardrobe / material:** High-collared cream shirtwaist, long dark green skirt, grey apron; signature prop: glass of murky water (PROP-204).
 - **Used in:** CHI-S03, CHI-S04, CHI-S21
@@ -110,7 +110,7 @@ Generate an image: Create a single full-body original cartoon character: a young
 ### 9. [x] CHAR-209 · Present-day fisheries biologist
 
 - **Save as:** `CHI_CHAR209_FRONT_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Adult woman in her thirties, East Asian American; athletic build; soft-square head; short black bob; E06 rectangular dark glasses; calm wry smile.
 - **Wardrobe / material:** Olive field jacket, orange chest waders, grey knit beanie; holds a tablet-free clipboard. Present-day only.
 - **Used in:** CHI-S26
@@ -124,7 +124,7 @@ Generate an image: Create a single full-body original cartoon character: a prese
 ### 10. [x] CRT-201 · Invasive carp (bighead/silver carp)
 
 - **Save as:** `CHI_CRT201_FRONT_v01.png`
-- **Status:** FIX NEEDED v01 - the eyes sit above the mouth like a normal fish; silver carp have low-set eyes below the mouth line
+- **Status:** APPROVED / v01 (used as-is; known quirk: the eyes sit above the mouth like a normal fish)
 - **Must match:** Silver-grey deep-bodied carp; low-set eyes below the mouth line (silver carp trait); large upturned mouth; small scales in selected clusters; determined brow line.
 - **Used in:** CHI-S26, CHI-S27
 
@@ -137,7 +137,7 @@ Generate an image: Original cartoon silver carp fish, deep-bodied silver-grey fi
 ### 11. [x] LOC-201 · Polluted Chicago riverfront, 1890s
 
 - **Save as:** `CHI_LOC201_PLATE_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Narrow murky olive-brown river bending left; brick warehouses both banks; one iron swing bridge midground; wooden docks; a sewer outfall in the right foreground.
 - **Used in:** CHI-S01, CHI-S02, CHI-S04, CHI-S11, CHI-S21
 
@@ -148,7 +148,7 @@ Generate an image: Illustrate the Chicago River downtown in the 1890s: a narrow,
 ### 12. [x] LOC-202 · Lake Michigan shoreline with water intake crib
 
 - **Save as:** `CHI_LOC202_PLATE_v01.png`
-- **Status:** FIX NEEDED v01 - the brown plume billows up like a dust cloud; it should lie flat on the water, spreading from a river mouth at the left
+- **Status:** APPROVED / v01 (used as-is; known quirk: the brown plume billows up like a dust cloud)
 - **Must match:** Wide blue lake to horizon; small round offshore intake crib on the horizon line; river mouth at left with a brown plume spreading into blue.
 - **Used in:** CHI-S03
 
@@ -159,7 +159,7 @@ Generate an image: Illustrate the Lake Michigan shoreline at Chicago in the 1890
 ### 13. [x] LOC-203 · Canal construction cut, 1890s
 
 - **Save as:** `CHI_LOC203_PLATE_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Deep straight trench receding to a vanishing point; layered grey limestone walls; mud floor with a narrow blue channel; steam shovel and derrick in the distance; brick city silhouette on horizon.
 - **Used in:** CHI-S12, CHI-S18
 
@@ -170,7 +170,7 @@ Generate an image: Wide illustrated historic Chicago canal construction landscap
 ### 14. [x] LOC-204 · City council chamber, 1890s
 
 - **Save as:** `CHI_LOC204_PLATE_v01.png`
-- **Status:** FIX NEEDED v01 - modern office swivel chairs on wheels and what looks like a microphone on the lectern; use 1890s wooden chairs and no microphone
+- **Status:** APPROVED / v01 (used as-is; known quirk: modern office swivel chairs on wheels and what looks like a microphone on the lectern)
 - **Must match:** Wood-panelled chamber; curved rows of desks facing a raised dais; tall arched windows on the left; brass gas chandeliers; a large blank easel at front centre.
 - **Used in:** CHI-S05, CHI-S06, CHI-S07, CHI-S08, CHI-S09
 
@@ -181,7 +181,7 @@ Generate an image: Illustrate a Chicago city council chamber interior in the 189
 ### 15. [x] LOC-205 · St. Louis riverfront on the Mississippi, 1890s
 
 - **Save as:** `CHI_LOC205_PLATE_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Wide brown Mississippi; cobblestone levee sloping to the water; two white paddle steamboats with tall twin stacks; brick warehouse row; long arched steel bridge in the far distance.
 - **Used in:** CHI-S15
 
@@ -192,7 +192,7 @@ Generate an image: Illustrate the St. Louis riverfront on the Mississippi River 
 ### 16. [x] LOC-206 · Courtroom, c. 1900
 
 - **Save as:** `CHI_LOC206_PLATE_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Marble columns; tall bench in dark wood; red drapes; a long counsel table at front; high windows with dusty light shafts.
 - **Used in:** CHI-S16
 
@@ -213,7 +213,7 @@ Generate an image: Illustrate a canal control gate near Chicago at dawn in Janua
 ### 18. [x] LOC-208 · Present-day canal with electric barrier
 
 - **Save as:** `CHI_LOC208_PLATE_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Straight concrete-walled modern canal; small grey equipment buildings on one bank; a line of low steel posts and cables across the channel; clean blue water; green trees; bright daylight.
 - **Used in:** CHI-S25, CHI-S26, CHI-S27
 
@@ -226,7 +226,7 @@ Generate an image: Illustrate a present-day straight industrial canal in Illinoi
 ### 19. [x] PROP-201 · Engineering plan (rolled and unrolled)
 
 - **Save as:** `CHI_PROP201_FRONT_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Cream paper with blue-ink map lines: a lake on the right, a long straight canal line heading left; paper curls at the ends; no words.
 - **Used in:** CHI-S05, CHI-S06
 
@@ -299,7 +299,7 @@ Generate an image: A single original editorial cartoon panel in the same studio 
 ### 26. [x] CART-202 · Newspaper cartoon - giant faucet over tiny St. Louis man
 
 - **Save as:** `CHI_CART202_FRONT_v01.png`
-- **Status:** FIX NEEDED v01 - the tin cup has a face; it should be a plain cup
+- **Status:** APPROVED / v01 (used as-is; known quirk: the tin cup has a face)
 - **Must match:** Huge brass faucet at top left pouring a murky stream; tiny CHAR-205 at bottom right holding up his tin cup; blank plate on the faucet for an edited-in label.
 - **Used in:** CHI-S17
 
@@ -312,7 +312,7 @@ Generate an image: A single original editorial cartoon panel restricted to near-
 ### 27. [x] DIAG-201 · Gravity cross-section - lake, divide, canal, Mississippi
 
 - **Save as:** `CHI_DIAG201_DIAG_v01.png`
-- **Status:** FIX NEEDED v01 - the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Keep this image for S23 (after the cut); S22 needs a version with an uncut low bump
+- **Status:** APPROVED / v01 (used as-is; known quirk: the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Used for both S22 and S23)
 - **Must match:** Side cross-section; lake at right; a tiny bump of land (the divide); a canal cut through the bump lower than the lake surface; long gentle slope down to the left toward a river; blue water layers; brown earth.
 - **Used in:** CHI-S22, CHI-S23
 
@@ -323,7 +323,7 @@ Generate an image: Educational 2D side cross-section diagram: on the right a blu
 ### 28. [x] DIAG-202 · Bathtub drain analogy
 
 - **Save as:** `CHI_DIAG202_DIAG_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Clawfoot bathtub cutaway; blue water swirling into a plug hole; a pulled chain plug lying beside.
 - **Used in:** CHI-S24
 
@@ -346,7 +346,7 @@ Generate an image: Isolated water effect elements: a set of curved white and pal
 ### 30. [x] FX-202 · Electric pulse in water
 
 - **Save as:** `CHI_FX202_FRONT_v01.png`
-- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
+- **Status:** APPROVED / v01
 - **Must match:** Soft cyan-white zig-zag pulses with small bubbles, contained low in the water; friendly not violent.
 - **Used in:** CHI-S26
 
