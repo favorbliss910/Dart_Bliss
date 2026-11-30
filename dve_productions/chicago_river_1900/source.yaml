@@ -453,6 +453,8 @@ assets:
       designed to sit underwater across a channel, gentle and non-violent, no lightning bolts from the sky. Key colour
       background: solid dark violet. {PROP_FMT} {STYLE} {NEG}
 
+keyframe_priority: [CHI-S04, CHI-S05, CHI-S07, CHI-S08, CHI-S09, CHI-S10, CHI-S11, CHI-S13, CHI-S14, CHI-S15, CHI-S19, CHI-S20, CHI-S22, CHI-S23, CHI-S25]
+
 scenes:
   - scene_id: CHI-S01
     chapter: A

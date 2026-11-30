@@ -12,6 +12,40 @@
 
 Every prompt asks for a vertical image. If Gemini returns a square one, add "Make it a tall vertical 9:16 image" as a follow-up. A solid key-colour background on characters and props is intentional: it gets removed later.
 
+## Still needed (31)
+
+- `GHOST_CHAR001_FRONT_v01.png`: The lead artist (military illustrator) (scenes S04, S05, S07, S09, S17, S18, S26, S27)
+- `GHOST_CHAR002_FRONT_v01.png`: The sculptor (prop builder) (scenes S01, S04, S09, S16, S18, S26)
+- `GHOST_CHAR003_FRONT_v01.png`: The fashion designer (unit artist, fictional stand-in) (scenes S04, S07, S13, S24, S26)
+- `GHOST_CHAR004_FRONT_v01.png`: The river-crossing soldier (anxious infantryman) (scenes S03, S15, S21, S22)
+- `GHOST_CHAR005_FRONT_v01.png`: The painter (camouflage artist) (scenes S04, S07, S09, S13, S18, S26)
+- `GHOST_CHAR006_FRONT_v01.png`: The sergeant (operations leader) (scenes S10, S26)
+- `GHOST_CHAR007_FRONT_v01.png`: The sound engineer (audio deception) (scenes S10, S16, S18, S26)
+- `GHOST_CHAR008_FRONT_v01.png`: The radio operator (fake transmissions) (scenes S14, S24, S26)
+- `GHOST_CHAR009_FRONT_v01.png`: The general (the sceptic) (scenes S17, S23)
+- `GHOST_CHAR010_FRONT_v01.png`: German reconnaissance pilot (scenes S19)
+- `GHOST_CHAR011_FRONT_v01.png`: Mocking tank crewman (real soldier) (scenes S06)
+- `GHOST_LOC001_PLATE_v01.png`: European forest clearing (scenes S08, S09, S10, S11, S26)
+- `GHOST_LOC002_PLATE_v01.png`: Army recruiting / training hall (scenes S04, S05)
+- `GHOST_LOC003_PLATE_v01.png`: Country road convoy route (scenes S06, S07)
+- `GHOST_LOC004_PLATE_v01.png`: Village cafe (scenes S13)
+- `GHOST_LOC005_PLATE_v01.png`: Rhine riverbank (scenes S15, S20, S21, S22)
+- `GHOST_LOC006_PLATE_v01.png`: Open field for the rubber army (scenes S01, S16, S17, S18, S19)
+- `GHOST_LOC007_PLATE_v01.png`: Radio truck interior (scenes S14)
+- `GHOST_LOC008_PLATE_v01.png`: Archive room (classified files) (scenes S27)
+- `GHOST_PROP001_FRONT_v01.png`: Inflatable decoy tank (deflated / inflating / inflated) (scenes S01, S09, S11, S16, S17, S19, S26)
+- `GHOST_PROP002_FRONT_v01.png`: Rolled rubber sheets and air pump (scenes S05, S06, S09)
+- `GHOST_PROP003_FRONT_v01.png`: Sound truck with giant speaker (scenes S05, S10, S16)
+- `GHOST_PROP004_FRONT_v01.png`: Pile of shoulder patches (invented) (scenes S05, S13, S24)
+- `GHOST_PROP005_FRONT_v01.png`: Decoy jeep, truck and artillery set (scenes S09, S11, S16, S19)
+- `GHOST_PROP006_FRONT_v01.png`: Real assault boats (scenes S21, S22)
+- `GHOST_PROP007_FRONT_v01.png`: Reconnaissance aircraft (no insignia) (scenes S19)
+- `GHOST_PROP008_FRONT_v01.png`: Classified folder (scenes S05, S23, S27)
+- `GHOST_DIAG001_DIAG_v01.png`: Front-line map with guessing arrows (scenes S02, S03, S12, S20)
+- `GHOST_DIAG002_DIAG_v01.png`: Magic trick hands (coin misdirection) (scenes S25)
+- `GHOST_FX001_FRONT_v01.png`: Sound waves and sound-effect icons (scenes S10, S14, S16, S24)
+- `GHOST_FX002_FRONT_v01.png`: Dawn smoke and mist (scenes S19)
+
 ## 1. Characters
 
 ### 1. [ ] CHAR-001 · The lead artist (military illustrator)

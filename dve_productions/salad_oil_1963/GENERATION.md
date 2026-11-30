@@ -12,6 +12,30 @@
 
 Every prompt asks for a vertical image. If Gemini returns a square one, add "Make it a tall vertical 9:16 image" as a follow-up. A solid key-colour background on characters and props is intentional: it gets removed later.
 
+## Still needed (21)
+
+- `SAL_CHAR101_FRONT_v01.png`: The oil man (fictional stand-in) (scenes S01, S03, S04, S05, S07, S11, S12, S13, S14, S17)
+- `SAL_CHAR102_FRONT_v01.png`: Night crew foreman (scenes S06)
+- `SAL_CHAR103_FRONT_v01.png`: Rival trader at the bar (scenes S08)
+- `SAL_CHAR104_FRONT_v01.png`: Inspector (complacent, daytime) (scenes S03, S09, S10, S11, S23)
+- `SAL_CHAR105_FRONT_v01.png`: Young bank clerk (scenes S15, S17, S25)
+- `SAL_CHAR106_FRONT_v01.png`: Bank boss (scenes S04, S09, S15, S16, S25)
+- `SAL_CHAR107_FRONT_v01.png`: New inspector (November, thorough) (scenes S18, S19, S20)
+- `SAL_LOC101_PLATE_v01.png`: Bayonne tank farm and harbour, daytime (scenes S01, S02, S03, S05, S07, S11, S13, S14, S26)
+- `SAL_LOC102_PLATE_v01.png`: Tank farm at night (scenes S06, S18, S20)
+- `SAL_LOC103_PLATE_v01.png`: 1960s bank office (scenes S04, S09, S15, S16, S17, S25)
+- `SAL_LOC104_PLATE_v01.png`: Traders' bar (scenes S08)
+- `SAL_LOC105_PLATE_v01.png`: Tank top and hatch close-up (scenes S10, S19)
+- `SAL_PROP101_FRONT_v01.png`: Warehouse receipt (blank) (scenes S03, S04, S09, S14, S21)
+- `SAL_PROP102_FRONT_v01.png`: Cash stacks (scenes S04, S12)
+- `SAL_PROP103_FRONT_v01.png`: Coffee cup and saucer (scenes S09, S11, S15, S16, S25)
+- `SAL_PROP104_FRONT_v01.png`: Gauging pole (oily tip / seawater tip variants) (scenes S10, S18, S19, S20, S22)
+- `SAL_PROP105_FRONT_v01.png`: Fruit basket (scenes S11)
+- `SAL_PROP106_DIAG_v01.png`: Tank cutaway - oil layer on seawater (scenes S01, S06, S22, S26)
+- `SAL_PROP107_FRONT_v01.png`: Simplified pipe tangle (non-functional) (scenes S07, S23)
+- `SAL_DIAG101_DIAG_v01.png`: Shell game - one pool of oil, many tanks (scenes S24)
+- `SAL_DIAG102_DIAG_v01.png`: Price line (schematic) (scenes S12, S14, S21)
+
 ## 1. Characters
 
 ### 1. [ ] CHAR-101 · The oil man (fictional stand-in)
