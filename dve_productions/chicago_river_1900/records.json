@@ -15,7 +15,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CAST200_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [],
       "prompt": "Create an original character line-up sheet of nine distinct cartoon characters standing in two neat rows at the same scale, full bodies with feet visible, plain pale cream background, no name labels or text. Top row: (1) a tall lean 1890s civil engineer with a big curled handlebar moustache, chestnut side-part, dark teal waistcoat, rolled cream shirt sleeves and a rolled plan; (2) a very stocky bald alderman with grey mutton-chops, brown bowler hat, mustard checked waistcoat over a big belly and brown frock coat; (3) a young broad-shouldered red-haired canal labourer with freckles, grey flat cap, suspenders and a shovel; (4) a wiry old labourer with a bushy grey beard, slouch hat, leather vest and a pickaxe on his shoulder; (5) a short round bald St. Louis man with round spectacles, a bushy moustache, red bow tie, straw boater and a tin cup, shouting. Bottom row: (6) a very tall thin lawyer with slick black hair, pince-nez, black frock coat and a leather case; (7) a young curly-blond gate operator with rosy cheeks, navy knit cap, brown wool coat, red scarf and grey mittens; (8) a slender young mother with a dark brown bun, cream shirtwaist, long green skirt and grey apron holding a glass of murky water; (9) a present-day East Asian American biologist with a black bob, rectangular glasses, grey beanie, olive jacket and orange waders. Every character clearly different in height, build, head shape and colours. Wide 16:9 sheet. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
@@ -28,7 +28,7 @@
       "wardrobe_lock": "Dark teal waistcoat over rolled-sleeve cream shirt, brown trousers, leather shoes, brass pocket-watch chain; signature prop: rolled engineering plan.",
       "reference": "CHI_CHAR201_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S05",
         "CHI-S06",
@@ -47,7 +47,7 @@
       "wardrobe_lock": "Brown bowler hat, mustard-and-brown checked waistcoat, dark frock coat, gold watch fob, black boots.",
       "reference": "CHI_CHAR202_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S05",
         "CHI-S07",
@@ -64,7 +64,7 @@
       "wardrobe_lock": "Grey flat cap, collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers, scuffed work boots; shovel.",
       "reference": "CHI_CHAR203_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S12",
         "CHI-S18"
@@ -80,7 +80,7 @@
       "wardrobe_lock": "Battered brown slouch hat, faded blue work shirt, leather vest, canvas trousers, heavy boots; pickaxe.",
       "reference": "CHI_CHAR204_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S12"
       ],
@@ -95,7 +95,7 @@
       "wardrobe_lock": "Brown three-piece suit slightly too small, white collar, red bow tie, straw boater hat; signature prop: tin drinking cup.",
       "reference": "CHI_CHAR205_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S15",
         "CHI-S17"
@@ -111,7 +111,7 @@
       "wardrobe_lock": "Black frock coat, grey striped trousers, high white collar, black cravat; leather document case and a sheaf of papers.",
       "reference": "CHI_CHAR206_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S16",
         "CHI-S18"
@@ -127,7 +127,7 @@
       "wardrobe_lock": "Dark navy wool knit cap, thick brown wool coat buttoned up, red wool scarf, grey mittens, heavy boots.",
       "reference": "CHI_CHAR207_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S19"
       ],
@@ -142,7 +142,7 @@
       "wardrobe_lock": "High-collared cream shirtwaist, long dark green skirt, grey apron; signature prop: glass of murky water (PROP-204).",
       "reference": "CHI_CHAR208_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S03",
         "CHI-S04",
@@ -159,7 +159,7 @@
       "wardrobe_lock": "Olive field jacket, orange chest waders, grey knit beanie; holds a tablet-free clipboard. Present-day only.",
       "reference": "CHI_CHAR209_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera. Appears only in chapter G.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S26"
       ],
@@ -174,7 +174,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CRT201_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 · v02 style refresh requested",
+      "status": "APPROVED / v02",
       "used_in": [
         "CHI-S26",
         "CHI-S27"
@@ -190,7 +190,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CHAR210_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S08"
       ],
@@ -205,7 +205,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CHAR211_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S16",
         "CHI-S18"
@@ -236,7 +236,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CHAR213_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S13"
       ],
@@ -251,7 +251,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CHAR214_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S15"
       ],
@@ -266,7 +266,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CHAR215_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S19"
       ],

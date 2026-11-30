@@ -12,25 +12,9 @@
 
 Every prompt asks for a vertical image. If Gemini returns a square one, add "Make it a tall vertical 9:16 image" as a follow-up. A solid key-colour background on characters and props is intentional: it gets removed later.
 
-## Still needed (21)
+## Still needed (5)
 
-- `CHI_CAST200_FRONT_v01.png`: Chicago cast sheet (generate FIRST; attach it to every character below) (scenes )
-- `CHI_CHAR201_FRONT_v02.png`: Chief engineer (fictional stand-in) (scenes S05, S06, S07, S09, S23)
-- `CHI_CHAR202_FRONT_v02.png`: Sarcastic alderman (scenes S05, S07, S08)
-- `CHI_CHAR203_FRONT_v02.png`: Canal digger, young labourer (scenes S12, S18)
-- `CHI_CHAR204_FRONT_v02.png`: Canal digger, veteran labourer (scenes S12)
-- `CHI_CHAR205_FRONT_v02.png`: St. Louis citizen (outraged, and the tiny man with the cup) (scenes S15, S17)
-- `CHI_CHAR206_FRONT_v02.png`: Missouri lawyer (scenes S16, S18)
-- `CHI_CHAR207_FRONT_v02.png`: Gate operator (scenes S19)
-- `CHI_CHAR208_FRONT_v02.png`: Worried citizen (mother at the tap) (scenes S03, S04, S21)
-- `CHI_CHAR209_FRONT_v02.png`: Present-day fisheries biologist (scenes S26)
-- `CHI_CRT201_FRONT_v02.png`: Invasive carp (bighead/silver carp) (scenes S26, S27)
-- `CHI_CHAR210_FRONT_v01.png`: Laughing council members (crowd, 4 distinct men) (scenes S08)
-- `CHI_CHAR211_FRONT_v01.png`: Judge (courtroom, c. 1900) (scenes S16, S18)
 - `CHI_CHAR212_FRONT_v01.png`: Rider carrying the court order (January 1900) (scenes S19)
-- `CHI_CHAR213_FRONT_v01.png`: Newsboy (1890s) (scenes S13)
-- `CHI_CHAR214_FRONT_v01.png`: St. Louis onlookers (crowd, 3 distinct people) (scenes S15)
-- `CHI_CHAR215_FRONT_v01.png`: Chief engineer, winter variant (S19 gate scene) (scenes S19)
 - `CHI_DIAG203_DIAG_v01.png`: Route map - Chicago to St. Louis (S14) (scenes S14)
 - `CHI_PROP203_FRONT_v01.png`: 1890s newspaper (blank) (scenes S13, S17)
 - `CHI_PROP205_FRONT_v01.png`: Court order papers (scenes S16, S18, S19)
@@ -38,9 +22,10 @@ Every prompt asks for a vertical image. If Gemini returns a square one, add "Mak
 
 ## 0. Cast sheet (do this first)
 
-### 1. [ ] CAST-200 · Chicago cast sheet (generate FIRST; attach it to every character below)
+### 1. [x] CAST-200 · Chicago cast sheet (generate FIRST; attach it to every character below)
 
 - **Save as:** `CHI_CAST200_FRONT_v01.png`
+- **Status:** APPROVED / v01
 - **Must match:** Two rows, same scale, feet visible, no labels: engineer, alderman, young digger, old digger, St. Louis citizen / lawyer, gate operator, mother, biologist.
 - **Used in:** reference for every character
 
@@ -50,9 +35,10 @@ Generate an image: Create an original character line-up sheet of nine distinct c
 
 ## 1. Characters
 
-### 2. [ ] CHAR-201 · Chief engineer (fictional stand-in)
+### 2. [x] CHAR-201 · Chief engineer (fictional stand-in)
 
 - **Save as:** `CHI_CHAR201_FRONT_v02.png`
+- **Status:** APPROVED / v02
 - **Must match:** Tall lean silhouette; elongated rounded head; fair skin; neat chestnut side-part; prominent curled moustache; E02 round-open eyes, alert and dark.
 - **Wardrobe / material:** Dark teal waistcoat over rolled-sleeve cream shirt, brown trousers, leather shoes, brass pocket-watch chain; signature prop: rolled engineering plan.
 - **Used in:** CHI-S05, CHI-S06, CHI-S07, CHI-S09, CHI-S23
@@ -61,10 +47,10 @@ Generate an image: Create an original character line-up sheet of nine distinct c
 Generate an image: Create a single full-body original cartoon character: a civil engineer in Chicago around 1895, adult in his forties, tall lean figure about five heads tall with a long torso and long legs, elongated rounded head, fair skin, neat glossy chestnut side-parted hair, a big curled handlebar moustache, round open eyes with white sclera and small dark pupils, confident arched eyebrows, a quietly confident closed-mouth smile. He wears a dark teal waistcoat over a rolled-sleeve cream shirt, brown wool trousers, oversized polished brown leather shoes and a brass pocket-watch chain. A rolled cream engineering plan tucked under one arm, the other hand on his hip. Key colour background: solid cobalt blue. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 3. [ ] CHAR-202 · Sarcastic alderman
+### 3. [x] CHAR-202 · Sarcastic alderman
 
 - **Save as:** `CHI_CHAR202_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Stocky round body, short legs; pear-shaped head; ruddy fair skin; bushy grey mutton-chop sideburns, bald crown; E03 narrow half-lidded eyes; one eyebrow permanently cocked.
 - **Wardrobe / material:** Brown bowler hat, mustard-and-brown checked waistcoat, dark frock coat, gold watch fob, black boots.
 - **Used in:** CHI-S05, CHI-S07, CHI-S08
@@ -73,10 +59,10 @@ Generate an image: Create a single full-body original cartoon character: a civil
 Generate an image: Create a single full-body original cartoon character: a Chicago city alderman around 1895, older adult in his late fifties, very stocky round body about three and a half heads tall with short legs and a big round belly, pear-shaped head, ruddy fair skin with a red nose, bushy grey mutton-chop sideburns and a bald crown, narrow half-lidded sceptical eyes with readable pupils, one bushy eyebrow cocked high, a lopsided smirk. He wears a brown bowler hat with a glossy highlight, a mustard-and-brown checked waistcoat straining over his belly, a dark brown frock coat, a gold watch chain and chunky black boots. Thumbs hooked in his waistcoat pockets, leaning back smugly. Key colour background: solid leaf green. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 4. [ ] CHAR-203 · Canal digger, young labourer
+### 4. [x] CHAR-203 · Canal digger, young labourer
 
 - **Save as:** `CHI_CHAR203_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Young adult, broad shoulders, square jaw; soft-square head; fair freckled skin; short red-brown hair under cap; E02 eyes; gap-toothed grin when happy.
 - **Wardrobe / material:** Grey flat cap, collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers, scuffed work boots; shovel.
 - **Used in:** CHI-S12, CHI-S18
@@ -85,10 +71,10 @@ Generate an image: Create a single full-body original cartoon character: a Chica
 Generate an image: Create a single full-body original cartoon character: a young canal labourer near Chicago in the 1890s, early twenties, broad V-shaped shoulders and a narrow waist, about four and a half heads tall, soft-square head with a square jaw, fair freckled skin, short red-brown hair under a grey flat cap, round open eyes, a big determined grin with a small tooth gap. He wears a collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers with muddy knees and big scuffed work boots. He holds ONE long-handled steel shovel with both hands and nothing else. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 5. [ ] CHAR-204 · Canal digger, veteran labourer
+### 5. [x] CHAR-204 · Canal digger, veteran labourer
 
 - **Save as:** `CHI_CHAR204_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Older adult, short wiry body, slight stoop; long oval head; weathered fair skin with wrinkles; full grey beard; E04 soft almond eyes; bushy brows.
 - **Wardrobe / material:** Battered brown slouch hat, faded blue work shirt, leather vest, canvas trousers, heavy boots; pickaxe.
 - **Used in:** CHI-S12
@@ -97,10 +83,10 @@ Generate an image: Create a single full-body original cartoon character: a young
 Generate an image: Create a single full-body original cartoon character: a veteran canal labourer near Chicago in the 1890s, older adult around sixty, short wiry body about four heads tall with a slight stoop, long oval head, weathered fair skin with crow's-feet, a full bushy grey beard, gentle almond-shaped eyes under thick grey brows, a dry knowing half-smile. He wears a battered brown slouch hat, a faded blue work shirt with rolled sleeves, a worn leather vest, canvas trousers and heavy oversized boots. A pickaxe rests on one shoulder. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 6. [ ] CHAR-205 · St. Louis citizen (outraged, and the tiny man with the cup)
+### 6. [x] CHAR-205 · St. Louis citizen (outraged, and the tiny man with the cup)
 
 - **Save as:** `CHI_CHAR205_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Short round body; round head; fair skin; bald with a ring of dark hair; E06 small round wire spectacles; thick dark moustache; very expressive brows.
 - **Wardrobe / material:** Brown three-piece suit slightly too small, white collar, red bow tie, straw boater hat; signature prop: tin drinking cup.
 - **Used in:** CHI-S15, CHI-S17
@@ -109,10 +95,10 @@ Generate an image: Create a single full-body original cartoon character: a veter
 Generate an image: Create a single full-body original cartoon character: an ordinary St. Louis citizen in the 1890s, middle-aged, short and very round, about three heads tall, round head, fair skin with flushed red cheeks, bald with a small ring of dark hair, small round wire spectacles with the eyes clearly visible, a thick bushy dark moustache, furious slanted eyebrows and a wide open-mouthed shout. He wears a slightly too-small brown three-piece suit, a white collar, a red bow tie, a straw boater hat with a dark band and oversized brown shoes. He holds a small plain tin drinking cup with no face on it. Key colour background: solid cyan. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 7. [ ] CHAR-206 · Missouri lawyer
+### 7. [x] CHAR-206 · Missouri lawyer
 
 - **Save as:** `CHI_CHAR206_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Tall very thin body; long narrow head; pale fair skin; slick black centre-parted hair; E03 narrow eyes; pointed nose; pince-nez on a ribbon.
 - **Wardrobe / material:** Black frock coat, grey striped trousers, high white collar, black cravat; leather document case and a sheaf of papers.
 - **Used in:** CHI-S16, CHI-S18
@@ -121,10 +107,10 @@ Generate an image: Create a single full-body original cartoon character: an ordi
 Generate an image: Create a single full-body original cartoon character: a Missouri lawyer around 1899, adult in his forties, very tall and thin, about six heads tall with long spindly legs, long narrow head, pale fair skin, slick glossy black centre-parted hair, narrow determined eyes, a sharp pointed nose, pince-nez glasses on a black ribbon, a tight serious mouth. He wears a black frock coat, grey pinstripe trousers, a high white collar and a black cravat, and long pointed black shoes. He clutches a brown leather document case under one arm and a sheaf of blank papers in the other hand, mid-stride as if hurrying. Key colour background: solid sun yellow. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 8. [ ] CHAR-207 · Gate operator
+### 8. [x] CHAR-207 · Gate operator
 
 - **Save as:** `CHI_CHAR207_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Young adult, compact sturdy body; round head; fair skin with rosy cold cheeks; curly blond hair poking from knit cap; E02 eyes; visible breath in cold scenes.
 - **Wardrobe / material:** Dark navy wool knit cap, thick brown wool coat buttoned up, red wool scarf, grey mittens, heavy boots.
 - **Used in:** CHI-S19
@@ -133,10 +119,10 @@ Generate an image: Create a single full-body original cartoon character: a Misso
 Generate an image: Create a single full-body original cartoon character: a young canal gate operator in Illinois in January 1900, early twenties, compact sturdy body about four heads tall, round head, fair skin with very rosy cold cheeks and a red nose, curly blond hair poking from under a dark navy wool knit cap, round open eyes, a focused bitten-lip expression. He wears a thick buttoned-up brown wool coat, a long red wool scarf, chunky grey mittens and heavy boots. Both hands raised in front of him as if gripping a big iron wheel. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 9. [ ] CHAR-208 · Worried citizen (mother at the tap)
+### 9. [x] CHAR-208 · Worried citizen (mother at the tap)
 
 - **Save as:** `CHI_CHAR208_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Young adult woman, slender; oval head; fair skin; dark brown hair in a high bun; E04 soft almond eyes; worried raised inner brows.
 - **Wardrobe / material:** High-collared cream shirtwaist, long dark green skirt, grey apron; signature prop: glass of murky water (PROP-204).
 - **Used in:** CHI-S03, CHI-S04, CHI-S21
@@ -145,10 +131,10 @@ Generate an image: Create a single full-body original cartoon character: a young
 Generate an image: Create a single full-body original cartoon character: a young working-class mother in Chicago in the 1890s, late twenties, slender, about five heads tall, oval head, fair skin with soft rosy cheeks, glossy dark brown hair in a high bun, soft almond-shaped eyes with worried raised inner brows, a small uncertain mouth. She wears a high-collared cream shirtwaist with puffed sleeves, a long dark green skirt to the ankles, a grey apron and small black boots. She holds up a drinking glass of cloudy brownish water, inspecting it. Serious, non-comic mood. Key colour background: solid cobalt blue. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 10. [ ] CHAR-209 · Present-day fisheries biologist
+### 10. [x] CHAR-209 · Present-day fisheries biologist
 
 - **Save as:** `CHI_CHAR209_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Adult woman in her thirties, East Asian American; athletic build; soft-square head; short black bob; E06 rectangular dark glasses; calm wry smile.
 - **Wardrobe / material:** Olive field jacket, orange chest waders, grey knit beanie; holds a tablet-free clipboard. Present-day only.
 - **Used in:** CHI-S26
@@ -157,9 +143,10 @@ Generate an image: Create a single full-body original cartoon character: a young
 Generate an image: Create a single full-body original cartoon character: a present-day fisheries biologist on a canal in Illinois, East Asian American woman in her thirties, athletic build about five heads tall, soft-square head, short glossy black bob haircut, rectangular dark-framed glasses with her eyes clearly visible, a calm wry smile. She wears an olive field jacket, bright orange chest waders with suspenders and big rubber boots, and a grey knit beanie, and holds a plain clipboard. Contemporary outdoor workwear with no logos. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 11. [ ] CHAR-210 · Laughing council members (crowd, 4 distinct men)
+### 11. [x] CHAR-210 · Laughing council members (crowd, 4 distinct men)
 
 - **Save as:** `CHI_CHAR210_FRONT_v01.png`
+- **Status:** APPROVED / v01
 - **Must match:** Four different 1890s councilmen side by side: thin with spectacles, tall with a beard, short round with a top hat, young with a moustache; all laughing.
 - **Used in:** CHI-S08
 
@@ -167,9 +154,10 @@ Generate an image: Create a single full-body original cartoon character: a prese
 Generate an image: Create a group of four distinct original cartoon Chicago city councilmen around 1895 standing side by side and all laughing heartily: a thin older man with spectacles and a grey goatee in a grey suit; a tall man with a full brown beard in a navy frock coat; a short round man in a black top hat and plum waistcoat slapping his knee; a young man with a waxed moustache in a tan suit holding his belly. Different heights, builds, head shapes and colours, full bodies with feet visible, no text. Key colour background: solid cyan. Only these characters in the image, full bodies from head to feet, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 12. [ ] CHAR-211 · Judge (courtroom, c. 1900)
+### 12. [x] CHAR-211 · Judge (courtroom, c. 1900)
 
 - **Save as:** `CHI_CHAR211_FRONT_v01.png`
+- **Status:** APPROVED / v01
 - **Must match:** Elderly judge; long white beard; bushy white brows; black robe; wooden gavel; weary sceptical look.
 - **Used in:** CHI-S16, CHI-S18
 
@@ -187,9 +175,10 @@ Generate an image: Create a single full-body original cartoon judge around 1900,
 Generate an image: Create a single original cartoon messenger on horseback in Illinois in January 1900: a young man in a long dark overcoat, flat cap and a red scarf flying behind him, galloping on a sturdy brown horse with a white blaze, holding up a bundle of cream papers tied with a red ribbon, determined face, snow kicking up from the hooves. Full horse and rider visible, side three-quarter view, recognisable horse anatomy. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 14. [ ] CHAR-213 · Newsboy (1890s)
+### 14. [x] CHAR-213 · Newsboy (1890s)
 
 - **Save as:** `CHI_CHAR213_FRONT_v01.png`
+- **Status:** APPROVED / v01
 - **Must match:** Boy about twelve; oversized newsboy cap; freckles; gap-toothed shout; canvas paper satchel; waving a folded blank newspaper.
 - **Used in:** CHI-S13
 
@@ -197,9 +186,10 @@ Generate an image: Create a single original cartoon messenger on horseback in Il
 Generate an image: Create a single full-body original cartoon newsboy in the 1890s, a boy about twelve years old, about three and a half heads tall, round head, fair freckled skin, messy ginger hair under an oversized grey newsboy cap, big round eyes, a gap-toothed open-mouthed shout. He wears a too-big brown jacket, a striped shirt, short trousers with patched knees, long socks and scuffed boots, a canvas satchel stuffed with newspapers, and waves one folded newspaper with blank columns and no lettering above his head. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 15. [ ] CHAR-214 · St. Louis onlookers (crowd, 3 distinct people)
+### 15. [x] CHAR-214 · St. Louis onlookers (crowd, 3 distinct people)
 
 - **Save as:** `CHI_CHAR214_FRONT_v01.png`
+- **Status:** APPROVED / v01
 - **Must match:** Three different 1890s St. Louis residents reacting in shock: a woman with a parasol, an elderly man with a cane, a dock worker with rolled sleeves.
 - **Used in:** CHI-S15
 
@@ -207,9 +197,10 @@ Generate an image: Create a single full-body original cartoon newsboy in the 189
 Generate an image: Create a group of three distinct original cartoon St. Louis residents in the 1890s reacting in comic shock side by side: a young woman in a lavender dress and feathered hat clutching a parasol, gasping; an elderly man with white side-whiskers, a top hat and a cane, eyebrows shot up; a burly dock worker with rolled sleeves and a flat cap, jaw dropped. Different heights, builds and colours, full bodies with feet visible, no text. Key colour background: solid sun yellow. Only these characters in the image, full bodies from head to feet, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 16. [ ] CHAR-215 · Chief engineer, winter variant (S19 gate scene)
+### 16. [x] CHAR-215 · Chief engineer, winter variant (S19 gate scene)
 
 - **Save as:** `CHI_CHAR215_FRONT_v01.png`
+- **Status:** APPROVED / v01
 - **Must match:** Same identity as CHAR-201 (head, moustache, hair, eyes) in a long dark overcoat over the teal waistcoat; brown scarf; checking a brass pocket watch.
 - **Used in:** CHI-S19
 
@@ -219,10 +210,10 @@ Generate an image: Create a single full-body original cartoon character: the sam
 
 ## 2. Creatures
 
-### 17. [ ] CRT-201 · Invasive carp (bighead/silver carp)
+### 17. [x] CRT-201 · Invasive carp (bighead/silver carp)
 
 - **Save as:** `CHI_CRT201_FRONT_v02.png`
-- **Status:** APPROVED / v01 · v02 style refresh requested
+- **Status:** APPROVED / v02
 - **Must match:** Silver-grey deep-bodied carp; low-set eyes below the mouth line (silver carp trait); large upturned mouth; small scales in selected clusters; determined brow line.
 - **Used in:** CHI-S26, CHI-S27
 

@@ -1,0 +1,218 @@
+# SaaS-explainer scene plan for render_saas.py (1080x1920 screen pixels at each scene's depth).
+# head: sentence-case headline, *accent words* in yellow with a squiggle underline.
+# card: illustration on a white rounded card behind the characters. chars: keyed cut-outs in front.
+# Image refs: an asset ID (newest approved FRONT/PLATE/DIAG file) or an explicit file name (+ crop for sheets).
+scenes:
+  - scene: CHI-S01
+    head: "Chicago made a river run *backwards*."
+    card: { img: LOC-201, focus: [0.5, 0.55], zoom: [1.15, 1.0], streaks: { y: [0.6, 1.0], dir: 1, reverse_at: 4.0, speed: 60 } }
+    chars:
+      - { img: PROP-206, x: [470, 560], y: 1330, w: 260, anchor: center, dz: 240, t_in: 0.9 }
+    pills:
+      - { text: "1900", icon: cal, x: 790, y: 600 }
+
+  - scene: CHI-S02
+    head: "It all started with *poop*."
+    card: { img: LOC-201, focus: [0.82, 0.8], zoom: [1.3, 1.6], streaks: { y: [0.4, 1.0], dir: 1, speed: 60, alpha: 0.4 } }
+    pills:
+      - { text: "Sewage in the river", icon: drop, x: 560, y: 1700 }
+      - { text: "Flowing to the lake", icon: arrow, x: 540, y: 1830, t_in: 1.6 }
+
+  - scene: CHI-S03
+    head: "Right into the *drinking water*."
+    card: { img: LOC-202, focus: [0.5, 0.45] }
+    chars:
+      - { img: CHAR-208, x: 720, y: 1880, h: 940 }
+
+  - scene: CHI-S04
+    head: "Typhoid. Cholera. *Thousands* died."
+    card: { img: LOC-201, focus: [0.5, 0.5], tint: dark }
+    sparkles: 0
+    chars:
+      - { img: CHAR-208, x: 330, y: 1880, h: 820 }
+
+  - scene: CHI-S05
+    head: "So the city hired *engineers*."
+    card: { img: LOC-204, focus: [0.5, 0.5] }
+    chars:
+      - { img: CHAR-201, x: 300, y: 1880, h: 960 }
+      - { img: CHI_CHAR202_ALT_v02.png, x: 800, y: 1880, h: 800 }
+
+  - scene: CHI-S06
+    head: "Dig a canal. Make the river flow *backwards*."
+    card: { img: LOC-204, focus: [0.45, 0.55], zoom: [1.2, 1.35], ry: 0 }
+    chars:
+      - { img: PROP-201, x: 560, y: 930, w: 460, anchor: center, dz: 240, still: true, t_in: 0.9 }
+      - { img: CHAR-201, x: 290, y: 1880, h: 940 }
+    pills:
+      - { text: "28 miles long", icon: ruler, x: 730, y: 1560, t_in: 1.6 }
+
+  - scene: CHI-S07
+    head: "The room goes *quiet*."
+    card: { img: LOC-204, focus: [0.5, 0.5], zoom: 1.1 }
+    sparkles: 0
+    chars:
+      - { img: CHAR-201, x: 270, y: 1880, h: 940, pop: false }
+      - { img: CHAR-202, x: 790, y: 1880, h: 820, pop: false }
+
+  - scene: CHI-S08
+    head: "“We'll teach the lake to *dance*.”"
+    shake: 6
+    card: { img: LOC-204, focus: [0.5, 0.45], zoom: [1.1, 1.2] }
+    chars:
+      - { img: CHAR-210, x: 540, y: 1650, w: 1000, dz: -40, t_in: 1.2 }
+      - { img: CHAR-202, x: 760, y: 1890, h: 820 }
+
+  - scene: CHI-S09
+    head: "The engineer just *smiles*."
+    card: { img: LOC-204, focus: [0.3, 0.4], zoom: [1.2, 1.35] }
+    chars:
+      - { img: CHAR-201, x: 540, y: 1900, h: 1180 }
+
+  - scene: CHI-S10
+    head: "Chicago is pancake *flat*."
+    card: { img: PROP-208, focus: [0.5, 0.52], zoom: [1.0, 1.12] }
+    sparkles: 8
+    pills:
+      - { text: "Pancake flat", icon: ruler, x: 540, y: 1750 }
+
+  - scene: CHI-S11
+    head: "The river barely *moves*."
+    card: { img: LOC-201, focus: [0.5, 0.85], zoom: [1.5, 1.6], ry: 0, streaks: { y: [0.0, 1.0], dir: 1, speed: 10, alpha: 0.3 } }
+    chars:
+      - { img: PROP-206, x: [500, 580], y: 1150, w: 420, anchor: center, dz: 240 }
+    pills:
+      - { text: "Just sitting there", icon: clock, x: 560, y: 1760, t_in: 1.8 }
+
+  - scene: CHI-S12
+    head: "Eight years of *digging*."
+    card: { img: LOC-203, focus: [0.5, 0.5], zoom: [1.0, 1.15] }
+    chars:
+      - { img: CHAR-203, x: 290, y: 1880, h: 960 }
+      - { img: CHAR-204, x: 800, y: 1880, h: 880 }
+    pills:
+      - { text: "8 years", icon: cal, x: 800, y: 600 }
+      - { text: "Mud. Then rock.", icon: arrow, x: 560, y: 760, t_in: 2.0 }
+
+  - scene: CHI-S13
+    head: "The whole country *laughed*."
+    chars:
+      - { img: CHAR-213, x: 330, y: 1720, h: 1000 }
+      - { img: CHI_TRIO_SHEET_v02.png, crop: [70, 0, 495, 768], x: 790, y: 1760, h: 960, t_in: 0.7 }
+    pills:
+      - { text: "Pushing a river uphill?", icon: arrow, x: 540, y: 1860, t_in: 1.4 }
+
+  - scene: CHI-S14
+    head: "Downstream lies *St. Louis*."
+    card: { img: LOC-205, focus: [0.4, 0.4], zoom: [1.3, 1.05] }
+    chars:
+      - { img: CHAR-214, x: 540, y: 1890, w: 1000, t_in: 1.6 }
+    pills:
+      - { text: "Down the Mississippi", icon: pin, x: 560, y: 610 }
+
+  - scene: CHI-S15
+    head: "St. Louis *loses it*."
+    shake: 7
+    card: { img: LOC-205, focus: [0.6, 0.7], zoom: [1.1, 1.3] }
+    chars:
+      - { img: CHAR-205, x: 540, y: 1900, h: 1050 }
+
+  - scene: CHI-S16
+    head: "Missouri rushes to *court*."
+    card: { img: LOC-206, focus: [0.5, 0.5] }
+    chars:
+      - { img: CHAR-211, x: 820, y: 1840, h: 860, dz: -60 }
+      - { img: CHAR-206, x: [140, 520], y: 1890, h: 1000, walk: true, pop: false, t_in: 0.0 }
+
+  - scene: CHI-S17
+    head: "A giant faucet named *Chicago*."
+    card: { img: CART-202, fit: true, w: 860, h: 1070, zoom: [1.0, 1.06] }
+    chars:
+      - { img: CHI_TRIO_SHEET_v02.png, crop: [505, 0, 870, 768], x: 850, y: 1880, h: 700, t_in: 1.2 }
+    pills:
+      - { text: "Chicago", icon: drop, x: 330, y: 860, t_in: 1.0 }
+
+  - scene: CHI-S18
+    part: [0, 0.5]
+    head: "The case *drags on*."
+    card: { img: LOC-206, focus: [0.5, 0.45], zoom: 1.15 }
+    chars:
+      - { img: CHAR-211, x: 790, y: 1850, h: 860 }
+      - { img: CHI_TRIO_SHEET_v02.png, crop: [915, 0, 1330, 768], x: 300, y: 1880, h: 960, t_in: 0.5 }
+  - scene: CHI-S18
+    part: [0.5, 1]
+    head: "The engineers keep *digging*."
+    card: { img: LOC-203, focus: [0.5, 0.6], zoom: 1.15 }
+    chars:
+      - { img: CHAR-203, x: 540, y: 1890, h: 1000 }
+
+  - scene: CHI-S19
+    head: "One cold morning, they lift the *gate*."
+    card: { img: LOC-207, focus: [0.5, 0.45], zoom: [1.15, 1.0] }
+    chars:
+      - { img: CHAR-207, x: 290, y: 1880, h: 880 }
+      - { img: CHI_CHAR215_FRONT_v01.png, crop: [180, 0, 530, 768], x: 800, y: 1880, h: 960, t_in: 0.8 }
+    pills:
+      - { text: "January 1900", icon: cal, x: 760, y: 610 }
+
+  - scene: CHI-S20
+    head: "Then the twig *turns*."
+    card: { img: LOC-207, focus: [0.62, 0.82], zoom: 1.6, ry: 0, streaks: { y: [0.0, 1.0], dir: 1, reverse_at: 2.6, speed: 70, alpha: 0.5 } }
+    chars:
+      - { img: PROP-206, keys: [[0, 330, 1150, 0], [0.4, 620, 1150, 0], [0.62, 620, 1150, 180], [1.0, 360, 1150, 180]], w: 400, anchor: center, dz: 240, pop: false, still: true }
+      - { img: CHI_CHAR215_FRONT_v01.png, crop: [545, 0, 895, 768], x: 840, y: 1890, h: 760, t_in: 1.0 }
+
+  - scene: CHI-S21
+    head: "The river runs *backwards*."
+    card: { img: LOC-201, focus: [0.5, 0.55], tint: clean, zoom: [1.2, 1.0], streaks: { y: [0.6, 1.0], dir: -1, speed: 70 } }
+    chars:
+      - { img: CHAR-208, x: 300, y: 1880, h: 860, t_in: 1.4 }
+      - { img: CHI_CHAR207_ALT_v02.png, x: 800, y: 1880, h: 800, t_in: 1.8 }
+    pills:
+      - { text: "Away from the lake", icon: arrow, x: 560, y: 610, t_in: 1.0 }
+
+  - scene: CHI-S22
+    head: "The divide is a *speed bump*."
+    card: { img: DIAG-201, focus: [0.5, 0.55], zoom: [1.1, 1.0] }
+    chars:
+      - { img: CHI_CHAR215_FRONT_v01.png, crop: [910, 0, 1230, 768], x: 820, y: 1880, h: 820, t_in: 1.0 }
+
+  - scene: CHI-S23
+    head: "Dig deeper. Let gravity *work*."
+    card: { img: DIAG-201, focus: [0.55, 0.53], zoom: [1.2, 1.6] }
+    chars:
+      - { img: CHAR-201, x: 250, y: 1880, h: 920 }
+    pills:
+      - { text: "Water runs downhill", icon: drop, x: 700, y: 1500, t_in: 1.8 }
+
+  - scene: CHI-S24
+    head: "They built a bigger *drain*."
+    card: { img: DIAG-202, focus: [0.5, 0.55], zoom: [1.5, 1.0] }
+    sparkles: 7
+
+  - scene: CHI-S25
+    head: "It still runs backwards *today*."
+    card: { img: LOC-208, focus: [0.5, 0.5], zoom: [1.0, 1.12] }
+    chars:
+      - { img: CHI_CHAR209_ALT_v02.png, x: 780, y: 1880, h: 900 }
+
+  - scene: CHI-S26
+    head: "Now the carp want *in*."
+    card: { img: LOC-208, focus: [0.5, 0.62], zoom: 1.15, ry: 0 }
+    chars:
+      - { img: FX-202, x: 540, y: 1230, w: 880, anchor: center, dz: 240, still: true, pop: false, t_in: 2.6 }
+      - { img: CRT-201, x: [1150, 300], y: 1020, w: 460, anchor: center, dz: 120, flip: true, pop: false, t_in: 0.0 }
+      - { img: CHAR-209, x: 820, y: 1890, h: 700, t_in: 0.9 }
+    pills:
+      - { text: "Electric fence", icon: zap, x: 330, y: 610, t_in: 2.8 }
+
+  - scene: CHI-S27
+    head: "Now the river sends them *back*."
+    card: { img: LOC-208, focus: [0.5, 0.55], tint: gold, zoom: [1.05, 1.15] }
+    chars:
+      - { img: CRT-201, arc: { x: [180, 920], y: 1500, height: 600, time: 2.3 }, w: 470, anchor: center, dz: 0, pop: false, still: true, t_in: 0.5 }
+
+end:
+  head: "Meet the crew that flipped a *river*."
+  card: { img: CAST-200, fit: true, w: 980, h: 560, y: 1050, zoom: [1.0, 1.04] }
+  sparkles: 9

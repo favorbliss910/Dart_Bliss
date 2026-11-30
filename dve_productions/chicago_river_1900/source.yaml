@@ -101,6 +101,7 @@ chapters:
 assets:
   # ---------------- characters ----------------
   - id: CAST-200
+    status: "APPROVED / v01"
     category: cast sheet
     role: Chicago cast sheet (generate FIRST; attach it to every character below)
     identity_lock: "Two rows, same scale, feet visible, no labels: engineer, alderman, young digger, old digger, St. Louis citizen / lawyer, gate operator, mother, biologist."
@@ -119,6 +120,7 @@ assets:
       American biologist with a black bob, rectangular glasses, grey beanie, olive jacket and orange waders. Every
       character clearly different in height, build, head shape and colours. Wide 16:9 sheet. {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-201
+    status: "APPROVED / v02"
     version: 2
     category: human
     role: Chief engineer (fictional stand-in)
@@ -135,7 +137,7 @@ assets:
       his hip. Key colour background: solid cobalt blue. {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-202
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: human
     role: Sarcastic alderman
     description: Comic sceptic who delivers the 'teach the lake to dance' line.
@@ -151,7 +153,7 @@ assets:
       leaning back smugly. Key colour background: solid leaf green. {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-203
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: human
     role: Canal digger, young labourer
     description: Energetic foreground worker for the digging montage.
@@ -166,7 +168,7 @@ assets:
       both hands and nothing else. Key colour background: solid hot pink. {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-204
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: human
     role: Canal digger, veteran labourer
     description: Wiry older worker; contrast silhouette to CHAR-203.
@@ -181,7 +183,7 @@ assets:
       violet. {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-205
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: human
     role: St. Louis citizen (outraged, and the tiny man with the cup)
     description: Comic everyman of St. Louis; appears in person and inside the faucet cartoon.
@@ -197,7 +199,7 @@ assets:
       {NEG}
   - id: CHAR-206
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: human
     role: Missouri lawyer
     description: Rushes to court; brisk, theatrical.
@@ -213,7 +215,7 @@ assets:
       {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-207
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: human
     role: Gate operator
     description: Lifts the last gate on a cold January morning.
@@ -228,7 +230,7 @@ assets:
       pink. {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-208
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: human
     role: Worried citizen (mother at the tap)
     description: Grounds the epidemic beat in one human face; never shown ill.
@@ -243,7 +245,7 @@ assets:
       mood. Key colour background: solid cobalt blue. {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-209
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: human
     role: Present-day fisheries biologist
     description: Modern bookend at the electric barrier.
@@ -259,7 +261,7 @@ assets:
       {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CRT-201
     version: 2
-    status: "APPROVED / v01 · v02 style refresh requested"
+    status: "APPROVED / v02"
     category: creature
     role: Invasive carp (bighead/silver carp)
     description: The twist antagonists; slightly comic, determined swimmers.
@@ -271,6 +273,7 @@ assets:
       comically determined frown. Thick bold black outline, bright clean colours, recognisable species anatomy. Key
       colour background: solid hot pink. {PROP_FMT} {STYLE} {NEG}
   - id: CHAR-210
+    status: "APPROVED / v01"
     category: human
     role: Laughing council members (crowd, 4 distinct men)
     identity_lock: "Four different 1890s councilmen side by side: thin with spectacles, tall with a beard, short round with a top hat, young with a moustache; all laughing."
@@ -281,6 +284,7 @@ assets:
       with a waxed moustache in a tan suit holding his belly. Different heights, builds, head shapes and colours, full
       bodies with feet visible, no text. Key colour background: solid cyan. Only these characters in the image, full bodies from head to feet, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, so it can be keyed out. {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-211
+    status: "APPROVED / v01"
     category: human
     role: Judge (courtroom, c. 1900)
     identity_lock: "Elderly judge; long white beard; bushy white brows; black robe; wooden gavel; weary sceptical look."
@@ -300,6 +304,7 @@ assets:
       rider visible, side three-quarter view, recognisable horse anatomy. Key colour background: solid hot pink.
       {PROP_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-213
+    status: "APPROVED / v01"
     category: human
     role: Newsboy (1890s)
     identity_lock: "Boy about twelve; oversized newsboy cap; freckles; gap-toothed shout; canvas paper satchel; waving a folded blank newspaper."
@@ -311,6 +316,7 @@ assets:
       newspaper with blank columns and no lettering above his head. Key colour background: solid violet.
       {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-214
+    status: "APPROVED / v01"
     category: human
     role: St. Louis onlookers (crowd, 3 distinct people)
     identity_lock: "Three different 1890s St. Louis residents reacting in shock: a woman with a parasol, an elderly man with a cane, a dock worker with rolled sleeves."
@@ -321,6 +327,7 @@ assets:
       jaw dropped. Different heights, builds and colours, full bodies with feet visible, no text. Key colour background:
       solid sun yellow. Only these characters in the image, full bodies from head to feet, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, so it can be keyed out. {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-215
+    status: "APPROVED / v01"
     category: human
     role: Chief engineer, winter variant (S19 gate scene)
     identity_lock: "Same identity as CHAR-201 (head, moustache, hair, eyes) in a long dark overcoat over the teal waistcoat; brown scarf; checking a brass pocket watch."

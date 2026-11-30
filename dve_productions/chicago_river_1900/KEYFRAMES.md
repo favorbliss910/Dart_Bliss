@@ -39,7 +39,7 @@ Generate an image: Close view of a stone sewer outfall on the bank of a murky ol
 > Which is where the city got its drinking water.
 
 - **Save as:** `CHI_S03_KEY_v01.png`
-- **Attach first:** `CHI_LOC202_PLATE_v01.png`, `CHI_CHAR208_FRONT_v01.png`
+- **Attach first:** `CHI_LOC202_PLATE_v01.png`, `CHI_CHAR208_FRONT_v02.png`
 - **Shows:** Split depth: lake and intake crib behind; CHAR-208 in foreground lifting a murky glass to the light.
 
 ```text
@@ -51,7 +51,7 @@ Generate an image: A young 1890s mother in a cream shirtwaist, long green skirt 
 > Every few summers, typhoid and cholera ripped through town, and thousands of people died.
 
 - **Save as:** `CHI_S04_KEY_v01.png`
-- **Attach first:** `CHI_LOC201_PLATE_v01.png`, `CHI_CHAR208_FRONT_v01.png`
+- **Attach first:** `CHI_LOC201_PLATE_v01.png`, `CHI_CHAR208_FRONT_v02.png`
 - **Shows:** Street-level row of brick houses by the river; shuttered windows; a black mourning wreath on one door; CHAR-208 small at a doorway, head bowed.
 
 ```text
@@ -63,7 +63,7 @@ Generate an image: A quiet 1890s Chicago street of brick row houses near a murky
 > So the city does what any sane person would do. It hires engineers and tells them to fix it.
 
 - **Save as:** `CHI_S05_KEY_v01.png`
-- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR202_FRONT_v01.png`, `CHI_PROP201_FRONT_v01.png`
+- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR201_FRONT_v02.png`, `CHI_CHAR202_FRONT_v02.png`, `CHI_PROP201_FRONT_v01.png`
 - **Shows:** Wide chamber; CHAR-201 entering from left with the rolled plan; CHAR-202 seated front row, arms folded.
 
 ```text
@@ -75,7 +75,7 @@ Generate an image: Inside a wood-panelled 1890s Chicago council chamber with arc
 > And the chief engineer stands up and says the plan. Dig a canal. Twenty-eight miles long. And make the river flow the other way.
 
 - **Save as:** `CHI_S06_KEY_v01.png`
-- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_PROP201_FRONT_v01.png`
+- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR201_FRONT_v02.png`, `CHI_PROP201_FRONT_v01.png`
 - **Shows:** Medium shot; CHAR-201 at the easel pointing at the unrolled plan; plan occupies right half.
 
 ```text
@@ -87,7 +87,7 @@ Generate an image: Medium shot in a wood-panelled 1890s council chamber: a tall 
 > The room goes quiet.
 
 - **Save as:** `CHI_S07_KEY_v01.png`
-- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR202_FRONT_v01.png`
+- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR202_FRONT_v02.png`, `CHI_CHAR201_FRONT_v02.png`
 - **Shows:** Medium two-shot with empty space between them; alderman foreground left, engineer background right.
 
 ```text
@@ -99,7 +99,7 @@ Generate an image: A comic pause in a wood-panelled 1890s council chamber: in th
 > Then an alderman goes, "Sure. And next week, we'll teach the lake to dance." Everybody laughs.
 
 - **Save as:** `CHI_S08_KEY_v01.png`
-- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR202_FRONT_v01.png`
+- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR202_FRONT_v02.png`, `CHI_CHAR210_FRONT_v01.png`
 - **Shows:** Medium close-up on CHAR-202 smirking; a small inset thought-bubble of a lake wave in a top hat doing a jig.
 
 ```text
@@ -111,7 +111,7 @@ Generate an image: Medium close-up of a stocky bald alderman with grey mutton-ch
 > The engineer just smiles.
 
 - **Save as:** `CHI_S09_KEY_v01.png`
-- **Attach first:** `CHI_LOC204_PLATE_v01.png`
+- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR201_FRONT_v02.png`
 - **Shows:** Close-up of CHAR-201's face and moustache; window light catching his eyes.
 
 ```text
@@ -147,7 +147,7 @@ Generate an image: Top-down close-up of still, murky olive-brown river water wit
 > So for eight years, thousands of men dig. Through mud. Through solid rock.
 
 - **Save as:** `CHI_S12_KEY_v01.png`
-- **Attach first:** `CHI_LOC203_PLATE_v01.png`, `CHI_CHAR203_FRONT_v01.png`, `CHI_CHAR204_FRONT_v01.png`
+- **Attach first:** `CHI_LOC203_PLATE_v01.png`, `CHI_CHAR203_FRONT_v02.png`, `CHI_CHAR204_FRONT_v02.png`
 - **Shows:** Deep trench to a vanishing point; CHAR-203 shovelling mud in foreground left, CHAR-204 swinging a pick at limestone right; many varied small workers in the distance.
 
 ```text
@@ -159,7 +159,7 @@ Generate an image: A deep straight 1890s canal construction trench receding to a
 > Newspapers across the country run cartoons of a man pushing a river uphill with a broom.
 
 - **Save as:** `CHI_S13_KEY_v01.png`
-- **Attach first:** nothing (no approved references in this shot yet)
+- **Attach first:** `CHI_CHAR213_FRONT_v01.png`
 - **Shows:** Several newspapers fan in; the top one fills frame showing CART-201.
 
 ```text
@@ -183,7 +183,7 @@ Generate an image: A simple illustrated parchment-style map of the state of Illi
 > St. Louis loses it. "Chicago is going to flush its toilet on our heads!"
 
 - **Save as:** `CHI_S15_KEY_v01.png`
-- **Attach first:** `CHI_LOC205_PLATE_v01.png`, `CHI_CHAR205_FRONT_v01.png`
+- **Attach first:** `CHI_LOC205_PLATE_v01.png`, `CHI_CHAR205_FRONT_v02.png`, `CHI_CHAR214_FRONT_v01.png`
 - **Shows:** CHAR-205 centre, shouting upward and shaking a fist; steamboats and levee behind.
 
 ```text
@@ -195,7 +195,7 @@ Generate an image: On the 1890s St. Louis riverfront with a cobblestone levee, w
 > The state of Missouri rushes to court.
 
 - **Save as:** `CHI_S16_KEY_v01.png`
-- **Attach first:** `CHI_LOC206_PLATE_v01.png`, `CHI_CHAR206_FRONT_v01.png`
+- **Attach first:** `CHI_LOC206_PLATE_v01.png`, `CHI_CHAR206_FRONT_v02.png`, `CHI_CHAR211_FRONT_v01.png`
 - **Shows:** CHAR-206 mid-stride entering the courtroom, papers flying.
 
 ```text
@@ -207,7 +207,7 @@ Generate an image: A very tall thin lawyer in a black frock coat, striped trouse
 > A cartoon shows a giant faucet labeled Chicago, and a tiny man in St. Louis holding a cup.
 
 - **Save as:** `CHI_S17_KEY_v01.png`
-- **Attach first:** `CHI_CHAR205_FRONT_v01.png`, `CHI_CART202_FRONT_v01.png`
+- **Attach first:** `CHI_CHAR205_FRONT_v02.png`, `CHI_CART202_FRONT_v01.png`
 - **Shows:** Newspaper fills frame; CART-202 panel centred.
 
 ```text
@@ -219,7 +219,7 @@ Generate an image: A cream 1890s newspaper page filling the frame with blank gre
 > The court case drags on. The engineers keep digging.
 
 - **Save as:** `CHI_S18_KEY_v01.png`
-- **Attach first:** `CHI_LOC203_PLATE_v01.png`, `CHI_CHAR206_FRONT_v01.png`, `CHI_CHAR203_FRONT_v01.png`
+- **Attach first:** `CHI_LOC203_PLATE_v01.png`, `CHI_CHAR206_FRONT_v02.png`, `CHI_CHAR203_FRONT_v02.png`, `CHI_CHAR211_FRONT_v01.png`
 - **Shows:** Vertical split: top half courtroom with paper stack growing; bottom half canal trench with digger.
 
 ```text
@@ -231,7 +231,7 @@ Generate an image: A vertical split composition: in the top half a tall thin law
 > Then, one cold January morning, with a court order on the way, the engineers quietly lift the last gate.
 
 - **Save as:** `CHI_S19_KEY_v01.png`
-- **Attach first:** `CHI_LOC207_PLATE_v01.png`, `CHI_CHAR207_FRONT_v01.png`
+- **Attach first:** `CHI_LOC207_PLATE_v01.png`, `CHI_CHAR207_FRONT_v02.png`, `CHI_CHAR215_FRONT_v01.png`
 - **Shows:** Wide shot of the gate; CHAR-207 at the wheel left; CHAR-201 watching with pocket watch; a tiny rider with papers far on the road.
 
 ```text
@@ -255,7 +255,7 @@ Generate an image: Top-down close-up of dark canal water with thin ice at the ed
 > The river is running backwards. Away from the lake. Away from the drinking water. And the deaths drop. Fast.
 
 - **Save as:** `CHI_S21_KEY_v01.png`
-- **Attach first:** `CHI_LOC201_PLATE_v01.png`, `CHI_CHAR208_FRONT_v01.png`
+- **Attach first:** `CHI_LOC201_PLATE_v01.png`, `CHI_CHAR208_FRONT_v02.png`
 - **Shows:** Wide river bend (LOC-201) with clean blue flowing away from the lake; inset or foreground CHAR-208 holding a clear glass, relieved.
 
 ```text
@@ -279,7 +279,7 @@ Generate an image: Educational side cross-section: a blue lake on the right, a v
 > And water doesn't care about maps. It only runs downhill. So the engineers dug the canal deeper than the lake, and gravity did the rest.
 
 - **Save as:** `CHI_S23_KEY_v01.png`
-- **Attach first:** `CHI_DIAG201_DIAG_v01.png`
+- **Attach first:** `CHI_CHAR201_FRONT_v02.png`, `CHI_DIAG201_DIAG_v01.png`
 - **Shows:** Same diagram; a canal notch cut through the bump below lake level; CHAR-201 small at the edge pointing.
 
 ```text
@@ -315,7 +315,7 @@ Generate an image: A present-day straight concrete-walled canal with clean blue-
 > But now the Mississippi's invasive carp have found the same canal, and they want to go the other way. So Chicago built an electric fence in the water.
 
 - **Save as:** `CHI_S26_KEY_v01.png`
-- **Attach first:** `CHI_LOC208_PLATE_v01.png`, `CHI_CRT201_FRONT_v01.png`, `CHI_CHAR209_FRONT_v01.png`, `CHI_FX202_FRONT_v01.png`
+- **Attach first:** `CHI_LOC208_PLATE_v01.png`, `CHI_CRT201_FRONT_v02.png`, `CHI_CHAR209_FRONT_v02.png`, `CHI_FX202_FRONT_v01.png`
 - **Shows:** Underwater cross-section: a school of carp swimming right (toward the lake); glowing barrier band ahead; CHAR-209 above water on the bank, watching.
 
 ```text
@@ -327,7 +327,7 @@ Generate an image: An underwater cross-section view of a modern concrete canal: 
 > Chicago sent its problems down the river. Now the river is sending them back.
 
 - **Save as:** `CHI_S27_KEY_v01.png`
-- **Attach first:** `CHI_LOC208_PLATE_v01.png`, `CHI_CRT201_FRONT_v01.png`
+- **Attach first:** `CHI_LOC208_PLATE_v01.png`, `CHI_CRT201_FRONT_v02.png`
 - **Shows:** Wide canal; a big flow streak heading left, a carp leaping upstream heading right; mirrored composition.
 
 ```text
