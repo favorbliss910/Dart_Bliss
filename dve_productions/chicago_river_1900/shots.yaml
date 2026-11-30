@@ -1,0 +1,173 @@
+# Shot plan for render.py, built only from APPROVED images in 02_REFERENCE.
+# Scenes whose own assets are not generated yet reuse the nearest approved plate (noted per shot).
+# Coordinates are 1080x1920 frame pixels at character depth. cam.pan moves the view (frame px, k = 1);
+# plates move at parallax k = 0.6. zoom/pan/roll take a single value or [start, end].
+shots:
+  - scene: CHI-S01
+    plate: LOC-201
+    cam: { zoom: [1.35, 1.08], pan: [[0, 120], [0, 0]], roll: [-5, 0] }
+    streaks: { y: [1250, 1850], dir: 1, reverse_at: 0.75, speed: 70 }
+
+  - scene: CHI-S02
+    plate: LOC-201
+    cam: { zoom: [1.08, 1.6], pan: [[0, 0], [380, 600]] }
+    streaks: { y: [1250, 1850], dir: 1, speed: 70, alpha: 0.4 }
+
+  - scene: CHI-S03
+    plate: LOC-202
+    cam: { zoom: [1.0, 1.08], pan: [[0, -60], [0, 0]] }
+    layers:
+      - { asset: CHAR-208, x: 600, y: 1900, h: 1250, t_in: 0.1 }
+
+  - scene: CHI-S04
+    plate: LOC-201
+    tint: dark
+    cam: { zoom: [1.05, 1.12] }
+    layers:
+      - { asset: CHAR-208, x: 330, y: 1640, h: 620, t_in: 0.3 }
+
+  # Council chamber: the engineer (CHAR-201) and alderman (CHAR-202) are not generated yet, so the room plays empty.
+  - scene: CHI-S05
+    plate: LOC-204
+    cam: { zoom: [1.12, 1.05], pan: [[-140, 0], [120, 0]], roll: [3, -2] }
+
+  - scene: CHI-S06
+    plate: LOC-204
+    cam: { zoom: [1.05, 1.45], pan: [[0, 0], [-60, 260]] }
+    layers:
+      - { asset: PROP-201, x: 505, y: 1080, w: 330, t_in: 0.6, anchor: center, shadow: false }
+
+  - scene: CHI-S07
+    plate: LOC-204
+    cam: { zoom: 1.45, pan: [-60, 260] }
+    layers:
+      - { asset: PROP-201, x: 505, y: 1080, w: 330, anchor: center, shadow: false, pop: false }
+
+  - scene: CHI-S08
+    plate: LOC-204
+    cam: { zoom: [1.3, 1.15], pan: [[60, 0], [0, 0]] }
+    shake: 6
+
+  - scene: CHI-S09
+    plate: LOC-204
+    cam: { zoom: [1.15, 1.3], pan: [[0, 0], [-200, -100]] }
+
+  # Pancake-flat city: no dedicated art yet; a level, wide drift over the river city.
+  - scene: CHI-S10
+    plate: LOC-201
+    cam: { zoom: 1.12, pan: [[-160, -200], [160, -200]] }
+
+  # The stick (PROP-206) is not generated yet: a slow overhead drift on the still water.
+  - scene: CHI-S11
+    plate: LOC-201
+    cam: { zoom: [1.7, 1.8], pan: [[0, 700], [0, 700]] }
+    streaks: { y: [0, 1920], dir: 1, speed: 12, alpha: 0.3, count: 10 }
+
+  - scene: CHI-S12
+    plate: LOC-203
+    cam: { zoom: [1.0, 1.25], pan: [[0, 100], [0, -150]] }
+    layers:
+      - { asset: CHAR-203, x: 290, y: 1900, h: 1120, t_in: 0.1, k: 1.15 }
+      - { asset: CHAR-204, x: 800, y: 1860, h: 1020, t_in: 1.3, k: 1.1 }
+
+  # Broom cartoon (CART-201) is not generated yet: stay with the diggers.
+  - scene: CHI-S13
+    plate: LOC-203
+    cam: { zoom: [1.25, 1.35], pan: [[0, -150], [0, -220]] }
+    shake: 3
+    layers:
+      - { asset: CHAR-203, x: 290, y: 1900, h: 1120, k: 1.15, pop: false }
+      - { asset: CHAR-204, x: 800, y: 1860, h: 1020, k: 1.1, pop: false }
+
+  # Map (S14) not generated: follow the river down to St. Louis instead.
+  - scene: CHI-S14
+    plate: LOC-205
+    cam: { zoom: [1.4, 1.1], pan: [[-200, -500], [0, 150]] }
+
+  # St. Louis citizen (CHAR-205) not generated yet.
+  - scene: CHI-S15
+    plate: LOC-205
+    cam: { zoom: [1.1, 1.35], pan: [[0, 150], [200, 300]] }
+    shake: 8
+
+  - scene: CHI-S16
+    plate: LOC-206
+    cam: { zoom: [1.05, 1.15], pan: [[-80, 0], [80, 0]] }
+    layers:
+      - { asset: CHAR-206, x: [120, 760], y: 1880, h: 1150, walk: true, t_in: 0.0, pop: false, life: false }
+
+  - scene: CHI-S17
+    bg: [0.96, 0.93, 0.86]
+    cam: { zoom: 1.3, pan: [[0, -330], [0, 330]] }
+    layers:
+      - { asset: CART-202, type: card, x: 540, y: 960, w: 960, anchor: center, shadow: false, life: false, t_in: 0.05 }
+
+  - scene: CHI-S18
+    part: [0, 0.5]
+    plate: LOC-206
+    cam: { zoom: [1.1, 1.2] }
+    layers:
+      - { asset: CHAR-206, x: 560, y: 1880, h: 1150, pop: false }
+  - scene: CHI-S18
+    part: [0.5, 1]
+    plate: LOC-203
+    cam: { zoom: [1.1, 1.2], pan: [[0, 0], [0, -100]] }
+    layers:
+      - { asset: CHAR-203, x: 540, y: 1900, h: 1150, pop: false }
+
+  # Gate plate (LOC-207) not generated yet: the canal cut in a cold dawn grade with snow.
+  - scene: CHI-S19
+    plate: LOC-203
+    tint: cold
+    snow: true
+    cam: { zoom: [1.35, 1.15], pan: [[0, -200], [0, 0]] }
+    layers:
+      - { asset: CHAR-207, x: 540, y: 1880, h: 1180, t_in: 0.2 }
+
+  # Twig (PROP-206) not generated yet: the water itself stops and turns.
+  - scene: CHI-S20
+    plate: LOC-201
+    tint: cold
+    cam: { zoom: [1.8, 1.85], pan: [[0, 700], [-40, 700]] }
+    streaks: { y: [0, 1920], dir: 1, reverse_at: 0.55, speed: 90, alpha: 0.6, count: 18 }
+
+  - scene: CHI-S21
+    plate: LOC-201
+    tint: clean
+    cam: { zoom: [1.3, 1.02], pan: [[0, 300], [0, 0]], roll: [0, -3] }
+    streaks: { y: [1250, 1850], dir: -1, speed: 80 }
+    layers:
+      - { asset: CHAR-208, x: 800, y: 1920, h: 980, t_in: 1.2, k: 1.2 }
+
+  - scene: CHI-S22
+    plate: DIAG-201
+    cam: { zoom: 1.15, pan: [[120, 0], [-120, 0]] }
+
+  - scene: CHI-S23
+    plate: DIAG-201
+    cam: { zoom: [1.15, 1.75], pan: [[0, 0], [60, 40]] }
+
+  - scene: CHI-S24
+    plate: DIAG-202
+    cam: { zoom: [1.7, 1.0], pan: [[0, 60], [0, 0]] }
+
+  - scene: CHI-S25
+    plate: LOC-208
+    cam: { zoom: [1.0, 1.15], roll: [-4, 0] }
+
+  - scene: CHI-S26
+    plate: LOC-208
+    cam: { zoom: [1.1, 1.2], pan: [[0, 200], [0, 250]] }
+    layers:
+      - { asset: FX-202, x: 540, y: 1300, w: 1250, anchor: center, shadow: false, life: false, t_in: 2.6, alpha_in: 0.6, pop: false }
+      - { asset: CHAR-209, x: 880, y: 1900, h: 740, t_in: 0.8, k: 1.15 }
+      - { asset: CRT-201, x: [1300, 250], y: 1520, w: 520, anchor: center, shadow: false, t_in: 0.0, pop: false }
+
+  - scene: CHI-S27
+    plate: LOC-208
+    tint: gold
+    fade_out: 1.2
+    cam: { zoom: [1.15, 1.25] }
+    streaks: { y: [1200, 1900], dir: -1, speed: 70 }
+    layers:
+      - { asset: CRT-201, arc: { x: [150, 950], y: 1600, height: 650, time: 2.2 }, w: 480, anchor: center, shadow: false, flip: true, t_in: 0.3, pop: false, life: false }
