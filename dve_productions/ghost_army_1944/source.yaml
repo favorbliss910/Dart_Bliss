@@ -1,0 +1,993 @@
+story:
+  id: GHO
+  prefix: GHOST
+  title: "The rubber army | 1944-1945"
+  era: "Western Europe (France, Belgium, Luxembourg, Germany), 1944 to March 1945; final beat about 50 years later."
+
+analysis:
+  purpose: >-
+    Show how a unit of artists fooled the enemy by faking the reports a general relies on (aerial views, radio traffic
+    and rumours), and so protected a real river crossing. The final irony is that it was kept secret for decades.
+  tone: >-
+    Heist comedy inside a war story. The mockery and the inflation scenes are playful. The Rhine and the general's
+    challenge carry real stakes. There is no combat violence on screen: the threat is implied by guns turning and
+    boats crossing safely.
+  beats:
+    - "Hook: an army mostly made of rubber."
+    - "Problem: too long a front, too few soldiers; attacks are a guessing game."
+    - "Solution: recruit 1,100 artists; secret unit; pumps, speakers, patches."
+    - "Ridicule: 'balloon boys'; the artists smile."
+    - "First show: empty forest at 3 a.m.; inflation; sound effects; division at sunrise."
+    - "Twist: not to scare, but to pin the enemy in place."
+    - "Stranger: patch swaps, cafe gossip, radio 'signatures'."
+    - "Climax: the Rhine; rubber army upstream; the general's 'pool toy' challenge."
+    - "Payoff: recon plane is fooled; the enemy shifts; real boats cross safely downstream."
+    - "Explanation: generals see reports; fake the reports, fake the army; magic-trick misdirection."
+    - "Coda: 20+ shows, thousands of lives; classified for 50 years."
+  facts:
+    - claim: "A US unit used inflatable tanks, sound and radio deception in Europe, 1944-45."
+      status: "Correct"
+      note: "This is the 23rd Headquarters Special Troops, the 'Ghost Army'. Its companies covered camouflage and inflatables, sonic deception and radio deception."
+    - claim: "About 1,100 men, many of them artists, including a future fashion designer."
+      status: "Correct in outline"
+      note: "The unit is usually given as about 1,100. Members included future artists and designers. CHAR-003 is a fictional stand-in, so do not depict or name the real designer."
+    - claim: "Inflatables light enough for a few men to carry."
+      status: "Correct"
+      note: "This is well documented. The famous photo of men lifting an inflatable tank is real but copyrighted, so do not copy its composition."
+    - claim: "Speakers broadcast recorded engine, track and construction sounds."
+      status: "Correct"
+      note: "Sonic deception used recordings played through powerful speakers mounted on half-tracks. 'Somebody named Dave' is a comic invention."
+    - claim: "Patch swaps, cafe gossip and imitating radio operators' rhythm."
+      status: "Correct in outline"
+      note: "Impersonation of other units (patches, vehicle markings) and spoof radio traffic mimicking operators' 'fist' are documented. The specific Thursday line is dramatised."
+    - claim: "Rhine crossing, March 1945: rubber army farther up the river; real crossing downstream."
+      status: "Correct in outline / verify geography"
+      note: "Operation Viersen supported the Ninth Army's Rhine crossing in late March 1945. Check the exact relative positions (upstream/south) against a reliable source before drawing any map."
+    - claim: "German recon plane photographs the decoys; Germans shift guns and reserves; 'not one shot'."
+      status: "Simplified"
+      note: "The deception is credited with drawing German attention, and the crossing met lighter resistance. 'Not one shot' is an exaggeration. Keep the art implied (no shots fired) and consider softening the voiceover."
+    - claim: "The general's 'pool toy' line; the poke and the wobble."
+      status: "Dramatised"
+      note: "This is an illustrative scene. CHAR-009 is a fictional general and represents no specific officer."
+    - claim: "More than twenty operations; historians credit it with saving thousands of lives; classified about 50 years."
+      status: "Correct in outline"
+      note: "About 20+ operations is commonly cited, and the files were declassified in the mid-1990s. Verify the wording for 'saved thousands' (it is an estimate)."
+  assumptions:
+    - "This story reuses the approved R03 cast sheet (style bible p. 6) as concept approval for CHAR-001 to CHAR-010. Each one still needs an individual full-body plate before animation (the Anchor Rule)."
+    - "CHAR-004's identity lock is taken word for word from the style bible's registry example (p. 26)."
+    - "German personnel and aircraft carry no national insignia and no swastika. They are identified by uniform cut, the leather flight jacket and the aircraft silhouette only. This is a deliberate change from any insignia visible on the R03 sheet."
+    - "Patches are invented generic shapes and colours. They do not reproduce real unit insignia."
+    - "Delivery is a 9:16 vertical short, matching the engine guide."
+    - "Casting follows the owner's preference: the period US cast is mainly fictional Caucasian. No real unit member is depicted."
+
+art_direction:
+  summary: >-
+    War palette of olive, khaki, navy, amber and rust, with sky blue for outdoor contrast. The decoys get a subtly
+    glossier, slightly brighter olive than real equipment and a faint rubbery sheen. Up close the audience can tell
+    them apart, but from the sky they look real. That difference is the visual thesis. Night scenes are indigo with
+    amber work lights. The Rhine dawn is pink-gold mist.
+  palette:
+    - { name: Ink, hex: "#16151D", use: "Contours" }
+    - { name: Olive, hex: "#78813B", use: "Uniforms, real vehicles, tents" }
+    - { name: Decoy olive, hex: "#8A9A45", use: "Inflatables only (slightly brighter, glossier)" }
+    - { name: Khaki, hex: "#C8AE62", use: "Canvas, webbing, maps" }
+    - { name: Leather, hex: "#9D592F", use: "Boots, belts, pilot jacket" }
+    - { name: Navy, hex: "#1F2E5A", use: "Night sky, radio truck interior" }
+    - { name: Amber, hex: "#FFB547", use: "Work lights, cafe lamps, dawn glow" }
+    - { name: Rust, hex: "#A8502A", use: "Rooftops, crates, warning accents" }
+    - { name: Sky blue, hex: "#6EC1F0", use: "Day skies, river surface" }
+    - { name: Dawn pink, hex: "#F7A98B", use: "Rhine dawn mist" }
+    - { name: Rubber yellow, hex: "#F2C230", use: "Flotation vest (CHAR-004), pump details" }
+  light: >-
+    Day: upper-left sun with cool shadows. Forest night: indigo with amber work lights and moonlight rims. Rhine:
+    low dawn back-light through pink mist. Archive coda: cool overhead light, dusty.
+  wardrobe: >-
+    1944-45 US Army olive drab field uniforms, M1-style rounded helmets, field jackets, canvas webbing, brown boots;
+    the general in an officer's service jacket and peaked cap (generic insignia only). German pilot: brown leather
+    flight jacket with fur collar, flying helmet and goggles, no insignia.
+  world: >-
+    European forests and fields, stone villages with cafes, wide river with far bank, canvas trucks, half-tracks with
+    large speakers (generic), radio sets, inflatable tanks/trucks/guns, period aircraft silhouettes. No modern objects.
+  tone_rules: >-
+    Comic in the mockery and inflation beats, sincere at the Rhine. No blood, wounds, explosions on people or fighting.
+    Threat is implied only by turning guns and tense faces.
+
+chapters:
+  - { id: A, z: 0, purpose: "Hook and the strategic problem" }
+  - { id: B, z: 3000, purpose: "Recruiting the artists and the mockery" }
+  - { id: C, z: 6000, purpose: "First show in the forest" }
+  - { id: D, z: 9000, purpose: "Why: pinning the enemy; patches, cafes, radio" }
+  - { id: E, z: 12000, purpose: "The Rhine: setup and the general's challenge" }
+  - { id: F, z: 15000, purpose: "Dawn: recon fooled; real crossing" }
+  - { id: G, z: 18000, purpose: "Explanation, results and the secret" }
+
+assets:
+  # ---------------- characters (R03 cast) ----------------
+  - id: CHAR-001
+    category: human
+    role: The lead artist (military illustrator)
+    description: The audience's guide; always sketching.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Young adult, slim athletic; soft-oval head; fair skin; tousled wavy auburn hair; E02 bright eyes; easy lopsided grin; pencil tucked behind ear."
+    wardrobe_lock: "Olive field uniform, sleeves rolled, brown boots, canvas webbing; signature prop: spiral sketch pad (blank pages)."
+    prompt: >-
+      Create a single full-body original cartoon young American soldier-artist in Europe, 1944, early twenties, slim
+      athletic build, soft oval head, fair skin, tousled wavy auburn hair, a pencil tucked behind one ear, round bright
+      eyes and an easy lopsided grin. Olive field uniform with rolled sleeves, canvas webbing belt, brown leather boots.
+      Holds an open spiral sketch pad with blank pages. Key colour background: solid cobalt blue. {CHAR_FMT} {STYLE}
+      {NEG}
+  - id: CHAR-002
+    category: human
+    role: The sculptor (prop builder)
+    description: Broad, gentle giant who handles the inflatables.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Broad stocky body; broad square head; fair ruddy skin; full red-brown beard; E04 kind almond eyes; big hands."
+    wardrobe_lock: "Olive cap, olive shirt, khaki canvas work apron with paint splotches and tools in pockets, brown boots."
+    prompt: >-
+      Create a single full-body original cartoon American soldier-sculptor in Europe, 1944, adult in his thirties, broad
+      stocky body with big hands, broad square head, fair ruddy skin, a full red-brown beard, kind almond-shaped eyes and
+      a proud grin. Olive soft cap, olive shirt, a khaki canvas work apron with yellow and olive paint splotches and tools
+      in the pockets, brown boots. Hands on hips. Key colour background: solid sun yellow. {CHAR_FMT} {STYLE} {NEG}
+  - id: CHAR-003
+    category: human
+    role: The fashion designer (unit artist, fictional stand-in)
+    description: Elegant, precise; in charge of patches.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Tall slender; long oval head; fair skin; neat dark swept-back hair; E03 discerning half-lidded eyes; sharp cheekbones; small confident smile."
+    wardrobe_lock: "Perfectly pressed olive uniform, yellow tailor's tape measure around neck, brown boots; carries a rolled fabric/patch swatch roll."
+    prompt: >-
+      Create a single full-body original cartoon American soldier who is a fashion designer in civilian life, Europe 1944,
+      mid-twenties, tall and slender, long oval head, fair skin, neat dark swept-back hair, discerning half-lidded eyes,
+      sharp cheekbones and a small confident smile. Immaculately pressed olive uniform, a yellow tailor's tape measure
+      draped around his neck, brown boots. Holds a rolled bundle of cloth swatches. Key colour background: solid hot pink.
+      {CHAR_FMT} {STYLE} {NEG}
+  - id: CHAR-004
+    category: human
+    role: The river-crossing soldier (anxious infantryman)
+    description: Represents the real army whose lives are at stake.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Soft square head; dark-blond hair; freckles; E02 eyes; compact young-adult silhouette."
+    wardrobe_lock: "Olive period uniform; yellow vintage flotation vest; rounded helmet; brown boots."
+    prompt: >-
+      Create a single full-body original cartoon young American infantryman, 1944-45 Europe, fair skin, short dark-blond
+      hair, soft square face, faint freckles, wide round open eyes and a worried but determined expression. He wears an
+      olive uniform, yellow vintage flotation vest, rounded helmet and brown boots. Tense upright pose, gripping his vest
+      straps; both feet visible. Key colour background: solid red. {CHAR_FMT} {STYLE} {NEG}
+  - id: CHAR-005
+    category: human
+    role: The painter (camouflage artist)
+    description: Energetic, messy; paints decoy markings.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Short wiry; round head; fair freckled skin; wild curly orange hair; E06 round wire glasses; huge excited grin."
+    wardrobe_lock: "Olive uniform spattered with paint, brown boots; signature props: wooden palette and brush."
+    prompt: >-
+      Create a single full-body original cartoon American camouflage painter-soldier in Europe, 1944, early twenties,
+      short and wiry, round head, fair freckled skin, wild curly orange hair, round wire glasses with eyes clearly
+      visible, a huge excited grin. Olive uniform spattered with paint, brown boots. Holds a wooden painter's palette
+      and a brush dripping olive paint. Key colour background: solid cyan. {CHAR_FMT} {STYLE} {NEG}
+  - id: CHAR-006
+    category: human
+    role: The sergeant (operations leader)
+    description: Loud, commanding; the one yelling at 'Dave'.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Barrel-chested, short legs; broad square head; fair ruddy skin; thick dark moustache; E03 narrowed eyes when shouting; big open shouting mouth."
+    wardrobe_lock: "Rounded helmet, olive field jacket with generic stripes (no real unit insignia), webbing, brown boots."
+    prompt: >-
+      Create a single full-body original cartoon American army sergeant in Europe, 1944, in his forties, barrel-chested
+      with short legs, broad square head, fair ruddy skin, a thick dark moustache, narrowed eyes and a wide-open shouting
+      mouth, pointing forcefully with one arm. Rounded helmet, olive field jacket with generic chevron stripes, canvas
+      webbing and brown boots. Key colour background: solid violet. {CHAR_FMT} {STYLE} {NEG}
+  - id: CHAR-007
+    category: human
+    role: The sound engineer (audio deception)
+    description: Runs the giant speakers.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Medium build; long oval head; fair skin; bushy dark curly hair; E06 thick dark glasses; focused tongue-out concentration."
+    wardrobe_lock: "Olive uniform, big period headphones around neck, brown boots; signature prop: wire spool and a small control box."
+    prompt: >-
+      Create a single full-body original cartoon American soldier sound engineer in Europe, 1944, mid-twenties, medium
+      build, long oval head, fair skin, bushy dark curly hair, thick dark-rimmed glasses with eyes visible, a focused
+      concentrating expression. Olive uniform, large period headphones around his neck, brown boots. Holds a spool of
+      wire and a small metal control box with knobs. Key colour background: solid leaf green. {CHAR_FMT} {STYLE} {NEG}
+  - id: CHAR-008
+    category: human
+    role: The radio operator (fake transmissions)
+    description: Taps out messages in borrowed 'handwriting'.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Slim; soft-square head; fair skin; short neat dark hair; E06 round glasses; calm sly half-smile."
+    wardrobe_lock: "Olive uniform, headphones on, brown boots; sits at a period radio set with a telegraph key."
+    prompt: >-
+      Create a single full-body original cartoon American soldier radio operator in Europe, 1944, early twenties, slim,
+      soft square head, fair skin, short neat dark hair, round glasses with eyes visible, a calm sly half-smile, wearing
+      period headphones. Olive uniform and brown boots. Seated on a wooden crate with one hand on a telegraph key, full
+      body and crate visible. Key colour background: solid sun yellow. {CHAR_FMT} {STYLE} {NEG}
+  - id: CHAR-009
+    category: human
+    role: The general (the sceptic)
+    description: Fictional senior officer; asks the 'pool toy' question.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending"
+    identity_lock: "Older adult; tall solid build; long rectangular head; fair weathered skin; silver hair; deep frown lines; E03 narrowed sceptical eyes; heavy jaw."
+    wardrobe_lock: "Olive officer's service jacket with generic star shapes on cap and collar (no real insignia), peaked cap, polished brown boots, riding-crop-free hands."
+    prompt: >-
+      Create a single full-body original cartoon fictional American general in Europe, 1945, in his late fifties, tall
+      solid build, long rectangular head, fair weathered skin, silver hair, deep frown lines, narrowed sceptical eyes,
+      a heavy jaw, one hand on his chin. Olive officer's service jacket and peaked cap with simple generic star shapes,
+      polished brown boots. Key colour background: solid cobalt blue. {CHAR_FMT} {STYLE} {NEG}
+  - id: CHAR-010
+    category: human
+    role: German reconnaissance pilot
+    description: Fooled from the sky; not a villain, just doing his job.
+    status: "CONCEPT APPROVED (R03) / individual plate v01 pending - insignia removed"
+    identity_lock: "Adult; lean; long face; fair skin; sharp nose; stubble; E03 squinting eyes; serious."
+    wardrobe_lock: "Brown leather flight jacket with cream fur collar, leather flying helmet, goggles pushed up, gloves, binoculars. NO national insignia or symbols."
+    prompt: >-
+      Create a single full-body original cartoon WWII-era reconnaissance pilot, 1945, adult in his thirties, lean, long
+      face, fair skin, sharp nose, light stubble, squinting focused eyes, a serious expression. Brown leather flight jacket
+      with a cream fur collar, leather flying helmet with goggles pushed up, gloves, holding binoculars, dark trousers and
+      flight boots. No flags, patches, insignia or symbols of any kind. Key colour background: solid cyan. {CHAR_FMT}
+      {STYLE} {NEG}
+  - id: CHAR-011
+    category: human
+    role: Mocking tank crewman (real soldier)
+    description: Shouts 'balloon boys'.
+    identity_lock: "Young adult; lanky; triangular head with pointed chin; fair sunburnt skin; big ears; E02 eyes; wide mocking grin."
+    wardrobe_lock: "Padded tanker helmet, olive coveralls, goggles on helmet, brown boots."
+    prompt: >-
+      Create a single full-body original cartoon young American tank crewman in Europe, 1944, about twenty, lanky, a
+      triangular head with a pointed chin, fair sunburnt skin, big ears, round eyes and a wide mocking grin, cupping one
+      hand to his mouth as if heckling. Padded tanker's helmet with goggles on top, olive coveralls, brown boots. Key
+      colour background: solid hot pink. {CHAR_FMT} {STYLE} {NEG}
+  # ---------------- locations ----------------
+  - id: LOC-001
+    category: location
+    role: European forest clearing
+    view: PLATE
+    identity_lock: "Clearing ringed by layered conifers; earthen track entering from bottom left; open flat centre; distant ridge."
+    prompt: >-
+      Illustrate a wide European forest clearing in 1944 with layered conifers, an earthen track entering from the bottom
+      left, an open flat centre space, and a distant ridge, at cool early-morning light. No characters, no vehicles,
+      no combat. {PLATE_FMT} {STYLE} {NEG}
+  - id: LOC-002
+    category: location
+    role: Army recruiting / training hall
+    view: PLATE
+    identity_lock: "Timber-truss hall; easels and drafting tables; olive crates; tall windows; a blank chalkboard."
+    prompt: >-
+      Illustrate a 1944 army training hall with a timber-truss roof, rows of drafting tables and easels, stacked olive
+      supply crates, tall windows with daylight and a blank chalkboard at the end wall. No people, no readable text.
+      {PLATE_FMT} {STYLE} {NEG}
+  - id: LOC-003
+    category: location
+    role: Country road convoy route
+    view: PLATE
+    identity_lock: "Straight tree-lined road through farmland; poplars; low stone wall; a parked real tank at the roadside."
+    prompt: >-
+      Illustrate a straight country road in rural France in 1944 lined with tall poplar trees, a low stone wall, green and
+      gold fields, a parked olive tank at the roadside with its hatch open, sunny sky with puffy clouds. No people.
+      {PLATE_FMT} {STYLE} {NEG}
+  - id: LOC-004
+    category: location
+    role: Village cafe
+    view: PLATE
+    identity_lock: "Small stone-walled cafe with red-striped awning; round tables; amber lamps; cobblestones; no readable signs."
+    prompt: >-
+      Illustrate a small European village cafe in 1944: stone walls, a red-and-cream striped awning, round bistro tables
+      and wooden chairs on cobblestones, warm amber lamps, flower boxes, a quiet street behind. No readable signs.
+      {PLATE_FMT} {STYLE} {NEG}
+  - id: LOC-005
+    category: location
+    role: Rhine riverbank
+    view: PLATE
+    identity_lock: "Very wide grey-blue river; flat far bank with a dark tree line and low earthworks; near bank of reeds and mud; pink-gold dawn mist."
+    prompt: >-
+      Illustrate a very wide grey-blue European river at dawn in March 1945: a flat far bank with a dark line of trees
+      and low earthworks, a near bank of reeds and mud, pink-and-gold mist hanging over the water, calm surface with
+      long reflections. No people, no boats, no combat. {PLATE_FMT} {STYLE} {NEG}
+  - id: LOC-006
+    category: location
+    role: Open field for the rubber army
+    view: PLATE
+    identity_lock: "Wide flat field near the river; hedgerows; a farm track; scattered trees; dawn light."
+    prompt: >-
+      Illustrate a wide flat open field near a river in early spring 1945, hedgerows and scattered bare trees, a farm track
+      crossing it, soft dawn light with long shadows, empty open space in the middle. No vehicles or people. {PLATE_FMT}
+      {STYLE} {NEG}
+  - id: LOC-007
+    category: location
+    role: Radio truck interior
+    view: PLATE
+    identity_lock: "Cramped canvas-roofed truck bed; radio sets on a bench; a hanging lamp; map pinned to canvas; navy-amber light."
+    prompt: >-
+      Illustrate the cramped interior of a 1944 canvas-covered army truck converted to a radio room: period radio sets on
+      a wooden bench, coiled cables, a hanging amber lamp, a blank map pinned to the canvas wall, navy shadows. No people,
+      no readable text. {PLATE_FMT} {STYLE} {NEG}
+  - id: LOC-008
+    category: location
+    role: Archive room (classified files)
+    view: PLATE
+    identity_lock: "Rows of grey steel filing cabinets; dusty light shaft; one drawer slightly open; cardboard boxes."
+    prompt: >-
+      Illustrate a dim government archive room: long rows of grey steel filing cabinets, stacked cardboard boxes, a single
+      dusty shaft of light from a high window, one drawer slightly open. Quiet, secretive. No readable labels.
+      {PLATE_FMT} {STYLE} {NEG}
+  # ---------------- props & effects ----------------
+  - id: PROP-001
+    category: prop
+    role: Inflatable decoy tank (deflated / inflating / inflated)
+    identity_lock: "Rubberised olive (decoy olive) tank shape with soft rounded seams and inflation valves; slightly glossy; wobbles; looks real from a distance."
+    prompt: >-
+      An inflatable rubber decoy of a WWII-era olive tank, fully inflated: soft rounded seams, puffy turret and gun barrel,
+      visible stitched seam lines and small inflation valves, a faint glossy rubber sheen in a slightly brighter olive than
+      real steel, convincing silhouette from a distance. Three-quarter view. Key colour background: solid hot pink.
+      {PROP_FMT} {STYLE} {NEG}
+  - id: PROP-002
+    category: prop
+    role: Rolled rubber sheets and air pump
+    identity_lock: "Bundles of rolled olive rubber; a period hand-cranked/engine air compressor on small wheels with hose."
+    prompt: >-
+      A set of WWII-era decoy equipment: several tightly rolled bundles of olive rubber sheeting tied with canvas straps and
+      a small period air compressor on two wheels with a coiled rubber hose. Three-quarter view, space between items. Key
+      colour background: solid cyan. {PROP_FMT} {STYLE} {NEG}
+  - id: PROP-003
+    category: prop
+    role: Sound truck with giant speaker
+    identity_lock: "Olive half-track with a huge round loudspeaker horn mounted on the back; cables."
+    prompt: >-
+      A WWII-era olive half-track vehicle with front wheels and rear tracks, carrying a huge round loudspeaker horn mounted
+      on a frame in the back, cables trailing. Side three-quarter view. No markings. Key colour background: solid sun
+      yellow. {PROP_FMT} {STYLE} {NEG}
+  - id: PROP-004
+    category: prop
+    role: Pile of shoulder patches (invented)
+    identity_lock: "A heap of round and shield-shaped cloth patches in many colours with simple abstract shapes (stars, bars, circles); none matching real insignia."
+    prompt: >-
+      A small heap of embroidered cloth shoulder patches in many colours and shapes, round and shield-shaped, each with
+      simple abstract invented designs like a star, a bar, a circle or a stripe, none resembling real military insignia,
+      no letters or numbers. Key colour background: solid cobalt blue. {PROP_FMT} {STYLE} {NEG}
+  - id: PROP-005
+    category: prop
+    role: Decoy jeep, truck and artillery set
+    identity_lock: "Inflatable olive jeep, canvas truck and field gun in the same decoy rubber style as PROP-001."
+    prompt: >-
+      A set of three WWII-era inflatable rubber decoys in slightly glossy olive: a small jeep, a canvas-topped cargo truck
+      and a field gun, each with puffy seams and small inflation valves, arranged with space between them. Three-quarter
+      view. Key colour background: solid violet. {PROP_FMT} {STYLE} {NEG}
+  - id: PROP-006
+    category: prop
+    role: Real assault boats
+    identity_lock: "Plain olive wooden/canvas assault boats with paddles; low profile."
+    prompt: >-
+      A pair of plain WWII-era olive assault boats with low wooden-and-canvas hulls and paddles resting inside, three-
+      quarter view, no markings, no people. Key colour background: solid hot pink. {PROP_FMT} {STYLE} {NEG}
+  - id: PROP-007
+    category: prop
+    role: Reconnaissance aircraft (no insignia)
+    identity_lock: "Single-engine high-wing recon plane in plain grey-green with no markings; large glazed cockpit."
+    prompt: >-
+      A single-engine WWII-era high-wing reconnaissance aircraft with a large glazed cockpit and fixed landing gear, plain
+      grey-green paint with no markings, insignia or symbols, banking gently. Three-quarter view. Key colour background:
+      solid sun yellow. {PROP_FMT} {STYLE} {NEG}
+  - id: PROP-008
+    category: prop
+    role: Classified folder
+    identity_lock: "Manila folder with a blank red rectangular stamp area; string tie."
+    prompt: >-
+      A manila file folder tied with string, a large blank red rectangular stamp area on the cover where a word will be
+      added later, slightly dusty and worn. No text. Key colour background: solid leaf green. {PROP_FMT} {STYLE} {NEG}
+  - id: DIAG-001
+    category: diagram
+    role: Front-line map with guessing arrows
+    view: DIAG
+    identity_lock: "Khaki parchment map of a long front; two thick arrows; a big question mark; no real place names."
+    prompt: >-
+      A simple illustrated khaki parchment map of a long wavy front line running top to bottom, two thick blank arrows
+      pointing at different spots on the line, a large question mark between them, tiny tent and tank icons spread thinly.
+      No names, labels or text. {DIAG_FMT} {STYLE} {NEG}
+  - id: DIAG-002
+    category: diagram
+    role: Magic trick hands (coin misdirection)
+    view: DIAG
+    identity_lock: "Two gloved hands on dark velvet; one raised showing a shiny coin under a spotlight; the other low in shadow holding a tiny boat."
+    prompt: >-
+      A visual metaphor on dark velvet: a magician's white-gloved hand held high under a spotlight showing a shiny gold
+      coin, while the other gloved hand, low in shadow, quietly holds a tiny olive boat. No faces, no text. {DIAG_FMT}
+      {STYLE} {NEG}
+  - id: FX-001
+    category: effect
+    role: Sound waves and sound-effect icons
+    identity_lock: "Concentric amber sound rings plus small icons: engine cog, tank track, hammer, shouting mouth."
+    prompt: >-
+      Isolated graphic effect elements: concentric amber sound-wave rings radiating outward and four small icon bubbles
+      showing a gear, a tank track segment, a hammer and an open shouting mouth. No text. Key colour background: solid dark
+      violet. {PROP_FMT} {STYLE} {NEG}
+  - id: FX-002
+    category: effect
+    role: Dawn smoke and mist
+    identity_lock: "Soft rounded grey-white smoke plumes and pink mist bands."
+    prompt: >-
+      Isolated effect: soft rounded grey-white smoke plumes rising and drifting right, plus long bands of pale pink dawn
+      mist, layered for compositing. Key colour background: solid dark violet. {PROP_FMT} {STYLE} {NEG}
+
+scenes:
+  - scene_id: GHO-S01
+    chapter: A
+    narration_excerpt: "In World War Two, America sent an army to Europe that was mostly made of rubber."
+    scene_type: hook / visual gag
+    location_id: LOC-006
+    character_ids: [CHAR-002]
+    prop_ids: [PROP-001]
+    visual_goal: "A full-size tank that turns out to be a balloon."
+    composition: "Heroic low angle of a tank; then CHAR-002 lifts it overhead with one hand."
+    lighting: "Bright day, heroic rim light."
+    image_prompt: >-
+      A heroic low-angle view of a WWII-era olive tank in an open field, revealed to be an inflatable rubber decoy as a
+      broad bearded soldier-sculptor in a khaki work apron lifts it effortlessly overhead with one hand, grinning, its
+      puffy seams and inflation valves visible. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Hold on the heroic tank; then the sculptor walks in and lifts it; it wobbles."
+    camera_motion: "Low wide start (pitch 8, roll -6) then pull back to reveal the lift."
+    layers: ["LOC-006 plate", "PROP-001", "CHAR-002 (arm separate)"]
+    transition: "Fly-through whoosh to the map (same chapter)."
+    continuity_notes: "Decoy olive is brighter and glossier than real olive."
+    factual_checks: "Correct."
+
+  - scene_id: GHO-S02
+    chapter: A
+    narration_excerpt: "It all started in nineteen forty-four. The Allies had a front line hundreds of miles long and nowhere near enough soldiers to guard it."
+    scene_type: map infographic
+    location_id: null
+    character_ids: []
+    prop_ids: [DIAG-001]
+    visual_goal: "A long front and thin defences."
+    composition: "Tall map with a very long wavy front line; sparse little soldier icons spread thin."
+    lighting: "Flat parchment."
+    image_prompt: >-
+      A simple khaki parchment map with a very long wavy front line running from top to bottom of the frame and only a few
+      tiny soldier and tent icons spread thinly along it, large gaps between them. No names or text. {SCENE_FMT} {STYLE}
+      {NEG}
+    animation_action: "Front line draws top to bottom; icons pop sparsely; gaps pulse."
+    camera_motion: "Tilt down the length of the line."
+    layers: ["parchment", "front line path", "icons", "editor labels"]
+    transition: "Continue to S03."
+    continuity_notes: "Generic geography only unless a verified map is traced."
+    factual_checks: "Correct in outline."
+
+  - scene_id: GHO-S03
+    chapter: A
+    narration_excerpt: "Worse, wherever they attacked, the Germans had to guess where. Guess right, and thousands of men die in a field."
+    scene_type: map + mood
+    location_id: null
+    character_ids: [CHAR-004]
+    prop_ids: [DIAG-001]
+    visual_goal: "Stakes, implied."
+    composition: "Map with two arrows and a big question mark; CHAR-004 small in the lower foreground looking up anxiously."
+    lighting: "Darkening parchment, cool shadow over the soldier."
+    image_prompt: >-
+      A khaki parchment map with two thick arrows aimed at different points of a long front and a big question mark
+      between them, and in the lower foreground a young American infantryman with a rounded helmet and a yellow flotation
+      vest gazing up at it anxiously. Serious mood, no violence. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Arrows swing back and forth; question mark wobbles; soldier swallows."
+    camera_motion: "Slow push toward the soldier's face."
+    layers: ["DIAG-001", "arrows", "question mark", "CHAR-004"]
+    transition: "Fly-through whoosh to chapter B (z 3000)."
+    continuity_notes: "CHAR-004 introduced; he returns at the Rhine."
+    factual_checks: "Rhetorical."
+
+  - scene_id: GHO-S04
+    chapter: B
+    narration_excerpt: "So the army does what any sane person would do. It recruits artists. Painters, sculptors, ad men, and one future fashion designer. Eleven hundred of them."
+    scene_type: cast introduction montage
+    location_id: LOC-002
+    character_ids: [CHAR-001, CHAR-005, CHAR-002, CHAR-003]
+    prop_ids: []
+    visual_goal: "Introduce the artist cast one pop at a time."
+    composition: "Line-up in the training hall; each artist pops in with their signature prop; crowd of varied extras behind."
+    lighting: "Daylight through tall windows."
+    image_prompt: >-
+      In a 1944 army training hall with drafting tables and easels, a line-up of four distinct American soldier-artists:
+      a wiry painter with wild orange curls and round glasses holding a palette, a broad bearded sculptor in a paint-
+      spattered apron, an auburn-haired young illustrator with a sketch pad, and a tall elegant designer with a tape
+      measure around his neck. Behind them a crowd of varied soldiers. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Each named role pops in on its word (easeOutBack, 0.3 s stagger); on 'Eleven hundred' the crowd fills in behind."
+    camera_motion: "Lateral truck along the line-up, then pull out for the crowd."
+    layers: ["LOC-002 plate", "crowd strip (varied)", "CHAR-005", "CHAR-002", "CHAR-001", "CHAR-003", "editor '1,100'"]
+    transition: "Cut to S05."
+    continuity_notes: "'Ad men' are crowd extras; avoid clones."
+    factual_checks: "About 1,100: correct in outline."
+
+  - scene_id: GHO-S05
+    chapter: B
+    narration_excerpt: "They get a secret unit name and a job nobody will explain. No big guns. Just trucks full of air pumps, enormous speakers, and a suspicious pile of shoulder patches."
+    scene_type: inventory reveal
+    location_id: LOC-002
+    character_ids: [CHAR-001]
+    prop_ids: [PROP-002, PROP-003, PROP-004, PROP-008]
+    visual_goal: "Absurd kit list."
+    composition: "CHAR-001 peering into the back of a truck; items pop out: pumps, speaker horn, patch pile."
+    lighting: "Daylight."
+    image_prompt: >-
+      A young auburn-haired soldier-artist with a pencil behind his ear peers puzzled into the open back of an olive army
+      truck filled with rolled rubber bundles and air compressors, a huge loudspeaker horn and a heap of colourful cloth
+      shoulder patches, while a sealed manila folder sits on the tailgate. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Folder stamp thumps (editor adds 'SECRET'); a 'big gun' icon gets crossed out; three items pop up in turn."
+    camera_motion: "Push into the truck bed."
+    layers: ["LOC-002 exterior variant", "truck", "PROP-002", "PROP-003 horn", "PROP-004", "PROP-008", "CHAR-001"]
+    transition: "Fly-through whoosh to the road (same chapter, short hop)."
+    continuity_notes: "Patches never match real insignia."
+    factual_checks: "Correct in outline."
+
+  - scene_id: GHO-S06
+    chapter: B
+    narration_excerpt: "Real soldiers watch them roll past and lose it. \"Hey, balloon boys! Did you bring a bike pump to the war?\""
+    scene_type: comic reenactment
+    location_id: LOC-003
+    character_ids: [CHAR-011]
+    prop_ids: [PROP-002]
+    visual_goal: "Mockery from real tank crews."
+    composition: "CHAR-011 on a real tank at the roadside heckling; the artists' truck passing in the foreground with a pump peeking out."
+    lighting: "Sunny day."
+    image_prompt: >-
+      On a poplar-lined country road in 1944, a lanky young tank crewman with big ears and a padded tanker's helmet sits on
+      a real olive tank at the roadside, cupping his mouth and heckling with a wide grin, as an olive army truck rolls past
+      in the foreground with an air compressor and rubber bundles poking out of the back. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Truck rolls left to right; heckler laughs and slaps the tank; other crewmen laugh."
+    camera_motion: "Tracking with the truck, heckler passes through frame."
+    layers: ["LOC-003 plate", "real tank", "CHAR-011", "truck (moving)", "PROP-002"]
+    transition: "Cut to S07."
+    continuity_notes: "Real tank = matte olive; decoys = glossy decoy olive."
+    factual_checks: "Dramatised line."
+
+  - scene_id: GHO-S07
+    chapter: B
+    narration_excerpt: "The artists just smile."
+    scene_type: reaction shot
+    location_id: LOC-003
+    character_ids: [CHAR-001, CHAR-005, CHAR-003]
+    prop_ids: []
+    visual_goal: "Knowing calm."
+    composition: "Three artists in the truck bed looking back, calm knowing smiles."
+    lighting: "Warm sun, slight backlight."
+    image_prompt: >-
+      Three American soldier-artists sit in the back of an olive army truck on a country road, looking back toward the
+      viewer with calm, knowing smiles: an auburn-haired illustrator with a sketch pad, a wiry painter with orange curls
+      and round glasses, and a tall elegant designer with a tape measure around his neck. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Synchronized slow smile; painter waves a brush."
+    camera_motion: "Static, truck bounce."
+    layers: ["road bg receding", "truck bed", "CHAR-003", "CHAR-005", "CHAR-001"]
+    transition: "Fly-through whoosh to chapter C (z 6000), night grade."
+    continuity_notes: "Smiles are knowing, not smug."
+    factual_checks: "Dramatised."
+
+  - scene_id: GHO-S08
+    chapter: C
+    narration_excerpt: "Then, one night, they pull into an empty forest at three a.m."
+    scene_type: establishing (night)
+    location_id: LOC-001
+    character_ids: []
+    prop_ids: []
+    visual_goal: "Empty forest, secrecy."
+    composition: "The clearing at night; trucks with hooded headlamps arriving along the track."
+    lighting: "Indigo night, moon rim, dim amber slit lights."
+    image_prompt: >-
+      A European forest clearing at 3 a.m., deep indigo sky with moonlight rimming the conifers, a line of olive army trucks
+      with dim hooded headlamps creeping in along the earthen track into the empty clearing. Quiet and secretive.
+      {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Trucks creep in; headlamp glows; an owl turns its head."
+    camera_motion: "Slow descending move into the clearing."
+    layers: ["night sky", "LOC-001 night grade", "trucks", "headlamp glows", "owl"]
+    transition: "Cut to S09."
+    continuity_notes: "Clearing layout identical to the day version in S11."
+    factual_checks: "Representative."
+
+  - scene_id: GHO-S09
+    chapter: C
+    narration_excerpt: "Engines hiss. Flat rubber sheets swell into tanks, so light a few guys can carry one. Fake jeeps. Fake cannons. Fake trucks."
+    scene_type: process montage / gag
+    location_id: LOC-001
+    character_ids: [CHAR-002, CHAR-001, CHAR-005]
+    prop_ids: [PROP-001, PROP-002, PROP-005]
+    visual_goal: "Inflation and the carry gag."
+    composition: "Foreground: compressor and a rubber sheet swelling into a tank; midground: three artists carrying an inflated tank on their shoulders; background: decoys popping up."
+    lighting: "Night, amber work lights."
+    image_prompt: >-
+      In a moonlit forest clearing lit by amber work lights, a flat olive rubber sheet swells into an inflatable tank beside
+      a small air compressor, while three American soldier-artists, a broad bearded sculptor, an auburn-haired illustrator
+      and a wiry orange-haired painter, carry another inflated rubber tank on their shoulders with ease; inflatable jeeps,
+      field guns and trucks are popping up in the background. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Inflate (scale y 0.1→1 with squash), carry walk cycle, then quick pops: jeep, cannon, truck on each word."
+    camera_motion: "Orbit around the inflating tank (yaw -15 → 15)."
+    layers: ["LOC-001 night", "background decoys", "PROP-005 set", "carriers + PROP-001", "inflating PROP-001", "PROP-002 compressor", "hiss FX"]
+    transition: "Cut to S10."
+    continuity_notes: "Decoys wobble slightly whenever touched."
+    factual_checks: "Correct."
+
+  - scene_id: GHO-S10
+    chapter: C
+    narration_excerpt: "Then the speakers fire up. Roaring engines. Clanking tracks. Hammering. A sergeant yelling at somebody named Dave."
+    scene_type: sound visualisation / gag
+    location_id: LOC-001
+    character_ids: [CHAR-007, CHAR-006]
+    prop_ids: [PROP-003, FX-001]
+    visual_goal: "Make sound visible."
+    composition: "Sound half-track with giant horn at the edge of the clearing; CHAR-007 at the controls; sound rings with icons; inset of CHAR-006 yelling."
+    lighting: "Night, amber."
+    image_prompt: >-
+      At the edge of a moonlit forest clearing, an olive half-track carries a huge loudspeaker horn blasting concentric amber
+      sound-wave rings into the night, a curly-haired sound engineer with thick glasses and headphones turning knobs on a
+      control box beside it; small icon bubbles of a gear, a tank track and a hammer float in the sound waves.
+      {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Rings pulse; icons pop on each word; final beat: inset of the sergeant shouting with a tiny 'Dave' sign added in edit."
+    camera_motion: "Push toward the horn; shake on 'Roaring'."
+    layers: ["LOC-001 night", "PROP-003", "CHAR-007", "FX-001 rings + icons", "CHAR-006 inset"]
+    transition: "Time-lapse dissolve to S11 sunrise."
+    continuity_notes: "Sergeant identical to R03."
+    factual_checks: "Correct in outline; 'Dave' is comic invention."
+
+  - scene_id: GHO-S11
+    chapter: C
+    narration_excerpt: "By sunrise, a forest that was empty at midnight holds an entire armored division. Well, from the sky."
+    scene_type: reveal + perspective gag
+    location_id: LOC-001
+    character_ids: []
+    prop_ids: [PROP-001, PROP-005]
+    visual_goal: "From above it's real; up close it's balloons."
+    composition: "High aerial view of the clearing full of tanks at sunrise; then cut close to a sagging decoy."
+    lighting: "Golden sunrise from the left."
+    image_prompt: >-
+      A high aerial view at sunrise of a forest clearing packed with rows of olive tanks, trucks, jeeps and field guns that
+      look completely convincing from above, long golden shadows, light mist between the trees. {SCENE_FMT} {STYLE}
+      {NEG}
+    animation_action: "Time-lapse light change; on 'Well, from the sky' cut close: a decoy barrel droops with a squeak."
+    camera_motion: "Crane up to top-down (pitch -70), then snap down to ground level."
+    layers: ["LOC-001 sunrise", "decoy rows", "mist FX", "close-up droop insert"]
+    transition: "Fly-through whoosh to chapter D (z 9000)."
+    continuity_notes: "Decoys look correct from above, rubbery up close."
+    factual_checks: "Simulating a division: correct in outline."
+
+  - scene_id: GHO-S12
+    chapter: D
+    narration_excerpt: "Now here's the weird part. They're not trying to scare anybody. Scared armies run away, and this army needs the Germans to stay exactly where they are."
+    scene_type: strategy infographic
+    location_id: null
+    character_ids: []
+    prop_ids: [DIAG-001]
+    visual_goal: "Pin the enemy in place."
+    composition: "Map: enemy blocks facing the decoy cluster; a 'pin' icon holds them in place."
+    lighting: "Flat parchment."
+    image_prompt: >-
+      A khaki parchment strategy map showing a cluster of small tank icons on one side and a row of plain grey blocks on
+      the other side facing them, with a big brass map pin pressing the grey blocks in place. No text or symbols beyond
+      simple shapes. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Grey blocks start to retreat (dashed arrow) → arrow erased → pin presses them down."
+    camera_motion: "Top-down; small push on the pin."
+    layers: ["parchment", "decoy icons", "grey blocks", "pin", "editor arrows"]
+    transition: "Cut to S13."
+    continuity_notes: "No national symbols on map blocks."
+    factual_checks: "Correct in outline."
+
+  - scene_id: GHO-S13
+    chapter: D
+    narration_excerpt: "And that's not even the strangest part. After the show, the artists swap patches, drive into a nearby town, and gossip too loudly in cafes. \"Heard we're pushing north on Thursday.\""
+    scene_type: comic reenactment
+    location_id: LOC-004
+    character_ids: [CHAR-003, CHAR-005]
+    prop_ids: [PROP-004]
+    visual_goal: "Theatre in public."
+    composition: "Cafe table; CHAR-003 sewing a new patch on CHAR-005's sleeve; then both 'whisper' loudly to each other as locals eavesdrop."
+    lighting: "Warm amber cafe light."
+    image_prompt: >-
+      At a small European village cafe with a red-and-cream striped awning, a tall elegant soldier with a tape measure
+      around his neck sews a colourful new shoulder patch onto the sleeve of a wiry orange-haired soldier with round
+      glasses, both leaning in to 'whisper' theatrically loudly while an elderly local and a waiter in the background
+      pretend not to listen. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Patch swap snap; theatrical lean-in; eavesdroppers' eyes slide sideways."
+    camera_motion: "Slow orbit around the table (yaw 10 → -10)."
+    layers: ["LOC-004 plate", "eavesdroppers", "table + coffee", "CHAR-005", "CHAR-003", "PROP-004 patch"]
+    transition: "Cut to S14."
+    continuity_notes: "Locals vary in age and silhouette."
+    factual_checks: "Correct in outline; line dramatised."
+
+  - scene_id: GHO-S14
+    chapter: D
+    narration_excerpt: "Back in the trucks, radiomen tap out fake messages, copying the exact rhythm of real operators, like forging a signature."
+    scene_type: reenactment + metaphor
+    location_id: LOC-007
+    character_ids: [CHAR-008]
+    prop_ids: [FX-001]
+    visual_goal: "Rhythm as a signature."
+    composition: "CHAR-008 at the telegraph key; dot-dash rhythm visualised as a flowing handwriting-style signature line."
+    lighting: "Navy shadows, amber lamp."
+    image_prompt: >-
+      Inside a canvas-covered army truck converted to a radio room, a slim soldier with round glasses and headphones taps a
+      telegraph key under a hanging amber lamp, and from the radio set flows a glowing amber ribbon of dots and dashes that
+      curls into the shape of an elegant handwritten signature flourish without letters. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Key taps; dot-dash ribbon draws on (PathMeasure) and curls into a signature flourish."
+    camera_motion: "Push in from the truck opening."
+    layers: ["LOC-007 plate", "CHAR-008", "radio", "dot-dash ribbon"]
+    transition: "Fly-through whoosh to chapter E (z 12000), March grey."
+    continuity_notes: "Signature flourish contains no readable letters."
+    factual_checks: "Correct in outline."
+
+  - scene_id: GHO-S15
+    chapter: E
+    narration_excerpt: "By March nineteen forty-five, they get their biggest job. The Rhine River, with German guns waiting on the far bank. The real army has to cross it, and thousands will die unless the Germans look the wrong way."
+    scene_type: establishing + stakes
+    location_id: LOC-005
+    character_ids: [CHAR-004]
+    prop_ids: []
+    visual_goal: "The river as a wall; guns implied."
+    composition: "Wide river; dark far bank with barely visible gun barrels in earthworks; CHAR-004 small on the near bank looking across."
+    lighting: "Grey March light, mist."
+    image_prompt: >-
+      A very wide grey-blue river in March 1945, a dark far bank with a tree line and low earthworks where a few long gun
+      barrels barely poke out, mist over the water, and a young American infantryman with a rounded helmet and a yellow
+      flotation vest standing small on the reedy near bank, looking across anxiously. No firing. {SCENE_FMT} {STYLE}
+      {NEG}
+    animation_action: "Mist drifts; a barrel on the far bank slowly tracks; soldier tightens grip on his vest."
+    camera_motion: "Slow push across the water toward the far bank, then reverse to the soldier."
+    layers: ["sky", "far bank + barrels", "river", "FX-002 mist", "near-bank reeds", "CHAR-004"]
+    transition: "Cut to S16."
+    continuity_notes: "Far bank geometry stays the same in S20-S22."
+    factual_checks: "March 1945 Rhine crossing: correct. Verify location details."
+
+  - scene_id: GHO-S16
+    chapter: E
+    narration_excerpt: "So the artists set up their rubber army farther up the river, speakers blasting the sound of bridge builders."
+    scene_type: process montage
+    location_id: LOC-006
+    character_ids: [CHAR-002, CHAR-007]
+    prop_ids: [PROP-001, PROP-005, PROP-003, FX-001]
+    visual_goal: "A second fake army plus fake bridge noise."
+    composition: "Field by the river filling with decoys; sound truck with hammer and girder icons in the sound rings."
+    lighting: "Night to pre-dawn blue."
+    image_prompt: >-
+      In a wide field by a river in pre-dawn blue light, soldier-artists set out rows of inflatable olive tanks, trucks and
+      field guns, a broad bearded sculptor pushing one into place, while an olive half-track with a huge loudspeaker horn
+      sends amber sound rings with small hammer and steel-girder icons out over the water. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Decoys pop into rows; sound rings with hammer/girder icons pulse toward the river."
+    camera_motion: "Wide lateral pan; pull out to show the scale."
+    layers: ["LOC-006 pre-dawn", "decoy rows", "PROP-003", "CHAR-007", "CHAR-002", "FX-001"]
+    transition: "Cut to S17."
+    continuity_notes: "Decoy field layout locked for S19 aerial."
+    factual_checks: "Correct in outline; verify upstream/downstream geography."
+
+  - scene_id: GHO-S17
+    chapter: E
+    narration_excerpt: "A general walks over and pokes a tank. It wobbles. \"You want me to bet ten thousand lives on a pool toy?\""
+    scene_type: dramatic comic beat
+    location_id: LOC-006
+    character_ids: [CHAR-009, CHAR-001]
+    prop_ids: [PROP-001]
+    visual_goal: "The sceptic's challenge; comic poke, serious question."
+    composition: "CHAR-009 poking the decoy tank's flank with one finger, tank wobbling; CHAR-001 standing by nervously."
+    lighting: "Cold pre-dawn, rim light."
+    image_prompt: >-
+      In a pre-dawn field, a tall silver-haired American general in an olive service jacket and peaked cap pokes the side
+      of an inflatable olive decoy tank with one finger, making it wobble, his eyes narrowed sceptically, while an
+      auburn-haired young soldier-artist with a sketch pad stands nearby looking nervous. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Poke → wobble (spring sim, 3 damped cycles) → general turns to camera for the line."
+    camera_motion: "Medium two-shot, push in on the general's face for the line."
+    layers: ["LOC-006", "background decoys", "PROP-001 (wobble rig)", "CHAR-001", "CHAR-009"]
+    transition: "Cut to S18."
+    continuity_notes: "General identical to R03."
+    factual_checks: "Dramatised; fictional general."
+
+  - scene_id: GHO-S18
+    chapter: E
+    narration_excerpt: "Nobody answers."
+    scene_type: reaction / silence
+    location_id: LOC-006
+    character_ids: [CHAR-001, CHAR-002, CHAR-005, CHAR-007]
+    prop_ids: []
+    visual_goal: "Silent tension."
+    composition: "Row of artists looking at each other; wind moves a loose rubber flap."
+    lighting: "Cold pre-dawn blue."
+    image_prompt: >-
+      A row of four American soldier-artists stand silently in a cold pre-dawn field, exchanging uncertain glances: a broad
+      bearded sculptor, an auburn-haired illustrator, a wiry orange-haired painter with round glasses and a curly-haired
+      sound engineer with headphones. A loose rubber flap flutters in the wind behind them. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Only eye movements and the flapping rubber; 1 s of hold."
+    camera_motion: "Locked off."
+    layers: ["LOC-006", "rubber flap", "CHAR-007", "CHAR-005", "CHAR-002", "CHAR-001"]
+    transition: "Fly-through whoosh to chapter F (z 15000), dawn breaks."
+    continuity_notes: "No smiles here."
+    factual_checks: "Dramatised."
+
+  - scene_id: GHO-S19
+    chapter: F
+    narration_excerpt: "Then dawn comes. A German plane drops low over the field. The pilot sees tanks. Trucks. Bridge parts. Smoke. He radios it in."
+    scene_type: POV reveal
+    location_id: LOC-006
+    character_ids: [CHAR-010]
+    prop_ids: [PROP-007, PROP-001, PROP-005, FX-002]
+    visual_goal: "From the air, the fake army is real."
+    composition: "Over-the-shoulder from CHAR-010 in the cockpit looking down at the decoy field through binoculars; inset pops for each word."
+    lighting: "Golden dawn, pink mist."
+    image_prompt: >-
+      Over-the-shoulder view from the glazed cockpit of a plain unmarked reconnaissance plane at dawn: a pilot in a brown
+      leather flight jacket with a fur collar and goggles looks down through binoculars at a field below full of olive
+      tanks, trucks, stacked bridge girders and drifting smoke, all looking convincingly real, pink mist and golden light.
+      No insignia anywhere. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Plane banks in; binocular vignette sweeps; each noun gets a ring highlight; he lifts the radio handset."
+    camera_motion: "Banking roll (roll 0 → 10 → 0) with the plane."
+    layers: ["LOC-006 aerial dawn", "decoys", "FX-002 smoke", "cockpit frame", "CHAR-010", "binocular mask"]
+    transition: "Cut to S20."
+    continuity_notes: "No national insignia on plane or pilot."
+    factual_checks: "Simplified; aerial reconnaissance was a target of the deception."
+
+  - scene_id: GHO-S20
+    chapter: F
+    narration_excerpt: "Then the Germans move. Their guns turn. Their reserves march toward the field of rubber."
+    scene_type: consequence (implied)
+    location_id: LOC-005
+    character_ids: []
+    prop_ids: [DIAG-001]
+    visual_goal: "Enemy attention swings toward the decoys."
+    composition: "Far-bank gun barrels swinging one by one in the same direction; map inset with grey blocks sliding toward the decoy cluster."
+    lighting: "Morning mist."
+    image_prompt: >-
+      On the dark far bank of a wide river in morning mist, a row of long gun barrels in earthworks all turning in the
+      same direction, away from the viewer toward the distance, with no people visible and no firing. {SCENE_FMT}
+      {STYLE} {NEG}
+    animation_action: "Barrels rotate in sequence (0.15 s stagger); map inset blocks slide toward decoys."
+    camera_motion: "Slow pan following the barrels' direction."
+    layers: ["LOC-005 far bank", "barrels (rotating)", "mist", "map inset"]
+    transition: "Pan continues downriver into S21."
+    continuity_notes: "No soldiers' faces on the German side; no combat."
+    factual_checks: "Simplified."
+
+  - scene_id: GHO-S21
+    chapter: F
+    narration_excerpt: "And farther down the river, real boats slide into the water."
+    scene_type: reenactment
+    location_id: LOC-005
+    character_ids: [CHAR-004]
+    prop_ids: [PROP-006]
+    visual_goal: "The real crossing begins quietly."
+    composition: "Near bank; CHAR-004 and other soldiers easing an assault boat into misty water."
+    lighting: "Dawn back-light, pink mist."
+    image_prompt: >-
+      On a reedy riverbank in pink dawn mist, a young American infantryman with a rounded helmet and yellow flotation vest
+      and several varied soldiers quietly ease a plain olive assault boat into a wide calm river, paddles ready, focused
+      and silent. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Boat slides in; ripples; soldiers climb in; first paddle stroke."
+    camera_motion: "Low angle at waterline, slow push."
+    layers: ["LOC-005 near bank", "mist", "PROP-006", "soldier extras", "CHAR-004", "ripples"]
+    transition: "Cut to S22."
+    continuity_notes: "CHAR-004 vest yellow #F2C230."
+    factual_checks: "Correct in outline."
+
+  - scene_id: GHO-S22
+    chapter: F
+    narration_excerpt: "Boat after boat. Shore after shore. Not one shot comes their way."
+    scene_type: montage / payoff
+    location_id: LOC-005
+    character_ids: [CHAR-004]
+    prop_ids: [PROP-006]
+    visual_goal: "Safe crossing, relief."
+    composition: "High wide of many boats crossing in rhythm; CHAR-004 stepping onto the far bank, exhaling."
+    lighting: "Sun breaking through the mist."
+    image_prompt: >-
+      A high wide view of a broad river at sunrise with many plain olive assault boats crossing in neat lines through
+      lifting mist, and in the foreground a young infantryman with a yellow flotation vest stepping onto the far bank and
+      exhaling in relief. No firing, calm. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Boats cross in a rhythmic cascade; on 'Not one shot' everything goes quiet; soldier's relieved breath."
+    camera_motion: "Crane up and over the river, ending on the soldier."
+    layers: ["river plate", "boat instances", "mist lifting", "far bank", "CHAR-004"]
+    transition: "Fly-through whoosh to chapter G (z 18000)."
+    continuity_notes: "Same river geometry as S15."
+    factual_checks: "'Not one shot' is an exaggeration; consider softening the VO."
+
+  - scene_id: GHO-S23
+    chapter: G
+    narration_excerpt: "You see, no general sees the whole war. He sees reports. A photo from a plane. A radio message. A rumor from a cafe. Fake the reports, and you've faked the army."
+    scene_type: explanatory metaphor
+    location_id: null
+    character_ids: [CHAR-009]
+    prop_ids: [PROP-008]
+    visual_goal: "The general's view is three pieces of paper."
+    composition: "CHAR-009 at a desk looking at three items: aerial photo, radio slip, cafe note, each glowing as it's named."
+    lighting: "Desk lamp."
+    image_prompt: >-
+      A tall silver-haired general in an olive service jacket studies three items spread on a desk under a lamp: an aerial
+      photograph of tanks in a field, a slip of radio message paper with blank lines, and a small cafe napkin note with
+      blank scribbles. No readable text. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Each item lights up on its word; on 'faked the army' all three peel back to reveal rubber tanks underneath."
+    camera_motion: "Top-down over the desk (pitch -55), push on each item."
+    layers: ["desk", "lamp glow", "photo", "radio slip", "napkin", "CHAR-009 hands/face"]
+    transition: "Continue to S24."
+    continuity_notes: "Using CHAR-009 here as a generic 'general' (any army)."
+    factual_checks: "Explanatory."
+
+  - scene_id: GHO-S24
+    chapter: G
+    narration_excerpt: "That's why the patches kept changing, so one small unit looked like twenty. And why the radiomen copied each operator's rhythm."
+    scene_type: infographic
+    location_id: null
+    character_ids: [CHAR-003, CHAR-008]
+    prop_ids: [PROP-004, FX-001]
+    visual_goal: "One unit multiplied."
+    composition: "CHAR-003 in centre; mirror-copies of him multiply across the frame, each with a different patch; small CHAR-008 inset with rhythm ribbon."
+    lighting: "Clean editorial."
+    image_prompt: >-
+      A tall elegant soldier with a tape measure around his neck stands in the centre while his reflections multiply across
+      the frame like a hall of mirrors, each copy wearing a different colourful invented shoulder patch, and in a small
+      corner inset a soldier with round glasses and headphones taps a telegraph key. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Copies multiply 1 → 20 with patch swaps; inset ribbon replays."
+    camera_motion: "Pull out as copies multiply."
+    layers: ["bg", "copies (instanced)", "CHAR-003", "PROP-004 patches", "CHAR-008 inset", "FX ribbon"]
+    transition: "Cut to S25."
+    continuity_notes: "Deliberate clone effect here only (it is the point)."
+    factual_checks: "Correct in outline."
+
+  - scene_id: GHO-S25
+    chapter: G
+    narration_excerpt: "It's a magic trick. Watch the hand with the coin, and you never see the other one."
+    scene_type: visual metaphor
+    location_id: null
+    character_ids: []
+    prop_ids: [DIAG-002]
+    visual_goal: "Misdirection."
+    composition: "Spotlit hand with coin high; shadow hand low with a tiny boat."
+    lighting: "Single spotlight."
+    image_prompt: >-
+      On dark velvet, a magician's white-gloved hand held high under a spotlight shows a shiny gold coin, while the other
+      gloved hand, low in shadow, quietly holds a tiny olive boat. No faces, no text. {DIAG_FMT} {STYLE} {NEG}
+    animation_action: "Coin flips and sparkles; on 'other one' a second spotlight swings down to reveal the boat."
+    camera_motion: "Tilt from coin down to boat."
+    layers: ["velvet bg", "spotlight 1", "coin hand", "spotlight 2", "boat hand"]
+    transition: "Fly-through to S26."
+    continuity_notes: "Boat matches PROP-006 shape."
+    factual_checks: "Metaphor."
+
+  - scene_id: GHO-S26
+    chapter: G
+    narration_excerpt: "In real life, this unit pulled off more than twenty shows, and historians think it saved thousands of lives."
+    scene_type: results montage
+    location_id: LOC-001
+    character_ids: [CHAR-001, CHAR-002, CHAR-003, CHAR-005, CHAR-006, CHAR-007, CHAR-008]
+    prop_ids: [PROP-001]
+    visual_goal: "Pride and achievement; curtain call."
+    composition: "Curtain-call line-up of the cast in front of a decoy tank, like a theatre troupe taking a bow."
+    lighting: "Warm stage-like light in a forest clearing."
+    image_prompt: >-
+      A curtain-call moment in a forest clearing: a line-up of seven distinct American soldier-artists, an illustrator, a
+      bearded sculptor, an elegant designer, an orange-haired painter, a moustached sergeant, a sound engineer with
+      headphones and a radio operator with round glasses, taking a theatrical bow in front of an inflatable olive tank, warm
+      light like a stage. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Bow in a wave (0.08 s stagger); small 'show' tally ticks up to 20+ in edit."
+    camera_motion: "Slow pull back."
+    layers: ["LOC-001 day", "PROP-001", "cast line-up", "editor tally"]
+    transition: "Slow fade into S27."
+    continuity_notes: "All seven match their R03 identities."
+    factual_checks: "Verify 'more than twenty' and 'thousands of lives' wording."
+
+  - scene_id: GHO-S27
+    chapter: G
+    narration_excerpt: "Then the government classified it. For fifty years, the army that saved thousands officially never existed."
+    scene_type: closing coda
+    location_id: LOC-008
+    character_ids: [CHAR-001]
+    prop_ids: [PROP-008]
+    visual_goal: "Secrecy irony."
+    composition: "Folder slides into a filing drawer; drawer closes; dust; CHAR-001's sketch of the rubber tank peeks out."
+    lighting: "Dusty cool light shaft."
+    image_prompt: >-
+      In a dim archive room with rows of grey steel filing cabinets and a dusty shaft of light, a manila folder with a blank
+      red stamp area slides into a drawer, and a corner of a pencil sketch of an inflatable tank peeks out from inside it.
+      Quiet, final. {SCENE_FMT} {STYLE} {NEG}
+    animation_action: "Stamp thump (editor 'CLASSIFIED'); drawer closes; dust settles; calendar pages fly (50 years)."
+    camera_motion: "Slow push to the drawer, final gentle stop (tension 0)."
+    layers: ["LOC-008 plate", "light shaft + dust", "PROP-008", "sketch corner", "drawer"]
+    transition: "Hold 1 s, fade to end card."
+    continuity_notes: "The sketch is CHAR-001's style (callback)."
+    factual_checks: "Declassified in the mid-1990s; about 50 years is correct in outline."
+
+qa:
+  - "No swastikas or national insignia on any German person, plane or position. Unit patches are invented."
+  - "No combat, injury, explosions on people or firing. The threat is implied only."
+  - "Decoys are visibly glossier and brighter olive than real equipment in close shots, and they look real from the air."
+  - "Every R03 character matches the cast sheet: head shape, hair, eye family and signature prop."
+  - "The deliberate clone effect appears only in S24. Everywhere else, extras vary in silhouette."
+  - "No real unit member is depicted or named. CHAR-003 is a fictional stand-in."
+  - "Rhine geography (upstream vs. downstream) is verified before any map is drawn."
+  - "Consider softening the 'Not one shot' voiceover, or flag it as dramatic licence in the description."

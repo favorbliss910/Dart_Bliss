@@ -1,0 +1,1409 @@
+{
+  "story": {
+    "id": "SAL",
+    "prefix": "SAL",
+    "title": "The salad oil swindle | 1963",
+    "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963)."
+  },
+  "assets": [
+    {
+      "asset_id": "CHAR-101",
+      "category": "human",
+      "role": "The oil man (fictional stand-in)",
+      "description": "Charming, confident businessman; the con artist.",
+      "identity_lock": "Broad pear-shaped torso; round fair-olive face; slick dark hair; heavy dark brows; E04 almond eyes; confident closed-mouth smile; slight double chin.",
+      "wardrobe_lock": "Navy pinstripe suit, golden tie, white shirt, polished black shoes; signature prop: generic paper receipt; gold tie clip.",
+      "reference": "SAL_CHAR101_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S01",
+        "SAL-S03",
+        "SAL-S04",
+        "SAL-S05",
+        "SAL-S07",
+        "SAL-S11",
+        "SAL-S12",
+        "SAL-S13",
+        "SAL-S14",
+        "SAL-S17"
+      ],
+      "prompt": "Original full-body cartoon 1960s businessman in New Jersey, middle-aged, broad pear-shaped torso, round fair-olive face with a slight double chin, slick dark hair combed back, heavy dark brows, almond-shaped eyes and a confident closed-mouth smile. Navy pinstripe suit, golden tie with a gold tie clip, white shirt and polished black shoes; holding a generic blank paper receipt. Three-quarter standing pose. Key colour background: solid golden yellow. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-102",
+      "category": "human",
+      "role": "Night crew foreman",
+      "description": "Works the hoses at night; never speaks.",
+      "identity_lock": "Stocky, broad square head, heavy jaw; fair weathered skin; stubble; E03 narrow eyes; flattened nose.",
+      "wardrobe_lock": "Black knit watch cap, navy pea coat, canvas overalls, rubber boots, work gloves.",
+      "reference": "SAL_CHAR102_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S06"
+      ],
+      "prompt": "Original full-body cartoon 1960s harbour tank-farm worker, adult in his forties, stocky with a broad square head and heavy jaw, fair weathered skin with stubble, narrow watchful eyes, flattened nose, tight-lipped. Black knit watch cap, navy pea coat over canvas overalls, black rubber boots and work gloves. Standing with a coiled canvas hose over one shoulder. Key colour background: solid cyan. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-103",
+      "category": "human",
+      "role": "Rival trader at the bar",
+      "description": "The sceptic who says 'Nobody's that lucky.'",
+      "identity_lock": "Lanky, long narrow face; fair skin; thin comb-over; E03 narrow sceptical eyes; long nose; sardonic half-smile.",
+      "wardrobe_lock": "Loud brown-and-mustard plaid sport coat, open collar, loosened skinny tie; holds a short glass.",
+      "reference": "SAL_CHAR103_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S08"
+      ],
+      "prompt": "Original full-body cartoon 1960s commodity trader, adult in his fifties, lanky with a long narrow face, fair skin, a thin comb-over, narrow sceptical eyes, a long nose and a sardonic half-smile. Loud brown-and-mustard plaid sport coat, white shirt with an open collar and a loosened skinny tie, grey trousers. Leaning casually with a short glass in one hand. Key colour background: solid teal. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-104",
+      "category": "human",
+      "role": "Inspector (complacent, daytime)",
+      "description": "Climbs ladders, shouts 'Full!'",
+      "identity_lock": "Round body, round head; ruddy fair skin; small neat moustache; E02 eyes; cheerful; fedora always on.",
+      "wardrobe_lock": "Grey fedora, tan raincoat over grey suit, plain grey armband with no marks, blank clipboard; carries the long gauging pole (PROP-104).",
+      "reference": "SAL_CHAR104_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S03",
+        "SAL-S09",
+        "SAL-S10",
+        "SAL-S11",
+        "SAL-S23"
+      ],
+      "prompt": "Original full-body cartoon 1960s storage-tank inspector, middle-aged, round body and round head, ruddy fair skin, a small neat moustache, round open eyes and a cheerful confident grin. Grey fedora, tan raincoat over a grey suit, a plain grey cloth armband with no markings, holding a blank clipboard and a long thin metal gauging pole. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-105",
+      "category": "human",
+      "role": "Young bank clerk",
+      "description": "Asks the right question and is laughed at.",
+      "identity_lock": "Young adult, slim; soft-oval head; East Asian American; neat short black side-part; E06 thick black horn-rimmed glasses; earnest raised brows.",
+      "wardrobe_lock": "Short-sleeve white shirt, narrow black tie, grey slacks, black shoes; pencil behind ear.",
+      "reference": "SAL_CHAR105_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S15",
+        "SAL-S17",
+        "SAL-S25"
+      ],
+      "prompt": "Original full-body cartoon young bank clerk in New York in 1963, East Asian American man in his early twenties, slim build, soft oval head, neat short black side-parted hair, thick black horn-rimmed glasses with his eyes clearly visible, earnest raised eyebrows, a sincere small mouth. Short-sleeve white shirt, narrow black tie, grey slacks, black shoes, a pencil behind one ear. One hand half raised as if asking a question. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-106",
+      "category": "human",
+      "role": "Bank boss",
+      "description": "Laughs so hard his coffee shakes.",
+      "identity_lock": "Older adult, broad square head, big frame; fair pink skin; thick white hair and white eyebrows; E05 arcs when laughing, E02 otherwise; big jowls.",
+      "wardrobe_lock": "Charcoal three-piece suit, burgundy tie, gold watch chain; signature prop: cream coffee cup and saucer (PROP-103).",
+      "reference": "SAL_CHAR106_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S04",
+        "SAL-S09",
+        "SAL-S15",
+        "SAL-S16",
+        "SAL-S25"
+      ],
+      "prompt": "Original full-body cartoon 1960s senior bank executive, in his sixties, big frame with a broad square head, fair pink skin, thick white hair and bushy white eyebrows, big jowls, round eyes and a broad self-satisfied smile. Charcoal three-piece suit, burgundy tie, gold watch chain, black oxford shoes, holding a cream coffee cup on a saucer. Key colour background: solid leaf green. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-107",
+      "category": "human",
+      "role": "New inspector (November, thorough)",
+      "description": "Serious, methodical; reaches the bottom.",
+      "identity_lock": "Tall lean, long oval head; fair skin; short grey crew cut; deep-set E03 eyes; firm straight mouth; hollow cheeks.",
+      "wardrobe_lock": "Dark navy trench coat buttoned up, grey scarf, no hat, plain grey armband, flashlight; carries the extra-long pole.",
+      "reference": "SAL_CHAR107_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S18",
+        "SAL-S19",
+        "SAL-S20"
+      ],
+      "prompt": "Original full-body cartoon 1960s investigator, adult in his late forties, tall and lean, long oval head, fair skin, short grey crew cut, deep-set narrow serious eyes, hollow cheeks and a firm straight mouth. Dark navy trench coat buttoned to the neck, grey scarf, plain grey armband with no markings, holding a flashlight in one hand and a very long thin metal pole in the other. Key colour background: solid sun yellow. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "LOC-101",
+      "category": "location",
+      "role": "Bayonne tank farm and harbour, daytime",
+      "description": "",
+      "identity_lock": "Rows of large cylindrical riveted steel tanks of varied heights; harbour water and a freighter beyond; catwalk ladders; a tangle of simplified pipes between tanks; sunny sky.",
+      "wardrobe_lock": null,
+      "reference": "SAL_LOC101_PLATE_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S01",
+        "SAL-S02",
+        "SAL-S03",
+        "SAL-S05",
+        "SAL-S07",
+        "SAL-S11",
+        "SAL-S13",
+        "SAL-S14",
+        "SAL-S26"
+      ],
+      "prompt": "Illustrate an industrial harbour tank farm in New Jersey in the early 1960s: rows of large cylindrical riveted steel storage tanks of varied heights with ladders and top catwalks, simplified pipe runs between them, harbour water and a cargo freighter beyond, gulls, cranes on the far shore, sunny sky with cool reflective bands on the steel. No writing or logos on any tank. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "LOC-102",
+      "category": "location",
+      "role": "Tank farm at night",
+      "description": "",
+      "identity_lock": "Same layout as LOC-101; indigo night; sodium lamps pooling amber light; harbour lights reflected.",
+      "wardrobe_lock": null,
+      "reference": "SAL_LOC102_PLATE_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S06",
+        "SAL-S18",
+        "SAL-S20"
+      ],
+      "prompt": "The same industrial harbour tank farm with rows of riveted steel tanks, ladders, catwalks and simplified pipes, now at night: deep indigo sky, sodium street lamps casting amber pools of light, long shadows, the harbour reflecting distant lights, quiet and secretive. No writing or logos. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "LOC-103",
+      "category": "location",
+      "role": "1960s bank office",
+      "description": "",
+      "identity_lock": "Wood-panelled executive office; large walnut desk; burgundy leather chairs; big window with city skyline; rotary phone; blank framed charts on wall.",
+      "wardrobe_lock": null,
+      "reference": "SAL_LOC103_PLATE_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S04",
+        "SAL-S09",
+        "SAL-S15",
+        "SAL-S16",
+        "SAL-S17",
+        "SAL-S25"
+      ],
+      "prompt": "Illustrate a 1960s New York bank executive office: walnut wood panelling, a large walnut desk with a rotary phone and a blotter, burgundy leather chairs, a tall window overlooking a 1960s city skyline, blank framed charts on the wall, a burgundy carpet. Warm overhead light, open space in front of the desk. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "LOC-104",
+      "category": "location",
+      "role": "Traders' bar",
+      "description": "",
+      "identity_lock": "Dim wood-panelled bar; long counter with brass rail; teal-glass pendant lamps; burgundy booths; bottles as simple shapes with no labels.",
+      "wardrobe_lock": null,
+      "reference": "SAL_LOC104_PLATE_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S08"
+      ],
+      "prompt": "Illustrate a dim early-1960s traders' bar: a long polished wood counter with a brass foot rail, teal glass pendant lamps, burgundy leather booths, shelves of bottles drawn as simple shapes with no labels, a haze of warm light. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "LOC-105",
+      "category": "location",
+      "role": "Tank top and hatch close-up",
+      "description": "",
+      "identity_lock": "Curved riveted steel tank roof; a round hatch with hinged lid; railing; the harbour far below.",
+      "wardrobe_lock": null,
+      "reference": "SAL_LOC105_PLATE_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S10",
+        "SAL-S19"
+      ],
+      "prompt": "Illustrate the top of a large riveted steel storage tank in the early 1960s: a curved steel roof, a round open hatch with a hinged lid, a safety railing, the top of a ladder, and the harbour and other tanks far below. Bright daylight. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "PROP-101",
+      "category": "prop",
+      "role": "Warehouse receipt (blank)",
+      "description": "",
+      "identity_lock": "Cream certificate with a decorative border and a blank seal circle; no text, only blank lines.",
+      "wardrobe_lock": null,
+      "reference": "SAL_PROP101_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S03",
+        "SAL-S04",
+        "SAL-S09",
+        "SAL-S14",
+        "SAL-S21"
+      ],
+      "prompt": "A single cream paper certificate with an ornate green decorative border, a blank round seal stamp and blank grey lines where text would be, slightly curled. No letters or numbers. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "PROP-102",
+      "category": "prop",
+      "role": "Cash stacks",
+      "description": "",
+      "identity_lock": "Generic green banknote bundles with paper bands; no readable denominations.",
+      "wardrobe_lock": null,
+      "reference": "SAL_PROP102_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S04",
+        "SAL-S12"
+      ],
+      "prompt": "A small pile of generic green banknote bundles held with plain cream paper bands, no readable denominations or portraits, three-quarter view. Key colour background: solid violet. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "PROP-103",
+      "category": "prop",
+      "role": "Coffee cup and saucer",
+      "description": "",
+      "identity_lock": "Cream diner-style ceramic cup and saucer with a thin burgundy stripe; steam.",
+      "wardrobe_lock": null,
+      "reference": "SAL_PROP103_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S09",
+        "SAL-S11",
+        "SAL-S15",
+        "SAL-S16",
+        "SAL-S25"
+      ],
+      "prompt": "A cream ceramic 1960s coffee cup and saucer with a thin burgundy stripe, filled with dark coffee and a curl of steam, three-quarter view. Key colour background: solid cobalt blue. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "PROP-104",
+      "category": "prop",
+      "role": "Gauging pole (oily tip / seawater tip variants)",
+      "description": "",
+      "identity_lock": "Long thin metal pole; variant A: tip coated in glossy golden oil with drips; variant B: whole length dripping clear grey-green water with a thin gold film only at the top.",
+      "wardrobe_lock": null,
+      "reference": "SAL_PROP104_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S10",
+        "SAL-S18",
+        "SAL-S19",
+        "SAL-S20",
+        "SAL-S22"
+      ],
+      "prompt": "Two long thin metal gauging poles side by side: the left pole's tip glistens with thick glossy golden oil and golden drips; the right pole drips with clear grey-green seawater along most of its length, with only a thin golden film near one end. Same pole design. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "PROP-105",
+      "category": "prop",
+      "role": "Fruit basket",
+      "description": "",
+      "identity_lock": "Wicker basket with apples, oranges, grapes, a pineapple, cellophane and a gold bow; blank tag.",
+      "wardrobe_lock": null,
+      "reference": "SAL_PROP105_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S11"
+      ],
+      "prompt": "An extravagant wicker gift basket of apples, oranges, grapes and a pineapple wrapped in shiny cellophane with a big gold bow and a blank gift tag. Key colour background: solid cobalt blue. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "PROP-106",
+      "category": "diagram",
+      "role": "Tank cutaway - oil layer on seawater",
+      "description": "",
+      "identity_lock": "Cylindrical tank cross-section; thin golden oil band on top; deep blue-green water below; hatch on roof.",
+      "wardrobe_lock": null,
+      "reference": "SAL_PROP106_DIAG_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S01",
+        "SAL-S06",
+        "SAL-S22",
+        "SAL-S26"
+      ],
+      "prompt": "Educational 2D cutaway of a large cylindrical steel storage tank showing two clearly separated liquid layers: a thin golden oil band floating on top of a deep blue-green body of water filling most of the tank. Simple neutral cross- section with a clear rim and a hatch on the roof, plausible curved cylinder, reflective cool steel panels, clean light background, empty space for editor-added labels. No generated words, measurements, operational instructions or extra pipework. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "PROP-107",
+      "category": "prop",
+      "role": "Simplified pipe tangle (non-functional)",
+      "description": "",
+      "identity_lock": "Comic spaghetti of grey pipes looping between two tank bases; no valves, gauges or readable routing.",
+      "wardrobe_lock": null,
+      "reference": "SAL_PROP107_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S07",
+        "SAL-S23"
+      ],
+      "prompt": "A comic exaggerated tangle of grey steel pipes looping and knotting like spaghetti between the bases of two steel tanks, purely decorative, no valves, gauges, labels or realistic routing. Key colour background: solid sun yellow. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "DIAG-101",
+      "category": "diagram",
+      "role": "Shell game - one pool of oil, many tanks",
+      "description": "",
+      "identity_lock": "Three to five upside-down tank-shaped cups on a table; a single glowing gold pea of oil; a dealer's hands (gloved, no face).",
+      "wardrobe_lock": null,
+      "reference": "SAL_DIAG101_DIAG_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S24"
+      ],
+      "prompt": "A playful visual metaphor: a row of five small steel cups shaped like storage tanks turned upside down on a green felt table, a pair of white-gloved hands shuffling them, and one small glowing golden droplet of oil like a pea peeking out from under one cup. No faces, no text. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "DIAG-102",
+      "category": "diagram",
+      "role": "Price line (schematic)",
+      "description": "",
+      "identity_lock": "Cream graph paper; a single gold line rising then falling; no axes numbers.",
+      "wardrobe_lock": null,
+      "reference": "SAL_DIAG102_DIAG_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "SAL-S12",
+        "SAL-S14",
+        "SAL-S21"
+      ],
+      "prompt": "A simple schematic chart on cream graph paper: a single thick golden line climbing up then dropping sharply, with blank axes and no numbers, labels or dates. Clean editorial style. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "SAL-S01",
+      "narration_excerpt": "In nineteen sixty-three, banks lent a man millions against tanks of salad oil that were mostly seawater.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 6.5,
+      "scene_type": "hook / visual metaphor",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [
+        "CHAR-101"
+      ],
+      "prop_ids": [
+        "PROP-106"
+      ],
+      "visual_goal": "The whole story in one image: gold band on a sea of water.",
+      "composition": "CHAR-101 small at the base of a giant tank shown half in cutaway, a thin gold oil layer on top of a huge seawater column; cash raining gently.",
+      "lighting": "Bright harbour daylight; gold glints.",
+      "image_prompt": "A 1960s businessman with a pear-shaped torso, slick dark hair and a navy pinstripe suit with a golden tie stands proudly at the base of a giant riveted steel storage tank shown in cutaway: only a thin golden layer of oil floats on top of a huge column of blue-green seawater, with a small fish swimming inside. Harbour and other tanks behind. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png",
+        "SAL_CHAR101_FRONT_v01.png",
+        "SAL_PROP106_DIAG_v01.png"
+      ],
+      "animation_action": "Tank wall masks away to reveal the layers; a tiny fish swims past; the businessman tips his hand to camera.",
+      "camera_motion": "Wide tilted start (roll -6), tilt up the tank from the man to the gold band.",
+      "layers": [
+        "LOC-101 plate",
+        "tank exterior",
+        "tank wall mask",
+        "PROP-106 interior layers",
+        "fish",
+        "CHAR-101"
+      ],
+      "transition": "Cut to S02 aerial.",
+      "engine_chapter": "A",
+      "engine_chapter_z": 0,
+      "continuity_notes": "The gold-on-water look established here is reused in S22.",
+      "factual_checks": "Correct in outline; real person not depicted.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S02",
+      "narration_excerpt": "It all started in Bayonne, New Jersey, a harbor town packed with giant steel tanks.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 5.8,
+      "scene_type": "establishing",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [],
+      "prop_ids": [],
+      "visual_goal": "Place and scale.",
+      "composition": "High wide view of the tank farm and harbour.",
+      "lighting": "Sunny day, reflective steel.",
+      "image_prompt": "A high wide view of an early-1960s New Jersey harbour tank farm: rows of large cylindrical riveted steel tanks with ladders and catwalks, a cargo freighter in the harbour, gulls and cranes, bright sunny sky with cool reflective bands on the steel. No writing or logos. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png"
+      ],
+      "animation_action": "Gulls cross; freighter drifts; steel glints sweep.",
+      "camera_motion": "Descending crane move (pitch -20 → -6, dist 2600 → 1800).",
+      "layers": [
+        "sky",
+        "harbour + freighter",
+        "LOC-101 tanks",
+        "gulls"
+      ],
+      "transition": "Continue into S03.",
+      "engine_chapter": "A",
+      "engine_chapter_z": 0,
+      "continuity_notes": "Tank layout locked for LOC-102 at night.",
+      "factual_checks": "Bayonne, NJ, correct; specific site generic.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S03",
+      "narration_excerpt": "The oil man stores his salad oil there, and the system is simple. A big company sends inspectors to check his tanks, then signs a paper saying the oil is inside.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 11.9,
+      "scene_type": "process infographic + reenactment",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [
+        "CHAR-101",
+        "CHAR-104"
+      ],
+      "prop_ids": [
+        "PROP-101"
+      ],
+      "visual_goal": "Step 1 and 2: tanks → inspector → paper.",
+      "composition": "Left-to-right chain: tank, inspector with clipboard, signed receipt glowing; CHAR-101 receiving it.",
+      "lighting": "Bright day.",
+      "image_prompt": "In a sunny harbour tank farm, a round cheerful inspector in a grey fedora and tan raincoat with a plain grey armband hands a cream certificate with an ornate green border to a 1960s businessman in a navy pinstripe suit and golden tie, who receives it with a confident smile; a large riveted steel tank stands behind them. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png",
+        "SAL_CHAR101_FRONT_v01.png",
+        "SAL_CHAR104_FRONT_v01.png",
+        "SAL_PROP101_FRONT_v01.png"
+      ],
+      "animation_action": "Three pops along a chain: tank icon → inspector stamps → receipt slides to CHAR-101 (easeOutBack, 0.3 s stagger).",
+      "camera_motion": "Lateral truck left-to-right following the chain.",
+      "layers": [
+        "LOC-101 plate",
+        "CHAR-104",
+        "PROP-101 receipt",
+        "CHAR-101",
+        "editor chain arrows"
+      ],
+      "transition": "Cut to S04 bank.",
+      "engine_chapter": "A",
+      "engine_chapter_z": 0,
+      "continuity_notes": "Receipt design locked (green border, blank seal).",
+      "factual_checks": "Generic 'big company'; no real brand.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S04",
+      "narration_excerpt": "He carries that paper to a bank, and the bank hands him cash. More oil, more paper, more cash.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 7.3,
+      "scene_type": "process infographic + reenactment",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-103",
+      "character_ids": [
+        "CHAR-101",
+        "CHAR-106"
+      ],
+      "prop_ids": [
+        "PROP-101",
+        "PROP-102"
+      ],
+      "visual_goal": "The loop: paper → cash, repeating faster.",
+      "composition": "Across the walnut desk: CHAR-101 slides a receipt, CHAR-106 pushes cash back.",
+      "lighting": "Warm overhead office light.",
+      "image_prompt": "In a wood-panelled 1960s bank office, a businessman in a navy pinstripe suit and golden tie slides a cream certificate across a big walnut desk to a large white-haired bank executive in a charcoal three-piece suit and burgundy tie, who pushes stacks of generic green banknotes back with a smile. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC103_PLATE_v01.png",
+        "SAL_CHAR101_FRONT_v01.png",
+        "SAL_CHAR106_FRONT_v01.png",
+        "SAL_PROP101_FRONT_v01.png",
+        "SAL_PROP102_FRONT_v01.png"
+      ],
+      "animation_action": "Exchange loop runs three times, each faster ('more oil, more paper, more cash'); piles grow.",
+      "camera_motion": "Slight top-down (pitch -15); small push each loop.",
+      "layers": [
+        "LOC-103 plate",
+        "desk top",
+        "PROP-101 sliding",
+        "PROP-102 piles",
+        "CHAR-106",
+        "CHAR-101"
+      ],
+      "transition": "Fly-through whoosh to chapter B (z 3000), dusk-to-night grade.",
+      "engine_chapter": "A",
+      "engine_chapter_z": 0,
+      "continuity_notes": "CHAR-106 coffee cup is on the desk from here on.",
+      "factual_checks": "Correct in outline.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S05",
+      "narration_excerpt": "So he does what any sane person would do. He stops buying oil.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 5.0,
+      "scene_type": "comic beat",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [
+        "CHAR-101"
+      ],
+      "prop_ids": [],
+      "visual_goal": "The decision, played as a wink.",
+      "composition": "Medium shot: CHAR-101 closing an order book with a snap, winking at camera; tanks behind.",
+      "lighting": "Late golden light turning to dusk.",
+      "image_prompt": "A 1960s businessman with a pear-shaped torso, slick dark hair, heavy brows, navy pinstripe suit and golden tie snaps shut a blank ledger book and gives a sly wink, standing in front of riveted steel storage tanks at dusk. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png",
+        "SAL_CHAR101_FRONT_v01.png"
+      ],
+      "animation_action": "Book snaps shut; wink; a delivery truck in the background turns away.",
+      "camera_motion": "Quick push in on the wink.",
+      "layers": [
+        "LOC-101 dusk grade",
+        "background truck",
+        "CHAR-101"
+      ],
+      "transition": "Cut to S06 night.",
+      "engine_chapter": "B",
+      "engine_chapter_z": 3000,
+      "continuity_notes": "Charming, not heroic.",
+      "factual_checks": "Dramatised framing.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S06",
+      "narration_excerpt": "Every night, his crew pumps harbor water into the tanks, free and endless, then floats a thin layer of real oil on top.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 8.8,
+      "scene_type": "night reenactment (conceptual)",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-102",
+      "character_ids": [
+        "CHAR-102"
+      ],
+      "prop_ids": [
+        "PROP-106"
+      ],
+      "visual_goal": "Water in, thin oil on top: shown as silhouettes and a cutaway, nothing procedural.",
+      "composition": "Night tank farm; CHAR-102 silhouetted under a sodium lamp with a hose leading into the dark; inset cutaway of the tank filling with water then a gold film.",
+      "lighting": "Sodium amber pools, indigo shadows.",
+      "image_prompt": "At night in a harbour tank farm lit by amber sodium lamps, a stocky worker in a black knit watch cap and navy pea coat stands in silhouette holding a canvas hose that disappears into the dark toward a tall steel tank, the harbour glittering behind. Secretive mood, nothing technical shown. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC102_PLATE_v01.png",
+        "SAL_CHAR102_FRONT_v01.png",
+        "SAL_PROP106_DIAG_v01.png"
+      ],
+      "animation_action": "Cutaway inset: water level rises in blue-green, then a thin gold layer settles on top; lamp flickers.",
+      "camera_motion": "Slow lateral drift along the tanks; inset pops in at right.",
+      "layers": [
+        "LOC-102 plate",
+        "lamp glow",
+        "CHAR-102 silhouette",
+        "hose",
+        "PROP-106 inset (animated fill)"
+      ],
+      "transition": "Cut to S07.",
+      "engine_chapter": "B",
+      "engine_chapter_z": 3000,
+      "continuity_notes": "No valves, connections or equipment detail (style bible p. 29).",
+      "factual_checks": "Reported in outline; conceptual depiction only.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S07",
+      "narration_excerpt": "Between the tanks runs a tangle of pipes. \"Plumbing,\" he says, with a smile.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 5.4,
+      "scene_type": "comic beat",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [
+        "CHAR-101"
+      ],
+      "prop_ids": [
+        "PROP-107"
+      ],
+      "visual_goal": "Absurd pipe spaghetti; innocent smile.",
+      "composition": "CHAR-101 posing in front of the comic pipe tangle like a proud tour guide.",
+      "lighting": "Bright day.",
+      "image_prompt": "A 1960s businessman in a navy pinstripe suit and golden tie gestures proudly like a tour guide at a comically exaggerated tangle of grey steel pipes looping like spaghetti between the bases of two riveted steel tanks, with an innocent smile. Purely decorative pipes, no valves or labels. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png",
+        "SAL_CHAR101_FRONT_v01.png",
+        "SAL_PROP107_FRONT_v01.png"
+      ],
+      "animation_action": "Pipes 'boing' into place one by one; he says 'Plumbing' with a shrug and smile.",
+      "camera_motion": "Pull out to reveal the size of the tangle.",
+      "layers": [
+        "LOC-101 plate",
+        "PROP-107 pipes (staggered pop)",
+        "CHAR-101"
+      ],
+      "transition": "Fly-through whoosh to chapter C (z 6000).",
+      "engine_chapter": "B",
+      "engine_chapter_z": 3000,
+      "continuity_notes": "Pipe tangle stays decorative in every later shot.",
+      "factual_checks": "Dramatised line.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S08",
+      "narration_excerpt": "Word gets around. A rival trader leans over a bar and goes, \"He claims more oil than the whole country has. Nobody's that lucky.\"",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 9.2,
+      "scene_type": "dialogue reenactment",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-104",
+      "character_ids": [
+        "CHAR-103"
+      ],
+      "prop_ids": [],
+      "visual_goal": "The first warning.",
+      "composition": "CHAR-103 leaning over the counter toward camera, glass in hand; teal pendant lights.",
+      "lighting": "Dim warm bar with teal accents.",
+      "image_prompt": "In a dim early-1960s wood-panelled bar with teal glass pendant lamps and burgundy booths, a lanky trader with a long narrow face, thin comb-over and a loud brown-and-mustard plaid sport coat leans over the counter toward the viewer holding a short glass, one eyebrow raised in disbelief. Bottles drawn as simple unlabelled shapes. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC104_PLATE_v01.png",
+        "SAL_CHAR103_FRONT_v01.png"
+      ],
+      "animation_action": "Leans in; finger raised on 'Nobody's that lucky'; ice clinks.",
+      "camera_motion": "Slow push-in with slight yaw (−5 → 0).",
+      "layers": [
+        "LOC-104 plate",
+        "pendant lamps (sway)",
+        "CHAR-103",
+        "glass"
+      ],
+      "transition": "Cut to S09.",
+      "engine_chapter": "C",
+      "engine_chapter_z": 6000,
+      "continuity_notes": "Bar never shows readable labels.",
+      "factual_checks": "Dramatised; the 'more than the country' comparison is widely reported.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S09",
+      "narration_excerpt": "The bankers just laugh. The inspectors checked. Twice.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 3.1,
+      "scene_type": "comic reaction",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-103",
+      "character_ids": [
+        "CHAR-106",
+        "CHAR-104"
+      ],
+      "prop_ids": [
+        "PROP-103",
+        "PROP-101"
+      ],
+      "visual_goal": "Complacency.",
+      "composition": "CHAR-106 laughing at desk; CHAR-104 holding up two fingers and two receipts.",
+      "lighting": "Warm office.",
+      "image_prompt": "In a 1960s bank office, a large white-haired executive in a charcoal three-piece suit leans back laughing with his eyes squeezed into happy arcs, coffee cup in hand, while a round cheerful inspector in a grey fedora and tan raincoat holds up two fingers and two cream certificates. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC103_PLATE_v01.png",
+        "SAL_CHAR106_FRONT_v01.png",
+        "SAL_CHAR104_FRONT_v01.png",
+        "SAL_PROP103_FRONT_v01.png",
+        "SAL_PROP101_FRONT_v01.png"
+      ],
+      "animation_action": "Laugh cycle; inspector's fingers pop up on 'Twice'.",
+      "camera_motion": "Static, small bounce on the laugh.",
+      "layers": [
+        "LOC-103 plate",
+        "CHAR-106",
+        "PROP-103",
+        "CHAR-104",
+        "PROP-101 x2"
+      ],
+      "transition": "Cut to S10 tank top.",
+      "engine_chapter": "C",
+      "engine_chapter_z": 6000,
+      "continuity_notes": "CHAR-106 eyes switch to E05 arcs only when laughing.",
+      "factual_checks": "Dramatised.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S10",
+      "narration_excerpt": "Every visit goes the same way. Inspectors climb the ladders, drop a long pole through the hatch, and pull it out dripping with oil. \"Full!\" they shout.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 10.4,
+      "scene_type": "reenactment (routine)",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-105",
+      "character_ids": [
+        "CHAR-104"
+      ],
+      "prop_ids": [
+        "PROP-104"
+      ],
+      "visual_goal": "The ritual: climb, dip, gold drips, 'Full!'.",
+      "composition": "On the tank roof; CHAR-104 lifting the pole from the hatch, golden tip dripping, shouting to the ground.",
+      "lighting": "Bright daylight, strong gold highlight.",
+      "image_prompt": "On top of a riveted steel storage tank above a sunny harbour, a round cheerful inspector in a grey fedora and tan raincoat pulls a long thin metal pole out of an open round hatch, its tip glistening with glossy golden oil and dripping, and shouts happily down to the ground with one hand cupped at his mouth. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC105_PLATE_v01.png",
+        "SAL_CHAR104_FRONT_v01.png",
+        "SAL_PROP104_FRONT_v01.png"
+      ],
+      "animation_action": "Mini-montage in 3 beats: climb (ladder loop), dip, lift with golden drips; 'Full!' shout with a small starburst.",
+      "camera_motion": "Crane up the ladder then settle at roof level; whip to the dripping tip.",
+      "layers": [
+        "LOC-105 plate",
+        "ladder",
+        "CHAR-104",
+        "PROP-104 oily variant",
+        "drip FX"
+      ],
+      "transition": "Cut to S11.",
+      "engine_chapter": "C",
+      "engine_chapter_z": 6000,
+      "continuity_notes": "Pole only shows gold here; length matches PROP-104.",
+      "factual_checks": "Simplified gauging; see section 1.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S11",
+      "narration_excerpt": "The oil man hands out coffee. By summer, banks are sending him fruit baskets.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 5.4,
+      "scene_type": "comic montage",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [
+        "CHAR-101",
+        "CHAR-104"
+      ],
+      "prop_ids": [
+        "PROP-103",
+        "PROP-105"
+      ],
+      "visual_goal": "Charm offensive and flattery.",
+      "composition": "CHAR-101 handing coffee to CHAR-104 at the tank base; fruit baskets stacking up beside him.",
+      "lighting": "Warm summer light.",
+      "image_prompt": "At the base of a steel storage tank on a sunny summer day, a 1960s businessman in a navy pinstripe suit and golden tie hands a cream coffee cup to a round cheerful inspector in a grey fedora, while a growing stack of extravagant wicker fruit baskets with gold bows piles up beside them. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png",
+        "SAL_CHAR101_FRONT_v01.png",
+        "SAL_CHAR104_FRONT_v01.png",
+        "SAL_PROP103_FRONT_v01.png",
+        "SAL_PROP105_FRONT_v01.png"
+      ],
+      "animation_action": "Coffee handoff; fruit baskets drop in from above one by one (bounce).",
+      "camera_motion": "Static then slight pull-out as the stack grows.",
+      "layers": [
+        "LOC-101 plate",
+        "CHAR-104",
+        "CHAR-101",
+        "PROP-103",
+        "PROP-105 stack"
+      ],
+      "transition": "Fly-through whoosh to chapter D (z 9000).",
+      "engine_chapter": "C",
+      "engine_chapter_z": 6000,
+      "continuity_notes": "Baskets identical design.",
+      "factual_checks": "Dramatised.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S12",
+      "narration_excerpt": "Now here's the weird part. He doesn't spend it on yachts. He bets it all on the price of salad oil, trying to push it higher and higher.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 10.8,
+      "scene_type": "visual metaphor + chart",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": null,
+      "character_ids": [
+        "CHAR-101"
+      ],
+      "prop_ids": [
+        "DIAG-102",
+        "PROP-102"
+      ],
+      "visual_goal": "Not yachts; pushing a price line up.",
+      "composition": "A yacht thought-bubble crossed out; CHAR-101 physically pushing the gold price line up a giant chart.",
+      "lighting": "Clean editorial.",
+      "image_prompt": "A 1960s businessman in a navy pinstripe suit and golden tie strains with both hands to push a thick golden line upward on a giant cream graph-paper chart, stacks of generic banknotes at his feet, and a small dismissed thought bubble of a white yacht floating away behind him. No numbers or labels. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_CHAR101_FRONT_v01.png",
+        "SAL_DIAG102_DIAG_v01.png",
+        "SAL_PROP102_FRONT_v01.png"
+      ],
+      "animation_action": "Yacht bubble pops; he shoves the line upward in steps (easeOutQuint).",
+      "camera_motion": "Tilt up following the line.",
+      "layers": [
+        "DIAG-102 chart",
+        "gold line (animated)",
+        "CHAR-101",
+        "PROP-102",
+        "yacht bubble"
+      ],
+      "transition": "Continue.",
+      "engine_chapter": "D",
+      "engine_chapter_z": 9000,
+      "continuity_notes": "Chart has no numbers.",
+      "factual_checks": "Correct in outline (vegetable-oil futures).",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S13",
+      "narration_excerpt": "If it works, his tanks are worth a fortune, and nobody will ever want to look inside them.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 6.9,
+      "scene_type": "visual metaphor",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [
+        "CHAR-101"
+      ],
+      "prop_ids": [],
+      "visual_goal": "Tanks gleaming gold; hatches locked.",
+      "composition": "Fantasy beat: tanks glowing gold, padlocks on hatches, CHAR-101 dreaming.",
+      "lighting": "Golden fantasy glow.",
+      "image_prompt": "A dreamy fantasy version of a harbour tank farm where every riveted tank shines solid gold with sparkles, each top hatch closed with a big padlock, and a 1960s businessman in a navy pinstripe suit leaning on one tank with his eyes closed, smiling. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png",
+        "SAL_CHAR101_FRONT_v01.png"
+      ],
+      "animation_action": "Gold shimmer sweeps across tanks; padlocks click shut in sequence.",
+      "camera_motion": "Slow orbit (yaw −8 → 8).",
+      "layers": [
+        "LOC-101 gold grade",
+        "sparkles",
+        "padlocks",
+        "CHAR-101"
+      ],
+      "transition": "Sharp cut to S14 (dream ends).",
+      "engine_chapter": "D",
+      "engine_chapter_z": 9000,
+      "continuity_notes": "Fantasy grade only in this scene.",
+      "factual_checks": "Interpretive.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S14",
+      "narration_excerpt": "Then the price drops. He needs cash, so he needs more paper, so he needs more water. His tanks multiply. So do the lies.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 9.2,
+      "scene_type": "escalation montage",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [
+        "CHAR-101"
+      ],
+      "prop_ids": [
+        "DIAG-102",
+        "PROP-101"
+      ],
+      "visual_goal": "Chain reaction and multiplication.",
+      "composition": "Gold line drops; then tanks sprout across the frame like mushrooms; receipts flurry.",
+      "lighting": "Day souring to grey.",
+      "image_prompt": "A 1960s businessman in a navy pinstripe suit, sweating now, stands among a harbour tank farm where more and more riveted steel tanks sprout up in every direction, while a flurry of cream certificates swirls around him under a greying sky. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png",
+        "SAL_CHAR101_FRONT_v01.png",
+        "SAL_DIAG102_DIAG_v01.png",
+        "SAL_PROP101_FRONT_v01.png"
+      ],
+      "animation_action": "Line drops; chain icons (cash → paper → water); tanks pop in at accelerating rhythm; receipts swirl.",
+      "camera_motion": "Pull out continuously as tanks multiply.",
+      "layers": [
+        "DIAG-102 drop (inset)",
+        "LOC-101 plate",
+        "tank instances",
+        "CHAR-101 (sweat)",
+        "PROP-101 flurry"
+      ],
+      "transition": "Cut to S15 bank meeting.",
+      "engine_chapter": "D",
+      "engine_chapter_z": 9000,
+      "continuity_notes": "First appearance of CHAR-101 sweating; smile now strained.",
+      "factual_checks": "Outline correct; 'tanks multiply' is metaphorical/approximate.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S15",
+      "narration_excerpt": "Finally, a young bank clerk raises his hand. \"Shouldn't we check the bottom of the tanks?\"",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 6.2,
+      "scene_type": "dialogue reenactment",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-103",
+      "character_ids": [
+        "CHAR-105",
+        "CHAR-106"
+      ],
+      "prop_ids": [
+        "PROP-103"
+      ],
+      "visual_goal": "The voice of truth, small in the room.",
+      "composition": "Meeting around the walnut desk; CHAR-105 small at the back raising his hand; CHAR-106 large in foreground.",
+      "lighting": "Warm office; a single cool window shaft on the clerk.",
+      "image_prompt": "In a 1960s bank office meeting, a slim young East Asian American clerk with thick black horn-rimmed glasses, a short-sleeve white shirt and narrow black tie raises his hand earnestly at the back of the room, lit by a cool shaft of window light, while a large white-haired executive in a charcoal three-piece suit sits in the foreground holding a coffee cup. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC103_PLATE_v01.png",
+        "SAL_CHAR105_FRONT_v01.png",
+        "SAL_CHAR106_FRONT_v01.png",
+        "SAL_PROP103_FRONT_v01.png"
+      ],
+      "animation_action": "Hand rises slowly; others turn heads in sequence.",
+      "camera_motion": "Rack-focus from foreground executive to the clerk; small push.",
+      "layers": [
+        "LOC-103 plate",
+        "meeting extras (varied)",
+        "CHAR-105",
+        "CHAR-106 (fg)",
+        "PROP-103"
+      ],
+      "transition": "Cut to S16.",
+      "engine_chapter": "D",
+      "engine_chapter_z": 9000,
+      "continuity_notes": "Clerk always lit cooler than the room.",
+      "factual_checks": "Dramatised.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S16",
+      "narration_excerpt": "The boss laughs so hard his coffee shakes. \"The bottom? Son, oil floats. It's on top.\"",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 6.2,
+      "scene_type": "comic reaction",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-103",
+      "character_ids": [
+        "CHAR-106"
+      ],
+      "prop_ids": [
+        "PROP-103"
+      ],
+      "visual_goal": "Dramatic irony: he's right about physics and wrong about everything.",
+      "composition": "Close-up of CHAR-106 roaring with laughter; coffee sloshing out of the cup.",
+      "lighting": "Warm office.",
+      "image_prompt": "Close-up of a large white-haired bank executive with bushy white eyebrows and big jowls roaring with laughter, eyes squeezed into arcs, his cream coffee cup rattling on its saucer with coffee sloshing over the rim. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC103_PLATE_v01.png",
+        "SAL_CHAR106_FRONT_v01.png",
+        "SAL_PROP103_FRONT_v01.png"
+      ],
+      "animation_action": "Laugh shake; coffee splashes (3 droplets); he taps the cup on 'on top'.",
+      "camera_motion": "Camera shake ±4 px synced to laugh.",
+      "layers": [
+        "blurred office bg",
+        "CHAR-106",
+        "PROP-103 + splash"
+      ],
+      "transition": "Cut to S17.",
+      "engine_chapter": "D",
+      "engine_chapter_z": 9000,
+      "continuity_notes": "The coffee cup is the same PROP-103.",
+      "factual_checks": "Dramatised.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S17",
+      "narration_excerpt": "The clerk goes quiet. The oil man throws a party.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 3.8,
+      "scene_type": "contrast cut",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-103",
+      "character_ids": [
+        "CHAR-105",
+        "CHAR-101"
+      ],
+      "prop_ids": [],
+      "visual_goal": "Silence vs. celebration.",
+      "composition": "Split: left, CHAR-105 sitting alone at a desk lowering his hand; right, CHAR-101 under gold streamers raising a glass.",
+      "lighting": "Left cool and dim; right warm gold party light.",
+      "image_prompt": "A split composition: on the left a slim young clerk with horn-rimmed glasses and a short-sleeve white shirt sits quietly alone at a desk in a dim cool office, looking down; on the right a 1960s businessman in a navy pinstripe suit and golden tie raises a glass under gold streamers and balloons at a lively party. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC103_PLATE_v01.png",
+        "SAL_CHAR105_FRONT_v01.png",
+        "SAL_CHAR101_FRONT_v01.png"
+      ],
+      "animation_action": "Left: hand lowers. Right: confetti burst, streamers sway.",
+      "camera_motion": "Lateral slide from left half to right half.",
+      "layers": [
+        "office half (cool)",
+        "CHAR-105",
+        "divider",
+        "party half",
+        "CHAR-101",
+        "confetti"
+      ],
+      "transition": "Fly-through whoosh to chapter E (z 12000), cold night grade.",
+      "engine_chapter": "D",
+      "engine_chapter_z": 9000,
+      "continuity_notes": "Party colour = oil gold.",
+      "factual_checks": "Dramatised.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S18",
+      "narration_excerpt": "Then, one night in November, the price crashes again, and he can't pay. The banks send new inspectors, with longer poles. And this time, they reach the bottom.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 10.8,
+      "scene_type": "climax reenactment",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-102",
+      "character_ids": [
+        "CHAR-107"
+      ],
+      "prop_ids": [
+        "PROP-104"
+      ],
+      "visual_goal": "Serious new inspectors, cold night, long poles.",
+      "composition": "Low angle: CHAR-107 on the tank roof under moonlight, flashlight beam, extra-long pole sliding into the hatch.",
+      "lighting": "Cold moonlight, flashlight beams, no sodium warmth.",
+      "image_prompt": "On a cold November night on top of a riveted steel storage tank, a tall lean investigator with a grey crew cut, a buttoned-up dark navy trench coat and grey scarf aims a flashlight into an open round hatch and slides a very long thin metal pole all the way down. Moonlit indigo sky, other tanks below, his breath visible. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC102_PLATE_v01.png",
+        "SAL_CHAR107_FRONT_v01.png",
+        "SAL_PROP104_FRONT_v01.png"
+      ],
+      "animation_action": "Price line crash inset; pole slides down…down…down (longer than ever); a soft 'clunk' frame at the bottom.",
+      "camera_motion": "Low angle push; on 'reach the bottom' a quick tilt down the cutaway to the tank floor.",
+      "layers": [
+        "LOC-102 plate (cold grade)",
+        "DIAG crash inset",
+        "CHAR-107",
+        "PROP-104 (long)",
+        "flashlight beam",
+        "tank cutaway mask"
+      ],
+      "transition": "Hard cut to S19 on the drip.",
+      "engine_chapter": "E",
+      "engine_chapter_z": 12000,
+      "continuity_notes": "CHAR-107 never smiles.",
+      "factual_checks": "November 1963 correct; poles detail dramatised.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S19",
+      "narration_excerpt": "The pole comes up dripping. Seawater.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 2.3,
+      "scene_type": "close detail / reveal",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-105",
+      "character_ids": [
+        "CHAR-107"
+      ],
+      "prop_ids": [
+        "PROP-104"
+      ],
+      "visual_goal": "The reveal: grey-green water, not gold.",
+      "composition": "Extreme close-up of the pole rising in the flashlight beam, dripping clear grey-green water; a tiny strand of seaweed.",
+      "lighting": "Hard flashlight against night.",
+      "image_prompt": "Extreme close-up at night of a long thin metal pole being pulled up out of a tank hatch in a flashlight beam, dripping with clear grey-green seawater along its whole length, a tiny strand of seaweed caught on it, only a thin golden film near the very top. A gloved hand grips it. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC105_PLATE_v01.png",
+        "SAL_CHAR107_FRONT_v01.png",
+        "SAL_PROP104_FRONT_v01.png"
+      ],
+      "animation_action": "Pole rises slowly; drips fall; seaweed sways; hold.",
+      "camera_motion": "Locked close-up; hold 1 s of silence.",
+      "layers": [
+        "dark bg",
+        "flashlight cone",
+        "PROP-104 seawater variant",
+        "drips",
+        "seaweed"
+      ],
+      "transition": "Rhythmic cuts into S20.",
+      "engine_chapter": "E",
+      "engine_chapter_z": 12000,
+      "continuity_notes": "Seawater colour = #3E6B6A family.",
+      "factual_checks": "Dramatised moment; outcome correct.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S20",
+      "narration_excerpt": "Next tank. Seawater. Next tank. Seawater. Tank after tank after tank.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 4.2,
+      "scene_type": "rhythmic montage",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-102",
+      "character_ids": [
+        "CHAR-107"
+      ],
+      "prop_ids": [
+        "PROP-104"
+      ],
+      "visual_goal": "Repetition into infinity.",
+      "composition": "Row of tanks receding; a wet pole rising from each hatch in turn.",
+      "lighting": "Cold night; flashlight dots across the roofs.",
+      "image_prompt": "A long row of riveted steel storage tanks at night receding into the distance, a flashlight glowing on each roof, and from each open hatch a long metal pole rising dripping with grey-green seawater, one after another. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC102_PLATE_v01.png",
+        "SAL_CHAR107_FRONT_v01.png",
+        "SAL_PROP104_FRONT_v01.png"
+      ],
+      "animation_action": "Beat-synced: each 'Seawater' a pole pops up with a splash; then a rapid cascade down the row.",
+      "camera_motion": "Fast truck along the row, accelerating; motion blur sub-frames on the cascade.",
+      "layers": [
+        "LOC-102 plate",
+        "tank row instances",
+        "pole instances",
+        "splash FX"
+      ],
+      "transition": "Whoosh to S21 (same chapter).",
+      "engine_chapter": "E",
+      "engine_chapter_z": 12000,
+      "continuity_notes": "No gold anywhere in this scene.",
+      "factual_checks": "Correct in outline.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S21",
+      "narration_excerpt": "A hundred and fifty million dollars of oil, and it's all harbor. The giant company that signed the papers watches its stock fall by almost half.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 10.0,
+      "scene_type": "consequence infographic",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": null,
+      "character_ids": [],
+      "prop_ids": [
+        "PROP-101",
+        "DIAG-102"
+      ],
+      "visual_goal": "Scale of loss; the certifier's fall.",
+      "composition": "A giant certificate dissolving into harbour water; a gold line halves (no numbers).",
+      "lighting": "Cold editorial.",
+      "image_prompt": "A giant cream certificate with an ornate green border melting from the bottom into rippling grey-green harbour water, next to a simple schematic chart where a thick line drops to about half its height. No numbers, no logos. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_PROP101_FRONT_v01.png",
+        "SAL_DIAG102_DIAG_v01.png"
+      ],
+      "animation_action": "Certificate melts; line drops; editor adds verified figures.",
+      "camera_motion": "Slow push.",
+      "layers": [
+        "bg",
+        "PROP-101 melt",
+        "water ripple",
+        "DIAG-102 drop",
+        "editor numbers"
+      ],
+      "transition": "Fly-through whoosh to chapter F (z 15000), neutral daylight.",
+      "engine_chapter": "E",
+      "engine_chapter_z": 12000,
+      "continuity_notes": "No real company name or brand colours.",
+      "factual_checks": "Figures approximate; verify before overlay.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S22",
+      "narration_excerpt": "You see, oil floats on water. A tank with a few feet of oil on top of seawater looks completely full to a pole, because the pole only touches the top.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 11.9,
+      "scene_type": "educational cutaway",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": null,
+      "character_ids": [],
+      "prop_ids": [
+        "PROP-106",
+        "PROP-104"
+      ],
+      "visual_goal": "Density in one picture.",
+      "composition": "PROP-106 cutaway centre; a pole dipping into the gold band only.",
+      "lighting": "Clean neutral.",
+      "image_prompt": "Educational 2D cutaway of a large cylindrical steel tank showing a thin golden oil band floating on top of deep blue-green water, with a long thin pole entering through the roof hatch and dipping only into the golden top layer. Clean light background, space for labels. No words, measurements or extra pipework. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_PROP106_DIAG_v01.png",
+        "SAL_PROP104_FRONT_v01.png"
+      ],
+      "animation_action": "Tank wall mask reveals layers; pole dips; gold coats the tip; editor labels 'oil' and 'seawater'.",
+      "camera_motion": "Static, centred; subtle float.",
+      "layers": [
+        "bg",
+        "tank shell",
+        "water layer",
+        "oil layer",
+        "PROP-104",
+        "editor labels"
+      ],
+      "transition": "Continue to S23.",
+      "engine_chapter": "F",
+      "engine_chapter_z": 15000,
+      "continuity_notes": "Layer proportions match S01.",
+      "factual_checks": "Simplified; see section 1.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S23",
+      "narration_excerpt": "And those pipes? When inspectors climbed one tank, the crew pumped oil into it just ahead of them. When they moved on, the oil moved, too.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 10.0,
+      "scene_type": "conceptual diagram",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": null,
+      "character_ids": [
+        "CHAR-104"
+      ],
+      "prop_ids": [
+        "PROP-107"
+      ],
+      "visual_goal": "A single gold blob travelling between tanks ahead of a tiny inspector icon.",
+      "composition": "Simplified row of tank silhouettes; a glowing gold blob hops to whichever tank the tiny inspector approaches.",
+      "lighting": "Clean neutral.",
+      "image_prompt": "A simple playful diagram of a row of plain tank silhouettes on a light background, a tiny cartoon inspector in a grey fedora walking along the top, and a single glowing golden blob of oil hopping ahead of him into the next tank. No pipes detail, valves or labels. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_CHAR104_FRONT_v01.png",
+        "SAL_PROP107_FRONT_v01.png"
+      ],
+      "animation_action": "Gold blob hops tank to tank one beat ahead of the inspector icon.",
+      "camera_motion": "Lateral truck with the inspector.",
+      "layers": [
+        "bg",
+        "tank silhouettes",
+        "gold blob",
+        "CHAR-104 (small)"
+      ],
+      "transition": "Morph to S24 shell game.",
+      "engine_chapter": "F",
+      "engine_chapter_z": 15000,
+      "continuity_notes": "Strictly conceptual: no plumbing realism.",
+      "factual_checks": "Reported in outline.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S24",
+      "narration_excerpt": "One small pool of oil, playing a hundred tanks. A shell game, with the pea made of salad oil.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 7.3,
+      "scene_type": "visual metaphor",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": null,
+      "character_ids": [],
+      "prop_ids": [
+        "DIAG-101"
+      ],
+      "visual_goal": "Shell game metaphor.",
+      "composition": "Gloved hands shuffling tank-shaped cups on green felt; one gold droplet pea.",
+      "lighting": "Spotlight on the table.",
+      "image_prompt": "White-gloved hands shuffle five small upside-down steel cups shaped like storage tanks on a green felt table under a spotlight, a single glowing golden droplet of oil peeking out from under one cup. No faces, no text. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_DIAG101_DIAG_v01.png"
+      ],
+      "animation_action": "Fast shuffle; cups lift to show empty, empty, gold.",
+      "camera_motion": "Overhead (pitch -60), quick push on the reveal.",
+      "layers": [
+        "felt table",
+        "spotlight",
+        "cups (5)",
+        "gold pea",
+        "gloved hands"
+      ],
+      "transition": "Fly-through to S25 (same chapter).",
+      "engine_chapter": "F",
+      "engine_chapter_z": 15000,
+      "continuity_notes": "Cups share tank silhouette.",
+      "factual_checks": "Metaphor.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S25",
+      "narration_excerpt": "It really happened, and the banks lost well over a hundred million dollars.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 5.0,
+      "scene_type": "consequence",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-103",
+      "character_ids": [
+        "CHAR-106",
+        "CHAR-105"
+      ],
+      "prop_ids": [
+        "PROP-103"
+      ],
+      "visual_goal": "The bankers' reckoning; the clerk was right.",
+      "composition": "CHAR-106 slumped with an empty coffee cup; CHAR-105 in the doorway, quietly vindicated.",
+      "lighting": "Grey morning light in the office.",
+      "image_prompt": "In a 1960s bank office on a grey morning, a large white-haired executive slumps in his burgundy leather chair staring into an empty coffee cup, while a slim young clerk with horn-rimmed glasses stands quietly in the doorway, calm and vindicated, not gloating. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC103_PLATE_v01.png",
+        "SAL_CHAR106_FRONT_v01.png",
+        "SAL_CHAR105_FRONT_v01.png",
+        "SAL_PROP103_FRONT_v01.png"
+      ],
+      "animation_action": "Executive sighs; clerk adjusts glasses.",
+      "camera_motion": "Slow pull-out.",
+      "layers": [
+        "LOC-103 grey grade",
+        "CHAR-106",
+        "PROP-103 empty",
+        "CHAR-105 doorway"
+      ],
+      "transition": "Cut to S26.",
+      "engine_chapter": "F",
+      "engine_chapter_z": 15000,
+      "continuity_notes": "Clerk does not smirk.",
+      "factual_checks": "Approximate; verify figure for any overlay.",
+      "approval_status": "PENDING"
+    },
+    {
+      "scene_id": "SAL-S26",
+      "narration_excerpt": "Everyone checked the top of the tank. The truth was underneath.",
+      "timecode_in": null,
+      "timecode_out": null,
+      "est_duration_s_unverified": 4.2,
+      "scene_type": "closing visual metaphor",
+      "era": "Bayonne, New Jersey and New York City, 1962-1963 (collapse in November 1963).",
+      "location_id": "LOC-101",
+      "character_ids": [],
+      "prop_ids": [
+        "PROP-106"
+      ],
+      "visual_goal": "Moral image: camera sinks from the bright top down into the water.",
+      "composition": "Vertical frame: a sunny tank top above, the dark seawater interior below.",
+      "lighting": "Bright top, deep dark bottom.",
+      "image_prompt": "A vertical composition of a giant riveted steel storage tank in cutaway: at the top, sunlight and a thin shining golden oil layer; below, a vast deep blue-green body of seawater fading darker toward the bottom, a few bubbles rising. Calm, final, thoughtful. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
+      "references_to_attach": [
+        "SAL_LOC101_PLATE_v01.png",
+        "SAL_PROP106_DIAG_v01.png"
+      ],
+      "animation_action": "Bubbles rise slowly; light rays fade with depth.",
+      "camera_motion": "Descend from top to bottom (target.y 300 → 1700), ending in a gentle full stop (tension 0).",
+      "layers": [
+        "sky",
+        "tank shell",
+        "oil layer",
+        "water gradient",
+        "bubbles"
+      ],
+      "transition": "Hold 1 s, fade to end card.",
+      "engine_chapter": "F",
+      "engine_chapter_z": 15000,
+      "continuity_notes": "Bookends S01.",
+      "factual_checks": "Rhetorical close.",
+      "approval_status": "PENDING"
+    }
+  ]
+}
