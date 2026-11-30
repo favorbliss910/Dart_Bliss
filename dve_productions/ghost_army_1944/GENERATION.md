@@ -17,6 +17,7 @@ Every prompt asks for a vertical image. If Gemini returns a square one, add "Mak
 ### 1. [ ] CHAR-001 · The lead artist (military illustrator)
 
 - **Save as:** `GHOST_CHAR001_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Young adult, slim athletic; soft-oval head; fair skin; tousled wavy auburn hair; E02 bright eyes; easy lopsided grin; pencil tucked behind ear.
 - **Wardrobe / material:** Olive field uniform, sleeves rolled, brown boots, canvas webbing; signature prop: spiral sketch pad (blank pages).
 - **Used in:** GHO-S04, GHO-S05, GHO-S07, GHO-S09, GHO-S17, GHO-S18, GHO-S26, GHO-S27
@@ -28,6 +29,7 @@ Generate an image: Create a single full-body original cartoon young American sol
 ### 2. [ ] CHAR-002 · The sculptor (prop builder)
 
 - **Save as:** `GHOST_CHAR002_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Broad stocky body; broad square head; fair ruddy skin; full red-brown beard; E04 kind almond eyes; big hands.
 - **Wardrobe / material:** Olive cap, olive shirt, khaki canvas work apron with paint splotches and tools in pockets, brown boots.
 - **Used in:** GHO-S01, GHO-S04, GHO-S09, GHO-S16, GHO-S18, GHO-S26
@@ -39,6 +41,7 @@ Generate an image: Create a single full-body original cartoon American soldier-s
 ### 3. [ ] CHAR-003 · The fashion designer (unit artist, fictional stand-in)
 
 - **Save as:** `GHOST_CHAR003_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Tall slender; long oval head; fair skin; neat dark swept-back hair; E03 discerning half-lidded eyes; sharp cheekbones; small confident smile.
 - **Wardrobe / material:** Perfectly pressed olive uniform, yellow tailor's tape measure around neck, brown boots; carries a rolled fabric/patch swatch roll.
 - **Used in:** GHO-S04, GHO-S07, GHO-S13, GHO-S24, GHO-S26
@@ -50,6 +53,7 @@ Generate an image: Create a single full-body original cartoon American soldier w
 ### 4. [ ] CHAR-004 · The river-crossing soldier (anxious infantryman)
 
 - **Save as:** `GHOST_CHAR004_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Soft square head; dark-blond hair; freckles; E02 eyes; compact young-adult silhouette.
 - **Wardrobe / material:** Olive period uniform; yellow vintage flotation vest; rounded helmet; brown boots.
 - **Used in:** GHO-S03, GHO-S15, GHO-S21, GHO-S22
@@ -61,6 +65,7 @@ Generate an image: Create a single full-body original cartoon young American inf
 ### 5. [ ] CHAR-005 · The painter (camouflage artist)
 
 - **Save as:** `GHOST_CHAR005_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Short wiry; round head; fair freckled skin; wild curly orange hair; E06 round wire glasses; huge excited grin.
 - **Wardrobe / material:** Olive uniform spattered with paint, brown boots; signature props: wooden palette and brush.
 - **Used in:** GHO-S04, GHO-S07, GHO-S09, GHO-S13, GHO-S18, GHO-S26
@@ -72,6 +77,7 @@ Generate an image: Create a single full-body original cartoon American camouflag
 ### 6. [ ] CHAR-006 · The sergeant (operations leader)
 
 - **Save as:** `GHOST_CHAR006_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Barrel-chested, short legs; broad square head; fair ruddy skin; thick dark moustache; E03 narrowed eyes when shouting; big open shouting mouth.
 - **Wardrobe / material:** Rounded helmet, olive field jacket with generic stripes (no real unit insignia), webbing, brown boots.
 - **Used in:** GHO-S10, GHO-S26
@@ -83,6 +89,7 @@ Generate an image: Create a single full-body original cartoon American army serg
 ### 7. [ ] CHAR-007 · The sound engineer (audio deception)
 
 - **Save as:** `GHOST_CHAR007_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Medium build; long oval head; fair skin; bushy dark curly hair; E06 thick dark glasses; focused tongue-out concentration.
 - **Wardrobe / material:** Olive uniform, big period headphones around neck, brown boots; signature prop: wire spool and a small control box.
 - **Used in:** GHO-S10, GHO-S16, GHO-S18, GHO-S26
@@ -94,6 +101,7 @@ Generate an image: Create a single full-body original cartoon American soldier s
 ### 8. [ ] CHAR-008 · The radio operator (fake transmissions)
 
 - **Save as:** `GHOST_CHAR008_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Slim; soft-square head; fair skin; short neat dark hair; E06 round glasses; calm sly half-smile.
 - **Wardrobe / material:** Olive uniform, headphones on, brown boots; sits at a period radio set with a telegraph key.
 - **Used in:** GHO-S14, GHO-S24, GHO-S26
@@ -105,6 +113,7 @@ Generate an image: Create a single full-body original cartoon American soldier r
 ### 9. [ ] CHAR-009 · The general (the sceptic)
 
 - **Save as:** `GHOST_CHAR009_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending
 - **Must match:** Older adult; tall solid build; long rectangular head; fair weathered skin; silver hair; deep frown lines; E03 narrowed sceptical eyes; heavy jaw.
 - **Wardrobe / material:** Olive officer's service jacket with generic star shapes on cap and collar (no real insignia), peaked cap, polished brown boots, riding-crop-free hands.
 - **Used in:** GHO-S17, GHO-S23
@@ -116,6 +125,7 @@ Generate an image: Create a single full-body original cartoon fictional American
 ### 10. [ ] CHAR-010 · German reconnaissance pilot
 
 - **Save as:** `GHOST_CHAR010_FRONT_v01.png`
+- **Status:** CONCEPT APPROVED (R03) / individual plate v01 pending - insignia removed
 - **Must match:** Adult; lean; long face; fair skin; sharp nose; stubble; E03 squinting eyes; serious.
 - **Wardrobe / material:** Brown leather flight jacket with cream fur collar, leather flying helmet, goggles pushed up, gloves, binoculars. NO national insignia or symbols.
 - **Used in:** GHO-S19

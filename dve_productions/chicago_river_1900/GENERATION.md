@@ -36,9 +36,10 @@ Generate an image: Create a single full-body original cartoon character: a civil
 Generate an image: Create a single full-body original cartoon character: a Chicago city alderman around 1895, older adult in his late fifties, stocky round body with short legs, pear-shaped head, ruddy fair skin, bushy grey mutton-chop sideburns and a bald crown, narrow half-lidded sceptical eyes with readable pupils, one eyebrow raised, a lopsided smirk. He wears a brown bowler hat, a mustard-and-brown checked waistcoat stretched over his belly, a dark frock coat, a gold watch fob and black boots. Thumbs hooked in his waistcoat pockets, leaning back. Key colour background: solid leaf green. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 3. [ ] CHAR-203 · Canal digger, young labourer
+### 3. [x] CHAR-203 · Canal digger, young labourer
 
 - **Save as:** `CHI_CHAR203_FRONT_v01.png`
+- **Status:** FIX NEEDED v01 - he holds an extra bare pole in his left hand; he should hold only the shovel
 - **Must match:** Young adult, broad shoulders, square jaw; soft-square head; fair freckled skin; short red-brown hair under cap; E02 eyes; gap-toothed grin when happy.
 - **Wardrobe / material:** Grey flat cap, collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers, scuffed work boots; shovel.
 - **Used in:** CHI-S12, CHI-S18
@@ -47,9 +48,10 @@ Generate an image: Create a single full-body original cartoon character: a Chica
 Generate an image: Create a single full-body original cartoon character: a young canal labourer near Chicago in the 1890s, early twenties, broad shoulders and a narrow waist, soft-square head with a square jaw, fair freckled skin, short red-brown hair under a grey flat cap, round open eyes, a determined grin with a small tooth gap. He wears a collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers and scuffed work boots, with mud on the knees. He grips a long-handled steel shovel. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 4. [ ] CHAR-204 · Canal digger, veteran labourer
+### 4. [x] CHAR-204 · Canal digger, veteran labourer
 
 - **Save as:** `CHI_CHAR204_FRONT_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Older adult, short wiry body, slight stoop; long oval head; weathered fair skin with wrinkles; full grey beard; E04 soft almond eyes; bushy brows.
 - **Wardrobe / material:** Battered brown slouch hat, faded blue work shirt, leather vest, canvas trousers, heavy boots; pickaxe.
 - **Used in:** CHI-S12
@@ -69,9 +71,10 @@ Generate an image: Create a single full-body original cartoon character: a veter
 Generate an image: Create a single full-body original cartoon character: an ordinary St. Louis citizen in the 1890s, middle-aged, short and round, round head, fair skin, bald with a ring of dark hair, small round wire spectacles with the eyes clearly visible through the lenses, a thick dark moustache, very expressive raised eyebrows and an indignant open-mouthed shout. He wears a slightly too-small brown three-piece suit, a white collar, a red bow tie and a straw boater hat, and holds a small tin drinking cup. Key colour background: solid cyan. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 6. [ ] CHAR-206 · Missouri lawyer
+### 6. [x] CHAR-206 · Missouri lawyer
 
 - **Save as:** `CHI_CHAR206_FRONT_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Tall very thin body; long narrow head; pale fair skin; slick black centre-parted hair; E03 narrow eyes; pointed nose; pince-nez on a ribbon.
 - **Wardrobe / material:** Black frock coat, grey striped trousers, high white collar, black cravat; leather document case and a sheaf of papers.
 - **Used in:** CHI-S16, CHI-S18
@@ -80,9 +83,10 @@ Generate an image: Create a single full-body original cartoon character: an ordi
 Generate an image: Create a single full-body original cartoon character: a Missouri lawyer around 1899, adult in his forties, very tall and thin, long narrow head, pale fair skin, slick black centre-parted hair, narrow determined eyes, a pointed nose, pince-nez glasses on a black ribbon, a tight purposeful mouth. He wears a black frock coat, grey striped trousers, a high white collar and a black cravat. He clutches a leather document case and a sheaf of blank papers, mid-stride as if hurrying. Key colour background: solid sun yellow. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 7. [ ] CHAR-207 · Gate operator
+### 7. [x] CHAR-207 · Gate operator
 
 - **Save as:** `CHI_CHAR207_FRONT_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Young adult, compact sturdy body; round head; fair skin with rosy cold cheeks; curly blond hair poking from knit cap; E02 eyes; visible breath in cold scenes.
 - **Wardrobe / material:** Dark navy wool knit cap, thick brown wool coat buttoned up, red wool scarf, grey mittens, heavy boots.
 - **Used in:** CHI-S19
@@ -91,9 +95,10 @@ Generate an image: Create a single full-body original cartoon character: a Misso
 Generate an image: Create a single full-body original cartoon character: a young canal gate operator in Illinois in January 1900, early twenties, compact sturdy body, round head, fair skin with rosy cold cheeks, curly blond hair poking from under a dark navy wool knit cap, round open eyes, a focused bitten-lip expression. He wears a thick buttoned-up brown wool coat, a red wool scarf, grey mittens and heavy boots. Both hands raised as if gripping a big wheel. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 8. [ ] CHAR-208 · Worried citizen (mother at the tap)
+### 8. [x] CHAR-208 · Worried citizen (mother at the tap)
 
 - **Save as:** `CHI_CHAR208_FRONT_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Young adult woman, slender; oval head; fair skin; dark brown hair in a high bun; E04 soft almond eyes; worried raised inner brows.
 - **Wardrobe / material:** High-collared cream shirtwaist, long dark green skirt, grey apron; signature prop: glass of murky water (PROP-204).
 - **Used in:** CHI-S03, CHI-S04, CHI-S21
@@ -102,9 +107,10 @@ Generate an image: Create a single full-body original cartoon character: a young
 Generate an image: Create a single full-body original cartoon character: a young working-class mother in Chicago in the 1890s, late twenties, slender, oval head, fair skin, dark brown hair in a high bun, soft almond-shaped eyes with worried raised inner brows, a small uncertain mouth. She wears a high-collared cream shirtwaist, a long dark green skirt and a grey apron. She holds up a drinking glass of cloudy brownish water, inspecting it. Serious, non-comic mood. Key colour background: solid cobalt blue. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 9. [ ] CHAR-209 · Present-day fisheries biologist
+### 9. [x] CHAR-209 · Present-day fisheries biologist
 
 - **Save as:** `CHI_CHAR209_FRONT_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Adult woman in her thirties, East Asian American; athletic build; soft-square head; short black bob; E06 rectangular dark glasses; calm wry smile.
 - **Wardrobe / material:** Olive field jacket, orange chest waders, grey knit beanie; holds a tablet-free clipboard. Present-day only.
 - **Used in:** CHI-S26
@@ -115,9 +121,10 @@ Generate an image: Create a single full-body original cartoon character: a prese
 
 ## 2. Creatures
 
-### 10. [ ] CRT-201 · Invasive carp (bighead/silver carp)
+### 10. [x] CRT-201 · Invasive carp (bighead/silver carp)
 
 - **Save as:** `CHI_CRT201_FRONT_v01.png`
+- **Status:** FIX NEEDED v01 - the eyes sit above the mouth like a normal fish; silver carp have low-set eyes below the mouth line
 - **Must match:** Silver-grey deep-bodied carp; low-set eyes below the mouth line (silver carp trait); large upturned mouth; small scales in selected clusters; determined brow line.
 - **Used in:** CHI-S26, CHI-S27
 
@@ -127,9 +134,10 @@ Generate an image: Original cartoon silver carp fish, deep-bodied silver-grey fi
 
 ## 3. Locations (background plates)
 
-### 11. [ ] LOC-201 · Polluted Chicago riverfront, 1890s
+### 11. [x] LOC-201 · Polluted Chicago riverfront, 1890s
 
 - **Save as:** `CHI_LOC201_PLATE_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Narrow murky olive-brown river bending left; brick warehouses both banks; one iron swing bridge midground; wooden docks; a sewer outfall in the right foreground.
 - **Used in:** CHI-S01, CHI-S02, CHI-S04, CHI-S11, CHI-S21
 
@@ -137,9 +145,10 @@ Generate an image: Original cartoon silver carp fish, deep-bodied silver-grey fi
 Generate an image: Illustrate the Chicago River downtown in the 1890s: a narrow, sluggish, murky olive-brown river bending away to the left, brick warehouses and grain elevators crowding both banks, one iron swing bridge in the midground, wooden docks with barrels, a stone sewer outfall pouring dark water in the right foreground, faint smoke from chimneys, a hazy grey-blue sky. Slightly grim but readable. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 12. [ ] LOC-202 · Lake Michigan shoreline with water intake crib
+### 12. [x] LOC-202 · Lake Michigan shoreline with water intake crib
 
 - **Save as:** `CHI_LOC202_PLATE_v01.png`
+- **Status:** FIX NEEDED v01 - the brown plume billows up like a dust cloud; it should lie flat on the water, spreading from a river mouth at the left
 - **Must match:** Wide blue lake to horizon; small round offshore intake crib on the horizon line; river mouth at left with a brown plume spreading into blue.
 - **Used in:** CHI-S03
 
@@ -147,9 +156,10 @@ Generate an image: Illustrate the Chicago River downtown in the 1890s: a narrow,
 Generate an image: Illustrate the Lake Michigan shoreline at Chicago in the 1890s: a wide blue lake reaching to the horizon, the river mouth at the left pushing a brown plume of murky water into the clean blue, a small round stone water intake crib sitting offshore on the horizon line, a stone breakwater and a few sailboats, gulls, bright sky with soft clouds. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 13. [ ] LOC-203 · Canal construction cut, 1890s
+### 13. [x] LOC-203 · Canal construction cut, 1890s
 
 - **Save as:** `CHI_LOC203_PLATE_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Deep straight trench receding to a vanishing point; layered grey limestone walls; mud floor with a narrow blue channel; steam shovel and derrick in the distance; brick city silhouette on horizon.
 - **Used in:** CHI-S12, CHI-S18
 
@@ -157,9 +167,10 @@ Generate an image: Illustrate the Lake Michigan shoreline at Chicago in the 1890
 Generate an image: Wide illustrated historic Chicago canal construction landscape around 1895: a deep straight trench receding to a central vanishing point, layered grey limestone and brown earth cuttings on both walls, a muddy floor with a narrow blue channel, wooden plank ramps, a period steam shovel and a timber derrick in the distance, brick city silhouettes and sparse greenery on the horizon. Oblique camera, warm daylight, clear foreground and midground for separate workers. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 14. [ ] LOC-204 · City council chamber, 1890s
+### 14. [x] LOC-204 · City council chamber, 1890s
 
 - **Save as:** `CHI_LOC204_PLATE_v01.png`
+- **Status:** FIX NEEDED v01 - modern office swivel chairs on wheels and what looks like a microphone on the lectern; use 1890s wooden chairs and no microphone
 - **Must match:** Wood-panelled chamber; curved rows of desks facing a raised dais; tall arched windows on the left; brass gas chandeliers; a large blank easel at front centre.
 - **Used in:** CHI-S05, CHI-S06, CHI-S07, CHI-S08, CHI-S09
 
@@ -167,9 +178,10 @@ Generate an image: Wide illustrated historic Chicago canal construction landscap
 Generate an image: Illustrate a Chicago city council chamber interior in the 1890s: warm dark wood panelling, curved rows of wooden desks facing a raised dais, tall arched windows on the left letting in afternoon light, brass gas chandeliers, green leather chairs, a large blank easel standing at front centre for a map. Plausible perspective, open floor space in front of the easel for characters, no people. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 15. [ ] LOC-205 · St. Louis riverfront on the Mississippi, 1890s
+### 15. [x] LOC-205 · St. Louis riverfront on the Mississippi, 1890s
 
 - **Save as:** `CHI_LOC205_PLATE_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Wide brown Mississippi; cobblestone levee sloping to the water; two white paddle steamboats with tall twin stacks; brick warehouse row; long arched steel bridge in the far distance.
 - **Used in:** CHI-S15
 
@@ -177,9 +189,10 @@ Generate an image: Illustrate a Chicago city council chamber interior in the 189
 Generate an image: Illustrate the St. Louis riverfront on the Mississippi River in the 1890s: a wide brown river, a cobblestone levee sloping down to the water, two white paddle steamboats with tall twin smokestacks, a row of brick warehouses, cotton bales and barrels, a long arched steel bridge far in the distance, sunny afternoon with puffy clouds. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 16. [ ] LOC-206 · Courtroom, c. 1900
+### 16. [x] LOC-206 · Courtroom, c. 1900
 
 - **Save as:** `CHI_LOC206_PLATE_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Marble columns; tall bench in dark wood; red drapes; a long counsel table at front; high windows with dusty light shafts.
 - **Used in:** CHI-S16
 
@@ -197,9 +210,10 @@ Generate an image: Illustrate a grand American courtroom around 1900: cream marb
 Generate an image: Illustrate a canal control gate near Chicago at dawn in January 1900: a massive timber-and-iron sluice gate spanning a stone-walled channel, a large iron hand-wheel on a wooden walkway at the left, snow on the banks and railings, thin ice at the water's edges, still dark water, pale pink-and-blue cold dawn sky, long blue shadows, bare trees. Quiet, tense, empty. Clean background plate with no people, vertical 9:16 portrait composition at the highest resolution available, extra scenery bleed around all edges for camera moves, open midground action space for characters to be composited later. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 18. [ ] LOC-208 · Present-day canal with electric barrier
+### 18. [x] LOC-208 · Present-day canal with electric barrier
 
 - **Save as:** `CHI_LOC208_PLATE_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Straight concrete-walled modern canal; small grey equipment buildings on one bank; a line of low steel posts and cables across the channel; clean blue water; green trees; bright daylight.
 - **Used in:** CHI-S25, CHI-S26, CHI-S27
 
@@ -209,9 +223,10 @@ Generate an image: Illustrate a present-day straight industrial canal in Illinoi
 
 ## 4. Props
 
-### 19. [ ] PROP-201 · Engineering plan (rolled and unrolled)
+### 19. [x] PROP-201 · Engineering plan (rolled and unrolled)
 
 - **Save as:** `CHI_PROP201_FRONT_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Cream paper with blue-ink map lines: a lake on the right, a long straight canal line heading left; paper curls at the ends; no words.
 - **Used in:** CHI-S05, CHI-S06
 
@@ -281,9 +296,10 @@ Generate an image: A set of 1890s digging tools arranged with space between them
 Generate an image: A single original editorial cartoon panel in the same studio style but restricted to near-black ink and cream newsprint with light grey tone: a small determined man in a bowler hat pushing a long wavy ribbon of river up a steep hill using a household broom, sweat drops and effort lines, the river spilling back over the broom. Simple rectangular frame, no caption, no lettering. Vertical 4:5 panel. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 26. [ ] CART-202 · Newspaper cartoon - giant faucet over tiny St. Louis man
+### 26. [x] CART-202 · Newspaper cartoon - giant faucet over tiny St. Louis man
 
 - **Save as:** `CHI_CART202_FRONT_v01.png`
+- **Status:** FIX NEEDED v01 - the tin cup has a face; it should be a plain cup
 - **Must match:** Huge brass faucet at top left pouring a murky stream; tiny CHAR-205 at bottom right holding up his tin cup; blank plate on the faucet for an edited-in label.
 - **Used in:** CHI-S17
 
@@ -293,9 +309,10 @@ Generate an image: A single original editorial cartoon panel restricted to near-
 
 ## 6. Diagrams
 
-### 27. [ ] DIAG-201 · Gravity cross-section - lake, divide, canal, Mississippi
+### 27. [x] DIAG-201 · Gravity cross-section - lake, divide, canal, Mississippi
 
 - **Save as:** `CHI_DIAG201_DIAG_v01.png`
+- **Status:** FIX NEEDED v01 - the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Keep this image for S23 (after the cut); S22 needs a version with an uncut low bump
 - **Must match:** Side cross-section; lake at right; a tiny bump of land (the divide); a canal cut through the bump lower than the lake surface; long gentle slope down to the left toward a river; blue water layers; brown earth.
 - **Used in:** CHI-S22, CHI-S23
 
@@ -303,9 +320,10 @@ Generate an image: A single original editorial cartoon panel restricted to near-
 Generate an image: Educational 2D side cross-section diagram: on the right a blue lake, in the middle a very small low bump of brown earth representing a continental divide, a canal cut straight through the bump with its bed lower than the lake surface so blue water fills it, and on the left a long gentle downward slope of land carrying a blue river away toward the left edge. Clean layered earth bands, simple sky. Exaggerate nothing but the shape clarity. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 28. [ ] DIAG-202 · Bathtub drain analogy
+### 28. [x] DIAG-202 · Bathtub drain analogy
 
 - **Save as:** `CHI_DIAG202_DIAG_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Clawfoot bathtub cutaway; blue water swirling into a plug hole; a pulled chain plug lying beside.
 - **Used in:** CHI-S24
 
@@ -325,9 +343,10 @@ Generate an image: Educational cartoon cutaway of a white clawfoot bathtub seen 
 Generate an image: Isolated water effect elements: a set of curved white and pale blue flow streaks, small concentric ripple rings and a few droplets, all following one consistent left-to-right motion direction, arranged with space between them. No environment. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-### 30. [ ] FX-202 · Electric pulse in water
+### 30. [x] FX-202 · Electric pulse in water
 
 - **Save as:** `CHI_FX202_FRONT_v01.png`
+- **Status:** CANDIDATE v01 - Claude check passed, awaiting your approval
 - **Must match:** Soft cyan-white zig-zag pulses with small bubbles, contained low in the water; friendly not violent.
 - **Used in:** CHI-S26
 

@@ -1,0 +1,178 @@
+{
+  "engine": "Chatterbox",
+  "style": "expressive",
+  "settings": {
+    "exaggeration": 0.7,
+    "cfg_weight": 0.35
+  },
+  "voice": "built-in default",
+  "total_s": 131.0,
+  "scenes": [
+    {
+      "scene_id": "CHI-S01",
+      "timecode_in": 0.0,
+      "timecode_out": 3.88,
+      "words_per_second": 4.12
+    },
+    {
+      "scene_id": "CHI-S02",
+      "timecode_in": 4.23,
+      "timecode_out": 9.87,
+      "words_per_second": 3.55
+    },
+    {
+      "scene_id": "CHI-S03",
+      "timecode_in": 10.22,
+      "timecode_out": 12.02,
+      "words_per_second": 5.0
+    },
+    {
+      "scene_id": "CHI-S04",
+      "timecode_in": 12.37,
+      "timecode_out": 16.89,
+      "words_per_second": 3.1
+    },
+    {
+      "scene_id": "CHI-S05",
+      "timecode_in": 17.69,
+      "timecode_out": 22.29,
+      "words_per_second": 4.13
+    },
+    {
+      "scene_id": "CHI-S06",
+      "timecode_in": 22.64,
+      "timecode_out": 28.32,
+      "words_per_second": 4.23
+    },
+    {
+      "scene_id": "CHI-S07",
+      "timecode_in": 28.67,
+      "timecode_out": 29.91,
+      "words_per_second": 3.23
+    },
+    {
+      "scene_id": "CHI-S08",
+      "timecode_in": 30.26,
+      "timecode_out": 34.78,
+      "words_per_second": 3.54
+    },
+    {
+      "scene_id": "CHI-S09",
+      "timecode_in": 35.13,
+      "timecode_out": 36.65,
+      "words_per_second": 2.63
+    },
+    {
+      "scene_id": "CHI-S10",
+      "timecode_in": 37.45,
+      "timecode_out": 41.61,
+      "words_per_second": 2.88
+    },
+    {
+      "scene_id": "CHI-S11",
+      "timecode_in": 41.96,
+      "timecode_out": 47.72,
+      "words_per_second": 3.99
+    },
+    {
+      "scene_id": "CHI-S12",
+      "timecode_in": 48.07,
+      "timecode_out": 52.11,
+      "words_per_second": 3.22
+    },
+    {
+      "scene_id": "CHI-S13",
+      "timecode_in": 52.46,
+      "timecode_out": 56.42,
+      "words_per_second": 4.04
+    },
+    {
+      "scene_id": "CHI-S14",
+      "timecode_in": 57.22,
+      "timecode_out": 65.38,
+      "words_per_second": 3.92
+    },
+    {
+      "scene_id": "CHI-S15",
+      "timecode_in": 65.73,
+      "timecode_out": 70.01,
+      "words_per_second": 3.27
+    },
+    {
+      "scene_id": "CHI-S16",
+      "timecode_in": 70.36,
+      "timecode_out": 72.16,
+      "words_per_second": 3.89
+    },
+    {
+      "scene_id": "CHI-S17",
+      "timecode_in": 72.51,
+      "timecode_out": 77.35,
+      "words_per_second": 3.72
+    },
+    {
+      "scene_id": "CHI-S18",
+      "timecode_in": 77.7,
+      "timecode_out": 81.02,
+      "words_per_second": 2.71
+    },
+    {
+      "scene_id": "CHI-S19",
+      "timecode_in": 81.82,
+      "timecode_out": 86.62,
+      "words_per_second": 3.96
+    },
+    {
+      "scene_id": "CHI-S20",
+      "timecode_in": 86.97,
+      "timecode_out": 91.85,
+      "words_per_second": 3.48
+    },
+    {
+      "scene_id": "CHI-S21",
+      "timecode_in": 92.2,
+      "timecode_out": 97.56,
+      "words_per_second": 3.54
+    },
+    {
+      "scene_id": "CHI-S22",
+      "timecode_in": 98.36,
+      "timecode_out": 104.4,
+      "words_per_second": 4.97
+    },
+    {
+      "scene_id": "CHI-S23",
+      "timecode_in": 104.75,
+      "timecode_out": 110.99,
+      "words_per_second": 4.01
+    },
+    {
+      "scene_id": "CHI-S24",
+      "timecode_in": 111.34,
+      "timecode_out": 115.02,
+      "words_per_second": 4.89
+    },
+    {
+      "scene_id": "CHI-S25",
+      "timecode_in": 115.82,
+      "timecode_out": 118.7,
+      "words_per_second": 3.47
+    },
+    {
+      "scene_id": "CHI-S26",
+      "timecode_in": 119.05,
+      "timecode_out": 125.93,
+      "words_per_second": 4.07
+    },
+    {
+      "scene_id": "CHI-S27",
+      "timecode_in": 126.28,
+      "timecode_out": 130.0,
+      "words_per_second": 3.76
+    }
+  ],
+  "warnings": [
+    "Speed flags on S03, S06, S22 and S24 were false alarms (the threshold was too strict for this voice).",
+    "A Whisper transcription matched every clip to the script at 92% or better. Listen to S05 ('sane' may sound like 'same'), S06 ('says' vs 'sets'), S11 ('moves' vs 'moved') and S26 ('have' vs 'had'); regenerate any that are really wrong."
+  ]
+}

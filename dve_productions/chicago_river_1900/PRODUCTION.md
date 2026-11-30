@@ -1,6 +1,6 @@
 # Chicago river reversal | 1900
 
-**Dynamic Visual Engine production package** · style `DVE-INK-01` · story prefix `CHI` · 27 scenes · 30 assets · narration ≈ 450 words (≈ 2.9 min at a typical pace; real timing comes from the voiceover).
+**Dynamic Visual Engine production package** · style `DVE-INK-01` · story prefix `CHI` · 27 scenes · 30 assets · narration ≈ 450 words (voiceover: 131.0 s, Chatterbox expressive; `05_ANIMATION/voiceover/`).
 
 > Generated from `source.yaml` by `../build.py`. Edit the YAML, then rebuild; do not hand-edit this file.
 
@@ -715,189 +715,189 @@ These directions are written for the Skia 3D-layer engine from the *SaaS explain
 | F | 15000 | CHI-S22, CHI-S23, CHI-S24 | How it works (gravity and bathtub) |
 | G | 18000 | CHI-S25, CHI-S26, CHI-S27 | Today and the carp twist |
 
-**CHI-S01** · duration `[TIMECODES FROM VO]` (rough estimate 6.2 s) · chapter A (z = 0)
+**CHI-S01** · `0.00–3.88 s` (3.9 s) · chapter A (z = 0)
 - *Action:* Flow streaks drift right, hesitate, then flip and drift left; twig spins a half turn.
 - *Camera:* Wide tilted start (roll -6), slow dolly in from dist 2700 to 1700, easeOutCubic.
 - *Transition:* Cut to S02 on the word 'poop' (comic hard cut).
 - *Continuity:* Same river bend and bridge as LOC-201 everywhere. River is murky until S21.
 - *Fact check:* Year 1900 is correct. 'Insane' is rhetorical.
 
-**CHI-S02** · duration `[TIMECODES FROM VO]` (rough estimate 7.7 s) · chapter A (z = 0)
+**CHI-S02** · `4.23–9.87 s` (5.6 s) · chapter A (z = 0)
 - *Action:* Outfall pours in a 2-frame loop; haze puffs; streaks travel toward the lake.
 - *Camera:* Pan right-to-left along flow (target.x 700 → 380) with gentle yaw -4.
 - *Transition:* Pan continues into S03 lake view.
 - *Continuity:* Outfall position matches LOC-201 right foreground.
 - *Fact check:* Correct in outline.
 
-**CHI-S03** · duration `[TIMECODES FROM VO]` (rough estimate 3.5 s) · chapter A (z = 0)
+**CHI-S03** · `10.22–12.02 s` (1.8 s) · chapter A (z = 0)
 - *Action:* She raises the glass; specks swirl; brows lift into worry.
 - *Camera:* Rack-focus style: background lake blurred (DOF sigma 6) then sharpens as the glass moves; slight push-in.
 - *Transition:* Dissolve to S04 (mood shift).
 - *Continuity:* CHAR-208 apron and bun fixed; glass is the murky variant.
 - *Fact check:* Intake cribs were offshore; do not show a pipe directly from the river mouth.
 
-**CHI-S04** · duration `[TIMECODES FROM VO]` (rough estimate 5.4 s) · chapter A (z = 0)
+**CHI-S04** · `12.37–16.89 s` (4.5 s) · chapter A (z = 0)
 - *Action:* Almost still: a slow heat shimmer, a shutter closes, the hoop settles.
 - *Camera:* Very slow push-in (dist 1600 → 1480), no roll. Hold.
 - *Transition:* Fly-through whoosh to chapter B (z 3000), roll swing +7.
 - *Continuity:* Expression: sad, not smiling. Do not add any numbers.
 - *Fact check:* NEEDS RESEARCH: no death figures on screen; the 90,000 (1885) claim is a myth.
 
-**CHI-S05** · duration `[TIMECODES FROM VO]` (rough estimate 7.3 s) · chapter B (z = 3000)
+**CHI-S05** · `17.69–22.29 s` (4.6 s) · chapter B (z = 3000)
 - *Action:* Engineer walks in (cut-out walk, 3 steps); alderman's brow rises.
 - *Camera:* Arrive from whoosh, settle at dist 1600; slow orbit yaw -3 → 3.
 - *Transition:* Cut to S06 at the easel.
 - *Continuity:* Introduce both identities in full; later shots reuse exact designs.
 - *Fact check:* Dramatised reenactment. CHAR-201 is a fictional stand-in.
 
-**CHI-S06** · duration `[TIMECODES FROM VO]` (rough estimate 9.2 s) · chapter B (z = 3000)
+**CHI-S06** · `22.64–28.32 s` (5.7 s) · chapter B (z = 3000)
 - *Action:* Plan unrolls; blue canal line draws on left-to-right with PathMeasure (0.6 s); a flow arrow flips direction on 'the other way'.
 - *Camera:* Push in toward the plan (dist 1600 → 1250), yaw 4 → 0.
 - *Transition:* Hold, then cut to S07 wide.
 - *Continuity:* Plan's map layout stays identical in all later appearances.
 - *Fact check:* 28 miles verified as commonly cited; add the number in editing, not in generated art.
 
-**CHI-S07** · duration `[TIMECODES FROM VO]` (rough estimate 1.5 s) · chapter B (z = 3000)
+**CHI-S07** · `28.67–29.91 s` (1.2 s) · chapter B (z = 3000)
 - *Action:* Total stillness except a single blink and a drifting dust mote.
 - *Camera:* Locked off. No movement for the full beat.
 - *Transition:* Cut to S08.
 - *Continuity:* Same seating positions as S05.
 - *Fact check:* Dramatised.
 
-**CHI-S08** · duration `[TIMECODES FROM VO]` (rough estimate 6.2 s) · chapter B (z = 3000)
+**CHI-S08** · `30.26–34.78 s` (4.5 s) · chapter B (z = 3000)
 - *Action:* Alderman delivers line (mouth flap), belly bounce on laugh; background crowd laugh cycle; wave bubble pops in with easeOutBack.
 - *Camera:* Quick dolly in (0.4 s) then settle; tiny camera shake on 'Everybody laughs'.
 - *Transition:* Cut to S09 close-up.
 - *Continuity:* Crowd extras must vary in silhouette; no clones of CHAR-202.
 - *Fact check:* Dramatised quote.
 
-**CHI-S09** · duration `[TIMECODES FROM VO]` (rough estimate 1.5 s) · chapter B (z = 3000)
+**CHI-S09** · `35.13–36.65 s` (1.5 s) · chapter B (z = 3000)
 - *Action:* Moustache lifts slightly as the smile forms; a single sparkle on the eye.
 - *Camera:* Slow push-in (dist 1300 → 1150).
 - *Transition:* Fly-through whoosh to chapter C (z 6000), roll -8.
 - *Continuity:* Smile is quiet; not smug, not toothy.
 - *Fact check:* Dramatised.
 
-**CHI-S10** · duration `[TIMECODES FROM VO]` (rough estimate 4.6 s) · chapter C (z = 6000)
+**CHI-S10** · `37.45–41.61 s` (4.2 s) · chapter C (z = 6000)
 - *Action:* Pancake plate slides in; butter pat melts slightly; a spirit-level bubble overlay centres.
 - *Camera:* Low orbit around the plate (yaw -12 → 10) with pitch near 0 to stress flatness.
 - *Transition:* Cut to S11 on the river surface.
 - *Continuity:* Mini city matches LOC-201 architecture vocabulary.
 - *Fact check:* Chicago is very flat and low-lying: correct in spirit.
 
-**CHI-S11** · duration `[TIMECODES FROM VO]` (rough estimate 8.8 s) · chapter C (z = 6000)
+**CHI-S11** · `41.96–47.72 s` (5.8 s) · chapter C (z = 6000)
 - *Action:* Twig bobs 2 px; eyes blink and look sideways; thought bubble shows a tiny question mark.
 - *Camera:* Static overhead (pitch -85) with micro float.
 - *Transition:* Smash cut to S12 digging (energy change).
 - *Continuity:* Twig shape and leaf position locked for S20.
 - *Fact check:* Sluggish river: correct in spirit.
 
-**CHI-S12** · duration `[TIMECODES FROM VO]` (rough estimate 5.0 s) · chapter C (z = 6000)
+**CHI-S12** · `48.07–52.11 s` (4.0 s) · chapter C (z = 6000)
 - *Action:* Two-beat montage: 'mud' (shovel loop, mud splats) then 'rock' (pick strike, stone chips, small shake).
 - *Camera:* Fly down the trench (target.z +0 → +900) in two pushes, each landing on a beat.
 - *Transition:* Cut to S13 newspaper.
 - *Continuity:* Extras vary in hats, builds and colours; no clones of CHAR-203/204.
 - *Fact check:* Roughly 1892-1900 construction; workforce in the thousands: verify phrasing.
 
-**CHI-S13** · duration `[TIMECODES FROM VO]` (rough estimate 6.2 s) · chapter C (z = 6000)
+**CHI-S13** · `52.46–56.42 s` (4.0 s) · chapter C (z = 6000)
 - *Action:* Papers slap down one after another (3 pops, 0.15 s stagger); the cartoon man's broom wiggles and water slides back.
 - *Camera:* Slight top-down tilt (pitch -20), push into the cartoon.
 - *Transition:* Fly-through whoosh to chapter D (z 9000), yaw swing -20.
 - *Continuity:* Cartoon is ink-and-cream only.
 - *Fact check:* Unverified specific cartoon. Present as illustrative.
 
-**CHI-S14** · duration `[TIMECODES FROM VO]` (rough estimate 12.3 s) · chapter D (z = 9000)
+**CHI-S14** · `57.22–65.38 s` (8.2 s) · chapter D (z = 9000)
 - *Action:* A murky-brown line draws from Chicago down the river path to St. Louis (PathMeasure, 1.5 s); St. Louis icon pops.
 - *Camera:* Camera tilts and tracks along the path (target follows line head), roll 0.
 - *Transition:* Whip pan to S15.
 - *Continuity:* Use a verified map outline; generated geography is a placeholder.
 - *Fact check:* Canal → Des Plaines/Illinois River → Mississippi near St. Louis: correct. Verify map outline.
 
-**CHI-S15** · duration `[TIMECODES FROM VO]` (rough estimate 5.4 s) · chapter D (z = 9000)
+**CHI-S15** · `65.73–70.01 s` (4.3 s) · chapter D (z = 9000)
 - *Action:* Hat pops off on 'loses it'; fist shake cycle; mouth shout.
 - *Camera:* Quick push-in with a small roll wobble (±3) on the shout.
 - *Transition:* Cut to S16.
 - *Continuity:* CHAR-205 identical in CART-202.
 - *Fact check:* Dramatised quote.
 
-**CHI-S16** · duration `[TIMECODES FROM VO]` (rough estimate 2.7 s) · chapter D (z = 9000)
+**CHI-S16** · `70.36–72.16 s` (1.8 s) · chapter D (z = 9000)
 - *Action:* Fast walk cycle with speed lines; papers flutter out behind.
 - *Camera:* Tracking move left-to-right with the lawyer (target.x follows).
 - *Transition:* Cut to S17 cartoon.
 - *Continuity:* No seal or text on the bench.
 - *Fact check:* Missouri v. Illinois (filed January 1900). Verify sequence.
 
-**CHI-S17** · duration `[TIMECODES FROM VO]` (rough estimate 6.9 s) · chapter D (z = 9000)
+**CHI-S17** · `72.51–77.35 s` (4.8 s) · chapter D (z = 9000)
 - *Action:* Stream pours (loop); tiny man's cup overflows; editor adds 'Chicago' on the faucet plate.
 - *Camera:* Tilt down from faucet to tiny man (target.y 600 → 1350).
 - *Transition:* Cut to S18.
 - *Continuity:* Tiny man must read as CHAR-205.
 - *Fact check:* Unverified specific cartoon.
 
-**CHI-S18** · duration `[TIMECODES FROM VO]` (rough estimate 3.5 s) · chapter D (z = 9000)
+**CHI-S18** · `77.70–81.02 s` (3.3 s) · chapter D (z = 9000)
 - *Action:* Paper tower grows in steps while the trench lengthens; a calendar-page flip overlay.
 - *Camera:* Static frame; parallax drift inside each half.
 - *Transition:* Fly-through whoosh to chapter E (z 12000), slow and cold: blue grade.
 - *Continuity:* Seasons pass: add light snow at the end of the trench half.
 - *Fact check:* Timing of the case vs. construction: illustrative.
 
-**CHI-S19** · duration `[TIMECODES FROM VO]` (rough estimate 7.3 s) · chapter E (z = 12000)
+**CHI-S19** · `81.82–86.62 s` (4.8 s) · chapter E (z = 12000)
 - *Action:* Wheel turns in 3 heavy pulls; gate rises; breath puffs; the distant rider bobs closer.
 - *Camera:* Slow dolly in (dist 2000 → 1500) with a slight low angle (pitch 4).
 - *Transition:* Cut to S20 water close-up.
 - *Continuity:* Approved costume change for CHAR-201: long dark overcoat over the teal waistcoat (winter). Record as CHAR-201 winter variant.
 - *Fact check:* Partly correct: verify the opening date and the injunction timing.
 
-**CHI-S20** · duration `[TIMECODES FROM VO]` (rough estimate 6.5 s) · chapter E (z = 12000)
+**CHI-S20** · `86.97–91.85 s` (4.9 s) · chapter E (z = 12000)
 - *Action:* Beat by beat: hold (nothing) → streaks slow → twig stops → twig rotates 180° → drifts the opposite way; eyes widen.
 - *Camera:* Static overhead; on 'wrong way' a tiny follow pan with the twig.
 - *Transition:* Cut to S21 wide reveal.
 - *Continuity:* Twig identical to S11. Flow direction reverses on screen: match S01 directions.
 - *Fact check:* Dramatised.
 
-**CHI-S21** · duration `[TIMECODES FROM VO]` (rough estimate 7.3 s) · chapter E (z = 12000)
+**CHI-S21** · `92.20–97.56 s` (5.4 s) · chapter E (z = 12000)
 - *Action:* Colour wipe: murky to blue travelling away from the lake; glass swaps murky→clear; an editor trend line falls (no numbers).
 - *Camera:* Pull out (dist 1500 → 2300) to reveal the whole bend, roll 0 → -4.
 - *Transition:* Fly-through whoosh to chapter F (z 15000).
 - *Continuity:* From here the river is always river blue #2F7FBF.
 - *Fact check:* Simplified: decline also tied to later water treatment. No numbers.
 
-**CHI-S22** · duration `[TIMECODES FROM VO]` (rough estimate 11.5 s) · chapter F (z = 15000)
+**CHI-S22** · `98.36–104.40 s` (6.0 s) · chapter F (z = 15000)
 - *Action:* Diagram builds left to right; the bump wobbles like rubber; a small horse-cart icon bumps over it.
 - *Camera:* Slow truck right-to-left across the cross-section.
 - *Transition:* Continue on same diagram into S23.
 - *Continuity:* Lake always on the right, Mississippi side on the left, in every diagram.
 - *Fact check:* Qualitative only; do not add elevations.
 
-**CHI-S23** · duration `[TIMECODES FROM VO]` (rough estimate 9.6 s) · chapter F (z = 15000)
+**CHI-S23** · `104.75–110.99 s` (6.2 s) · chapter F (z = 15000)
 - *Action:* Notch carves out (mask wipe), water level equalises and flows left; flow arrows added in edit (left only).
 - *Camera:* Hold, then slight push into the notch.
 - *Transition:* Morph cut to S24 bathtub.
 - *Continuity:* Arrows must only point away from the lake (style bible p. 30).
 - *Fact check:* Correct in outline.
 
-**CHI-S24** · duration `[TIMECODES FROM VO]` (rough estimate 6.9 s) · chapter F (z = 15000)
+**CHI-S24** · `111.34–115.02 s` (3.7 s) · chapter F (z = 15000)
 - *Action:* Plug pops out; swirl forms; on 'bigger drain' the tub shrinks into a mini Chicago and the drain becomes the canal line.
 - *Camera:* Pull back dramatically (dist 1300 → 3200) for the scale reveal.
 - *Transition:* Fly-through whoosh to chapter G (z 18000), bright modern grade.
 - *Continuity:* Mini map matches S14 layout.
 - *Fact check:* Analogy only.
 
-**CHI-S25** · duration `[TIMECODES FROM VO]` (rough estimate 3.8 s) · chapter G (z = 18000)
+**CHI-S25** · `115.82–118.70 s` (2.9 s) · chapter G (z = 18000)
 - *Action:* Optional then/now wipe from the 1900 plate to the modern plate; streaks flow.
 - *Camera:* Mirror of S01: wide tilted start, slow dolly in.
 - *Transition:* Cut underwater to S26.
 - *Continuity:* Flow direction matches S21.
 - *Fact check:* Correct: still reversed (managed by locks and structures).
 
-**CHI-S26** · duration `[TIMECODES FROM VO]` (rough estimate 10.8 s) · chapter G (z = 18000)
+**CHI-S26** · `119.05–125.93 s` (6.9 s) · chapter G (z = 18000)
 - *Action:* Carp swim cycle toward barrier; on 'electric fence' pulses flicker and the lead carp does a comic double-take and U-turn (no harm shown).
 - *Camera:* Tracking with the school (target.x follows), then hold on the barrier.
 - *Transition:* Cut to S27.
 - *Continuity:* Carp keep low-set eyes. Fish are deterred, never shown hurt.
 - *Fact check:* Partly correct: barriers run by the US Army Corps of Engineers; consider 'they built' phrasing.
 
-**CHI-S27** · duration `[TIMECODES FROM VO]` (rough estimate 5.4 s) · chapter G (z = 18000)
+**CHI-S27** · `126.28–130.00 s` (3.7 s) · chapter G (z = 18000)
 - *Action:* Carp leap in slow arc; splash; freeze frame on the apex for the button.
 - *Camera:* Slow push then final gentle stop (tension 0), as in the engine's last key.
 - *Transition:* Hold 1 s, fade to end card.
@@ -924,4 +924,4 @@ Before animation, run the style bible's page 33 checks on every asset and scene:
 Compare the attached candidate with the attached approved reference [ASSET ID]. Change only [FAILED ATTRIBUTE]. Keep the identity, era, wardrobe, palette, composition and every other approved detail unchanged. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.
 ```
 
-**Unresolved limitations.** No images were generated in this session because Gemini is not connected. Every asset is a proposal until you generate and approve it. Timecodes are `null` until the voiceover is recorded. The fact-check rows in section 1 still need to be checked against sources.
+**Unresolved limitations.** No images were generated in this session because Gemini is not connected. Every asset is a proposal until you generate and approve it. Timecodes come from the generated voiceover; regenerate it if the narration changes. The fact-check rows in section 1 still need to be checked against sources.

@@ -348,6 +348,8 @@ def write_generation_sheet(folder, story, asset_records):
             box = "x" if a["reference"] in done else " "
             L.append(f"### {n}. [{box}] {a['asset_id']} · {a['role']}\n")
             L.append(f"- **Save as:** `{a['reference']}`")
+            if a["status"] and not a["status"].startswith("PROPOSED"):
+                L.append(f"- **Status:** {a['status']}")
             if a["identity_lock"]:
                 L.append(f"- **Must match:** {a['identity_lock']}")
             if a["wardrobe_lock"]:

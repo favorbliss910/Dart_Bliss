@@ -52,7 +52,7 @@
       "wardrobe_lock": "Grey flat cap, collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers, scuffed work boots; shovel.",
       "reference": "CHI_CHAR203_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "FIX NEEDED v01 - he holds an extra bare pole in his left hand; he should hold only the shovel",
       "used_in": [
         "CHI-S12",
         "CHI-S18"
@@ -68,7 +68,7 @@
       "wardrobe_lock": "Battered brown slouch hat, faded blue work shirt, leather vest, canvas trousers, heavy boots; pickaxe.",
       "reference": "CHI_CHAR204_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S12"
       ],
@@ -99,7 +99,7 @@
       "wardrobe_lock": "Black frock coat, grey striped trousers, high white collar, black cravat; leather document case and a sheaf of papers.",
       "reference": "CHI_CHAR206_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S16",
         "CHI-S18"
@@ -115,7 +115,7 @@
       "wardrobe_lock": "Dark navy wool knit cap, thick brown wool coat buttoned up, red wool scarf, grey mittens, heavy boots.",
       "reference": "CHI_CHAR207_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S19"
       ],
@@ -130,7 +130,7 @@
       "wardrobe_lock": "High-collared cream shirtwaist, long dark green skirt, grey apron; signature prop: glass of murky water (PROP-204).",
       "reference": "CHI_CHAR208_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S03",
         "CHI-S04",
@@ -147,7 +147,7 @@
       "wardrobe_lock": "Olive field jacket, orange chest waders, grey knit beanie; holds a tablet-free clipboard. Present-day only.",
       "reference": "CHI_CHAR209_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera. Appears only in chapter G.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S26"
       ],
@@ -162,7 +162,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CRT201_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "FIX NEEDED v01 - the eyes sit above the mouth like a normal fish; silver carp have low-set eyes below the mouth line",
       "used_in": [
         "CHI-S26",
         "CHI-S27"
@@ -178,7 +178,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC201_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S01",
         "CHI-S02",
@@ -197,7 +197,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC202_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "FIX NEEDED v01 - the brown plume billows up like a dust cloud; it should lie flat on the water, spreading from a river mouth at the left",
       "used_in": [
         "CHI-S03"
       ],
@@ -212,7 +212,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC203_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S12",
         "CHI-S18"
@@ -228,7 +228,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC204_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "FIX NEEDED v01 - modern office swivel chairs on wheels and what looks like a microphone on the lectern; use 1890s wooden chairs and no microphone",
       "used_in": [
         "CHI-S05",
         "CHI-S06",
@@ -247,7 +247,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC205_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S15"
       ],
@@ -262,7 +262,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC206_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S16"
       ],
@@ -293,7 +293,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC208_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S25",
         "CHI-S26",
@@ -310,7 +310,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_PROP201_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S05",
         "CHI-S06"
@@ -423,7 +423,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_CART202_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "FIX NEEDED v01 - the tin cup has a face; it should be a plain cup",
       "used_in": [
         "CHI-S17"
       ],
@@ -438,7 +438,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_DIAG201_DIAG_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "FIX NEEDED v01 - the land is flat with no visible bump, and the left river isn't clearly lower than the lake. Keep this image for S23 (after the cut); S22 needs a version with an uncut low bump",
       "used_in": [
         "CHI-S22",
         "CHI-S23"
@@ -454,7 +454,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_DIAG202_DIAG_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S24"
       ],
@@ -490,7 +490,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_FX202_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "CANDIDATE v01 - Claude check passed, awaiting your approval",
       "used_in": [
         "CHI-S26"
       ],
@@ -501,8 +501,8 @@
     {
       "scene_id": "CHI-S01",
       "narration_excerpt": "In nineteen hundred, Chicago made a river run backwards, and the whole country called it insane.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 0.0,
+      "timecode_out": 3.88,
       "est_duration_s_unverified": 6.2,
       "scene_type": "establishing / hook",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -539,8 +539,8 @@
     {
       "scene_id": "CHI-S02",
       "narration_excerpt": "It all started with poop. Chicago dumped its sewage into the Chicago River, and the river flowed into Lake Michigan.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 4.23,
+      "timecode_out": 9.87,
       "est_duration_s_unverified": 7.7,
       "scene_type": "literal illustration",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -575,8 +575,8 @@
     {
       "scene_id": "CHI-S03",
       "narration_excerpt": "Which is where the city got its drinking water.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 10.22,
+      "timecode_out": 12.02,
       "est_duration_s_unverified": 3.5,
       "scene_type": "visual metaphor / reveal",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -614,8 +614,8 @@
     {
       "scene_id": "CHI-S04",
       "narration_excerpt": "Every few summers, typhoid and cholera ripped through town, and thousands of people died.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 12.37,
+      "timecode_out": 16.89,
       "est_duration_s_unverified": 5.4,
       "scene_type": "mood / non-graphic consequence",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -650,8 +650,8 @@
     {
       "scene_id": "CHI-S05",
       "narration_excerpt": "So the city does what any sane person would do. It hires engineers and tells them to fix it.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 17.69,
+      "timecode_out": 22.29,
       "est_duration_s_unverified": 7.3,
       "scene_type": "comic reenactment",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -692,8 +692,8 @@
     {
       "scene_id": "CHI-S06",
       "narration_excerpt": "And the chief engineer stands up and says the plan. Dig a canal. Twenty-eight miles long. And make the river flow the other way.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 22.64,
+      "timecode_out": 28.32,
       "est_duration_s_unverified": 9.2,
       "scene_type": "reenactment + infographic",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -732,8 +732,8 @@
     {
       "scene_id": "CHI-S07",
       "narration_excerpt": "The room goes quiet.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 28.67,
+      "timecode_out": 29.91,
       "est_duration_s_unverified": 1.5,
       "scene_type": "reaction shot",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -770,8 +770,8 @@
     {
       "scene_id": "CHI-S08",
       "narration_excerpt": "Then an alderman goes, \"Sure. And next week, we'll teach the lake to dance.\" Everybody laughs.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 30.26,
+      "timecode_out": 34.78,
       "est_duration_s_unverified": 6.2,
       "scene_type": "comic reaction / gag",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -806,8 +806,8 @@
     {
       "scene_id": "CHI-S09",
       "narration_excerpt": "The engineer just smiles.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 35.13,
+      "timecode_out": 36.65,
       "est_duration_s_unverified": 1.5,
       "scene_type": "close detail / reaction",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -841,8 +841,8 @@
     {
       "scene_id": "CHI-S10",
       "narration_excerpt": "Now, here's the funny thing nobody mentions. Chicago is flat. Pancake flat.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 37.45,
+      "timecode_out": 41.61,
       "est_duration_s_unverified": 4.6,
       "scene_type": "visual metaphor",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -873,8 +873,8 @@
     {
       "scene_id": "CHI-S11",
       "narration_excerpt": "On a calm day, the river barely moves at all. A stick dropped in the water just sits there, thinking about its life.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 41.96,
+      "timecode_out": 47.72,
       "est_duration_s_unverified": 8.8,
       "scene_type": "close detail / comic",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -909,8 +909,8 @@
     {
       "scene_id": "CHI-S12",
       "narration_excerpt": "So for eight years, thousands of men dig. Through mud. Through solid rock.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 48.07,
+      "timecode_out": 52.11,
       "est_duration_s_unverified": 5.0,
       "scene_type": "montage / establishing",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -953,8 +953,8 @@
     {
       "scene_id": "CHI-S13",
       "narration_excerpt": "Newspapers across the country run cartoons of a man pushing a river uphill with a broom.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 52.46,
+      "timecode_out": 56.42,
       "est_duration_s_unverified": 6.2,
       "scene_type": "in-world cartoon insert",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -990,8 +990,8 @@
     {
       "scene_id": "CHI-S14",
       "narration_excerpt": "But that's not the strange part. The strange part is downstream. The new canal will send everything into a river that feeds the Mississippi, and the Mississippi runs straight to St. Louis.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 57.22,
+      "timecode_out": 65.38,
       "est_duration_s_unverified": 12.3,
       "scene_type": "map infographic",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1022,8 +1022,8 @@
     {
       "scene_id": "CHI-S15",
       "narration_excerpt": "St. Louis loses it. \"Chicago is going to flush its toilet on our heads!\"",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 65.73,
+      "timecode_out": 70.01,
       "est_duration_s_unverified": 5.4,
       "scene_type": "comic reaction",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1058,8 +1058,8 @@
     {
       "scene_id": "CHI-S16",
       "narration_excerpt": "The state of Missouri rushes to court.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 70.36,
+      "timecode_out": 72.16,
       "est_duration_s_unverified": 2.7,
       "scene_type": "reenactment",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1097,8 +1097,8 @@
     {
       "scene_id": "CHI-S17",
       "narration_excerpt": "A cartoon shows a giant faucet labeled Chicago, and a tiny man in St. Louis holding a cup.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 72.51,
+      "timecode_out": 77.35,
       "est_duration_s_unverified": 6.9,
       "scene_type": "in-world cartoon insert",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1137,8 +1137,8 @@
     {
       "scene_id": "CHI-S18",
       "narration_excerpt": "The court case drags on. The engineers keep digging.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 77.7,
+      "timecode_out": 81.02,
       "est_duration_s_unverified": 3.5,
       "scene_type": "split-screen montage",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1182,8 +1182,8 @@
     {
       "scene_id": "CHI-S19",
       "narration_excerpt": "Then, one cold January morning, with a court order on the way, the engineers quietly lift the last gate.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 81.82,
+      "timecode_out": 86.62,
       "est_duration_s_unverified": 7.3,
       "scene_type": "climax reenactment",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1225,8 +1225,8 @@
     {
       "scene_id": "CHI-S20",
       "narration_excerpt": "Nothing happens. Then the water slows. A twig stops. Then it turns, and drifts the wrong way.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 86.97,
+      "timecode_out": 91.85,
       "est_duration_s_unverified": 6.5,
       "scene_type": "close detail / payoff",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1263,8 +1263,8 @@
     {
       "scene_id": "CHI-S21",
       "narration_excerpt": "The river is running backwards. Away from the lake. Away from the drinking water. And the deaths drop. Fast.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 92.2,
+      "timecode_out": 97.56,
       "est_duration_s_unverified": 7.3,
       "scene_type": "reveal + consequence",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1306,8 +1306,8 @@
     {
       "scene_id": "CHI-S22",
       "narration_excerpt": "You see, the whole city sits barely higher than the lake. The hill that splits the Great Lakes from the Mississippi is so low, it's more of a speed bump.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 98.36,
+      "timecode_out": 104.4,
       "est_duration_s_unverified": 11.5,
       "scene_type": "infographic",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1342,8 +1342,8 @@
     {
       "scene_id": "CHI-S23",
       "narration_excerpt": "And water doesn't care about maps. It only runs downhill. So the engineers dug the canal deeper than the lake, and gravity did the rest.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 104.75,
+      "timecode_out": 110.99,
       "est_duration_s_unverified": 9.6,
       "scene_type": "infographic (process)",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1384,8 +1384,8 @@
     {
       "scene_id": "CHI-S24",
       "narration_excerpt": "Pull the plug in a bathtub, and the water follows the drain. They just built a bigger drain.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 111.34,
+      "timecode_out": 115.02,
       "est_duration_s_unverified": 6.9,
       "scene_type": "visual metaphor",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1420,8 +1420,8 @@
     {
       "scene_id": "CHI-S25",
       "narration_excerpt": "It really worked, and the river still runs backwards today.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 115.82,
+      "timecode_out": 118.7,
       "est_duration_s_unverified": 3.8,
       "scene_type": "present-day establishing",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1455,8 +1455,8 @@
     {
       "scene_id": "CHI-S26",
       "narration_excerpt": "But now the Mississippi's invasive carp have found the same canal, and they want to go the other way. So Chicago built an electric fence in the water.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 119.05,
+      "timecode_out": 125.93,
       "est_duration_s_unverified": 10.8,
       "scene_type": "underwater reveal / creature comedy",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
@@ -1498,8 +1498,8 @@
     {
       "scene_id": "CHI-S27",
       "narration_excerpt": "Chicago sent its problems down the river. Now the river is sending them back.",
-      "timecode_in": null,
-      "timecode_out": null,
+      "timecode_in": 126.28,
+      "timecode_out": 130.0,
       "est_duration_s_unverified": 5.4,
       "scene_type": "closing visual metaphor",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",

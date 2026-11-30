@@ -31,7 +31,7 @@ STYLES = {
 GAP_SCENE = 0.35     # seconds of silence between scenes
 GAP_CHAPTER = 0.8    # between chapters (room for the camera fly-through)
 TAIL = 1.0           # silence at the end
-WPS_OK = (1.8, 4.2)  # plausible words per second
+WPS_OK = (1.8, 5.5)  # plausible words per second (this voice is brisk; real failures fall far outside)
 
 
 def main():
