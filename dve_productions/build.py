@@ -37,6 +37,15 @@ NEG = (
 TOKENS = {
     "{STYLE}": STYLE,
     "{NEG}": NEG,
+    "{CAST_STYLE}": (
+        "Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner "
+        "interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight "
+        "streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized "
+        "expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and "
+        "oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable "
+        "from pose and expression alone. If a cast sheet image is attached, match that character's design, outline "
+        "weight and colouring exactly."
+    ),
     "{CHAR_FMT}": (
         "Single character only, full body from head to both feet, relaxed natural standing pose, "
         "front three-quarter view, generous empty margin on all sides, flat even solid background "
@@ -133,7 +142,7 @@ def build(folder: Path):
     def ref_name(aid, view="FRONT"):
         a = assets[aid]
         view = a.get("view", view)
-        return f"{prefix}_{aid.replace('-', '')}_{view}_v01.png"
+        return f"{prefix}_{aid.replace('-', '')}_{view}_v{a.get('version', 1):02d}.png"
 
     vo_path = folder / "05_ANIMATION" / "voiceover" / "timings.json"
     vo = json.loads(vo_path.read_text()) if vo_path.exists() else None
@@ -307,6 +316,7 @@ def build(folder: Path):
 
 
 GEN_ORDER = [
+    ("0. Cast sheet (do this first)", ("cast sheet",)),
     ("1. Characters", ("human",)),
     ("2. Creatures", ("creature",)),
     ("3. Locations (background plates)", ("location",)),
@@ -360,7 +370,7 @@ def write_generation_sheet(folder, story, asset_records):
                 L.append(f"- **Must match:** {a['identity_lock']}")
             if a["wardrobe_lock"]:
                 L.append(f"- **Wardrobe / material:** {a['wardrobe_lock']}")
-            L.append(f"- **Used in:** {', '.join(a['used_in']) or '-'}\n")
+            L.append(f"- **Used in:** {', '.join(a['used_in']) or 'reference for every character'}\n")
             L.append("```text\nGenerate an image: " + a["prompt"] + "\n```\n")
     L.append("## Reject and redo if you see\n")
     L += ["- Any words, letters, numbers or logos in the image.",
@@ -394,7 +404,10 @@ def write_keyframe_sheet(folder, story, records, asset_records, src):
         box = "x" if name in have else " "
         star = " ⭐" if r["scene_id"] in hot else ""
         ids = [x for x in [r["location_id"]] + r["character_ids"] + r["prop_ids"] if x]
-        att = [f"`{ref[i]}`" for i in ids if status.get(i, "").startswith("APPROVED")]
+        def newest(aid):
+            fs = sorted(ref_dir.glob(f"{pfx}_{aid.replace('-', '')}_*.png"))
+            return fs[-1].name if fs else None
+        att = [f"`{newest(i)}`" for i in ids if status.get(i, "").startswith("APPROVED") and newest(i)]
         L.append(f"## [{box}] {r['scene_id']}{star} · {r['scene_type']}\n")
         L.append(f"> {r['narration_excerpt']}\n")
         L.append(f"- **Save as:** `{name}`")

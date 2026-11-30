@@ -7,13 +7,26 @@
   },
   "assets": [
     {
+      "asset_id": "CAST-200",
+      "category": "cast sheet",
+      "role": "Chicago cast sheet (generate FIRST; attach it to every character below)",
+      "description": "",
+      "identity_lock": "Two rows, same scale, feet visible, no labels: engineer, alderman, young digger, old digger, St. Louis citizen / lawyer, gate operator, mother, biologist.",
+      "wardrobe_lock": null,
+      "reference": "CHI_CAST200_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [],
+      "prompt": "Create an original character line-up sheet of nine distinct cartoon characters standing in two neat rows at the same scale, full bodies with feet visible, plain pale cream background, no name labels or text. Top row: (1) a tall lean 1890s civil engineer with a big curled handlebar moustache, chestnut side-part, dark teal waistcoat, rolled cream shirt sleeves and a rolled plan; (2) a very stocky bald alderman with grey mutton-chops, brown bowler hat, mustard checked waistcoat over a big belly and brown frock coat; (3) a young broad-shouldered red-haired canal labourer with freckles, grey flat cap, suspenders and a shovel; (4) a wiry old labourer with a bushy grey beard, slouch hat, leather vest and a pickaxe on his shoulder; (5) a short round bald St. Louis man with round spectacles, a bushy moustache, red bow tie, straw boater and a tin cup, shouting. Bottom row: (6) a very tall thin lawyer with slick black hair, pince-nez, black frock coat and a leather case; (7) a young curly-blond gate operator with rosy cheeks, navy knit cap, brown wool coat, red scarf and grey mittens; (8) a slender young mother with a dark brown bun, cream shirtwaist, long green skirt and grey apron holding a glass of murky water; (9) a present-day East Asian American biologist with a black bob, rectangular glasses, grey beanie, olive jacket and orange waders. Every character clearly different in height, build, head shape and colours. Wide 16:9 sheet. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
       "asset_id": "CHAR-201",
       "category": "human",
       "role": "Chief engineer (fictional stand-in)",
       "description": "Calm, optimistic problem-solver; the story's quiet hero.",
       "identity_lock": "Tall lean silhouette; elongated rounded head; fair skin; neat chestnut side-part; prominent curled moustache; E02 round-open eyes, alert and dark.",
       "wardrobe_lock": "Dark teal waistcoat over rolled-sleeve cream shirt, brown trousers, leather shoes, brass pocket-watch chain; signature prop: rolled engineering plan.",
-      "reference": "CHI_CHAR201_FRONT_v01.png",
+      "reference": "CHI_CHAR201_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
       "status": "PROPOSED / v01 - awaiting approval",
       "used_in": [
@@ -21,10 +34,9 @@
         "CHI-S06",
         "CHI-S07",
         "CHI-S09",
-        "CHI-S19",
         "CHI-S23"
       ],
-      "prompt": "Create a single full-body original cartoon character: a civil engineer in Chicago around 1895, adult in his forties, tall lean silhouette with a long torso, elongated rounded head, fair skin, neat chestnut side-parted hair, a prominent curled moustache, round open eyes with white sclera and small dark pupils, an optimistic and quietly confident closed-mouth smile. He wears a dark teal waistcoat over a rolled-sleeve cream shirt, brown wool trousers, polished brown leather shoes and a brass pocket-watch chain. He holds a rolled engineering plan under one arm. Key colour background: solid cobalt blue. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: a civil engineer in Chicago around 1895, adult in his forties, tall lean figure about five heads tall with a long torso and long legs, elongated rounded head, fair skin, neat glossy chestnut side-parted hair, a big curled handlebar moustache, round open eyes with white sclera and small dark pupils, confident arched eyebrows, a quietly confident closed-mouth smile. He wears a dark teal waistcoat over a rolled-sleeve cream shirt, brown wool trousers, oversized polished brown leather shoes and a brass pocket-watch chain. A rolled cream engineering plan tucked under one arm, the other hand on his hip. Key colour background: solid cobalt blue. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CHAR-202",
@@ -33,15 +45,15 @@
       "description": "Comic sceptic who delivers the 'teach the lake to dance' line.",
       "identity_lock": "Stocky round body, short legs; pear-shaped head; ruddy fair skin; bushy grey mutton-chop sideburns, bald crown; E03 narrow half-lidded eyes; one eyebrow permanently cocked.",
       "wardrobe_lock": "Brown bowler hat, mustard-and-brown checked waistcoat, dark frock coat, gold watch fob, black boots.",
-      "reference": "CHI_CHAR202_FRONT_v01.png",
+      "reference": "CHI_CHAR202_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S05",
         "CHI-S07",
         "CHI-S08"
       ],
-      "prompt": "Create a single full-body original cartoon character: a Chicago city alderman around 1895, older adult in his late fifties, stocky round body with short legs, pear-shaped head, ruddy fair skin, bushy grey mutton-chop sideburns and a bald crown, narrow half-lidded sceptical eyes with readable pupils, one eyebrow raised, a lopsided smirk. He wears a brown bowler hat, a mustard-and-brown checked waistcoat stretched over his belly, a dark frock coat, a gold watch fob and black boots. Thumbs hooked in his waistcoat pockets, leaning back. Key colour background: solid leaf green. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: a Chicago city alderman around 1895, older adult in his late fifties, very stocky round body about three and a half heads tall with short legs and a big round belly, pear-shaped head, ruddy fair skin with a red nose, bushy grey mutton-chop sideburns and a bald crown, narrow half-lidded sceptical eyes with readable pupils, one bushy eyebrow cocked high, a lopsided smirk. He wears a brown bowler hat with a glossy highlight, a mustard-and-brown checked waistcoat straining over his belly, a dark brown frock coat, a gold watch chain and chunky black boots. Thumbs hooked in his waistcoat pockets, leaning back smugly. Key colour background: solid leaf green. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CHAR-203",
@@ -50,14 +62,14 @@
       "description": "Energetic foreground worker for the digging montage.",
       "identity_lock": "Young adult, broad shoulders, square jaw; soft-square head; fair freckled skin; short red-brown hair under cap; E02 eyes; gap-toothed grin when happy.",
       "wardrobe_lock": "Grey flat cap, collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers, scuffed work boots; shovel.",
-      "reference": "CHI_CHAR203_FRONT_v01.png",
+      "reference": "CHI_CHAR203_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 (used as-is; known quirk: he holds an extra bare pole in his left hand)",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S12",
         "CHI-S18"
       ],
-      "prompt": "Create a single full-body original cartoon character: a young canal labourer near Chicago in the 1890s, early twenties, broad shoulders and a narrow waist, soft-square head with a square jaw, fair freckled skin, short red-brown hair under a grey flat cap, round open eyes, a determined grin with a small tooth gap. He wears a collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers and scuffed work boots, with mud on the knees. He grips a long-handled steel shovel. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: a young canal labourer near Chicago in the 1890s, early twenties, broad V-shaped shoulders and a narrow waist, about four and a half heads tall, soft-square head with a square jaw, fair freckled skin, short red-brown hair under a grey flat cap, round open eyes, a big determined grin with a small tooth gap. He wears a collarless off-white work shirt with rolled sleeves, brown suspenders, patched dark trousers with muddy knees and big scuffed work boots. He holds ONE long-handled steel shovel with both hands and nothing else. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CHAR-204",
@@ -66,13 +78,13 @@
       "description": "Wiry older worker; contrast silhouette to CHAR-203.",
       "identity_lock": "Older adult, short wiry body, slight stoop; long oval head; weathered fair skin with wrinkles; full grey beard; E04 soft almond eyes; bushy brows.",
       "wardrobe_lock": "Battered brown slouch hat, faded blue work shirt, leather vest, canvas trousers, heavy boots; pickaxe.",
-      "reference": "CHI_CHAR204_FRONT_v01.png",
+      "reference": "CHI_CHAR204_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S12"
       ],
-      "prompt": "Create a single full-body original cartoon character: a veteran canal labourer near Chicago in the 1890s, older adult around sixty, short wiry body with a slight stoop, long oval head, weathered fair skin with crow's-feet, a full bushy grey beard, gentle almond-shaped eyes under thick brows, a dry knowing half-smile. He wears a battered brown slouch hat, a faded blue work shirt, a worn leather vest, canvas trousers and heavy boots. He rests a pickaxe on his shoulder. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: a veteran canal labourer near Chicago in the 1890s, older adult around sixty, short wiry body about four heads tall with a slight stoop, long oval head, weathered fair skin with crow's-feet, a full bushy grey beard, gentle almond-shaped eyes under thick grey brows, a dry knowing half-smile. He wears a battered brown slouch hat, a faded blue work shirt with rolled sleeves, a worn leather vest, canvas trousers and heavy oversized boots. A pickaxe rests on one shoulder. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CHAR-205",
@@ -81,14 +93,14 @@
       "description": "Comic everyman of St. Louis; appears in person and inside the faucet cartoon.",
       "identity_lock": "Short round body; round head; fair skin; bald with a ring of dark hair; E06 small round wire spectacles; thick dark moustache; very expressive brows.",
       "wardrobe_lock": "Brown three-piece suit slightly too small, white collar, red bow tie, straw boater hat; signature prop: tin drinking cup.",
-      "reference": "CHI_CHAR205_FRONT_v01.png",
+      "reference": "CHI_CHAR205_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S15",
         "CHI-S17"
       ],
-      "prompt": "Create a single full-body original cartoon character: an ordinary St. Louis citizen in the 1890s, middle-aged, short and round, round head, fair skin, bald with a ring of dark hair, small round wire spectacles with the eyes clearly visible through the lenses, a thick dark moustache, very expressive raised eyebrows and an indignant open-mouthed shout. He wears a slightly too-small brown three-piece suit, a white collar, a red bow tie and a straw boater hat, and holds a small tin drinking cup. Key colour background: solid cyan. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: an ordinary St. Louis citizen in the 1890s, middle-aged, short and very round, about three heads tall, round head, fair skin with flushed red cheeks, bald with a small ring of dark hair, small round wire spectacles with the eyes clearly visible, a thick bushy dark moustache, furious slanted eyebrows and a wide open-mouthed shout. He wears a slightly too-small brown three-piece suit, a white collar, a red bow tie, a straw boater hat with a dark band and oversized brown shoes. He holds a small plain tin drinking cup with no face on it. Key colour background: solid cyan. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CHAR-206",
@@ -97,14 +109,14 @@
       "description": "Rushes to court; brisk, theatrical.",
       "identity_lock": "Tall very thin body; long narrow head; pale fair skin; slick black centre-parted hair; E03 narrow eyes; pointed nose; pince-nez on a ribbon.",
       "wardrobe_lock": "Black frock coat, grey striped trousers, high white collar, black cravat; leather document case and a sheaf of papers.",
-      "reference": "CHI_CHAR206_FRONT_v01.png",
+      "reference": "CHI_CHAR206_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S16",
         "CHI-S18"
       ],
-      "prompt": "Create a single full-body original cartoon character: a Missouri lawyer around 1899, adult in his forties, very tall and thin, long narrow head, pale fair skin, slick black centre-parted hair, narrow determined eyes, a pointed nose, pince-nez glasses on a black ribbon, a tight purposeful mouth. He wears a black frock coat, grey striped trousers, a high white collar and a black cravat. He clutches a leather document case and a sheaf of blank papers, mid-stride as if hurrying. Key colour background: solid sun yellow. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: a Missouri lawyer around 1899, adult in his forties, very tall and thin, about six heads tall with long spindly legs, long narrow head, pale fair skin, slick glossy black centre-parted hair, narrow determined eyes, a sharp pointed nose, pince-nez glasses on a black ribbon, a tight serious mouth. He wears a black frock coat, grey pinstripe trousers, a high white collar and a black cravat, and long pointed black shoes. He clutches a brown leather document case under one arm and a sheaf of blank papers in the other hand, mid-stride as if hurrying. Key colour background: solid sun yellow. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CHAR-207",
@@ -113,13 +125,13 @@
       "description": "Lifts the last gate on a cold January morning.",
       "identity_lock": "Young adult, compact sturdy body; round head; fair skin with rosy cold cheeks; curly blond hair poking from knit cap; E02 eyes; visible breath in cold scenes.",
       "wardrobe_lock": "Dark navy wool knit cap, thick brown wool coat buttoned up, red wool scarf, grey mittens, heavy boots.",
-      "reference": "CHI_CHAR207_FRONT_v01.png",
+      "reference": "CHI_CHAR207_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S19"
       ],
-      "prompt": "Create a single full-body original cartoon character: a young canal gate operator in Illinois in January 1900, early twenties, compact sturdy body, round head, fair skin with rosy cold cheeks, curly blond hair poking from under a dark navy wool knit cap, round open eyes, a focused bitten-lip expression. He wears a thick buttoned-up brown wool coat, a red wool scarf, grey mittens and heavy boots. Both hands raised as if gripping a big wheel. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: a young canal gate operator in Illinois in January 1900, early twenties, compact sturdy body about four heads tall, round head, fair skin with very rosy cold cheeks and a red nose, curly blond hair poking from under a dark navy wool knit cap, round open eyes, a focused bitten-lip expression. He wears a thick buttoned-up brown wool coat, a long red wool scarf, chunky grey mittens and heavy boots. Both hands raised in front of him as if gripping a big iron wheel. Key colour background: solid hot pink. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CHAR-208",
@@ -128,15 +140,15 @@
       "description": "Grounds the epidemic beat in one human face; never shown ill.",
       "identity_lock": "Young adult woman, slender; oval head; fair skin; dark brown hair in a high bun; E04 soft almond eyes; worried raised inner brows.",
       "wardrobe_lock": "High-collared cream shirtwaist, long dark green skirt, grey apron; signature prop: glass of murky water (PROP-204).",
-      "reference": "CHI_CHAR208_FRONT_v01.png",
+      "reference": "CHI_CHAR208_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S03",
         "CHI-S04",
         "CHI-S21"
       ],
-      "prompt": "Create a single full-body original cartoon character: a young working-class mother in Chicago in the 1890s, late twenties, slender, oval head, fair skin, dark brown hair in a high bun, soft almond-shaped eyes with worried raised inner brows, a small uncertain mouth. She wears a high-collared cream shirtwaist, a long dark green skirt and a grey apron. She holds up a drinking glass of cloudy brownish water, inspecting it. Serious, non-comic mood. Key colour background: solid cobalt blue. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: a young working-class mother in Chicago in the 1890s, late twenties, slender, about five heads tall, oval head, fair skin with soft rosy cheeks, glossy dark brown hair in a high bun, soft almond-shaped eyes with worried raised inner brows, a small uncertain mouth. She wears a high-collared cream shirtwaist with puffed sleeves, a long dark green skirt to the ankles, a grey apron and small black boots. She holds up a drinking glass of cloudy brownish water, inspecting it. Serious, non-comic mood. Key colour background: solid cobalt blue. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CHAR-209",
@@ -145,13 +157,13 @@
       "description": "Modern bookend at the electric barrier.",
       "identity_lock": "Adult woman in her thirties, East Asian American; athletic build; soft-square head; short black bob; E06 rectangular dark glasses; calm wry smile.",
       "wardrobe_lock": "Olive field jacket, orange chest waders, grey knit beanie; holds a tablet-free clipboard. Present-day only.",
-      "reference": "CHI_CHAR209_FRONT_v01.png",
+      "reference": "CHI_CHAR209_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera. Appears only in chapter G.",
-      "status": "APPROVED / v01",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S26"
       ],
-      "prompt": "Create a single full-body original cartoon character: a present-day fisheries biologist on a canal in Illinois, East Asian American woman in her thirties, athletic build, soft-square head, short black bob haircut, rectangular dark-framed glasses with her eyes clearly visible, a calm wry smile. She wears an olive field jacket, bright orange chest waders and a grey knit beanie, and holds a plain clipboard. Contemporary outdoor workwear with no logos. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Create a single full-body original cartoon character: a present-day fisheries biologist on a canal in Illinois, East Asian American woman in her thirties, athletic build about five heads tall, soft-square head, short glossy black bob haircut, rectangular dark-framed glasses with her eyes clearly visible, a calm wry smile. She wears an olive field jacket, bright orange chest waders with suspenders and big rubber boots, and a grey knit beanie, and holds a plain clipboard. Contemporary outdoor workwear with no logos. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "CRT-201",
@@ -160,14 +172,105 @@
       "description": "The twist antagonists; slightly comic, determined swimmers.",
       "identity_lock": "Silver-grey deep-bodied carp; low-set eyes below the mouth line (silver carp trait); large upturned mouth; small scales in selected clusters; determined brow line.",
       "wardrobe_lock": null,
-      "reference": "CHI_CRT201_FRONT_v01.png",
+      "reference": "CHI_CRT201_FRONT_v02.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "APPROVED / v01 (used as-is; known quirk: the eyes sit above the mouth like a normal fish)",
+      "status": "APPROVED / v01 · v02 style refresh requested",
       "used_in": [
         "CHI-S26",
         "CHI-S27"
       ],
-      "prompt": "Original cartoon silver carp fish, deep-bodied silver-grey fish with a pale belly, distinctive low-set eyes positioned below the mouth line, a large upturned mouth, small scales shown only in a few selected clusters, translucent grey fins. Full-body side three-quarter view swimming upstream with a comically determined expression from the brow line, recognizable species anatomy. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+      "prompt": "Original cartoon silver carp fish: a deep-bodied silver-grey fish with a pale belly and glossy highlight streaks, its eyes set LOW on the head, below the line of the mouth, a large upturned mouth, small scales shown only in a few selected clusters, translucent grey fins. Full-body side three-quarter view swimming with a comically determined frown. Thick bold black outline, bright clean colours, recognisable species anatomy. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-210",
+      "category": "human",
+      "role": "Laughing council members (crowd, 4 distinct men)",
+      "description": "",
+      "identity_lock": "Four different 1890s councilmen side by side: thin with spectacles, tall with a beard, short round with a top hat, young with a moustache; all laughing.",
+      "wardrobe_lock": null,
+      "reference": "CHI_CHAR210_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "CHI-S08"
+      ],
+      "prompt": "Create a group of four distinct original cartoon Chicago city councilmen around 1895 standing side by side and all laughing heartily: a thin older man with spectacles and a grey goatee in a grey suit; a tall man with a full brown beard in a navy frock coat; a short round man in a black top hat and plum waistcoat slapping his knee; a young man with a waxed moustache in a tan suit holding his belly. Different heights, builds, head shapes and colours, full bodies with feet visible, no text. Key colour background: solid cyan. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-211",
+      "category": "human",
+      "role": "Judge (courtroom, c. 1900)",
+      "description": "",
+      "identity_lock": "Elderly judge; long white beard; bushy white brows; black robe; wooden gavel; weary sceptical look.",
+      "wardrobe_lock": null,
+      "reference": "CHI_CHAR211_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "CHI-S16",
+        "CHI-S18"
+      ],
+      "prompt": "Create a single full-body original cartoon judge around 1900, elderly man about four heads tall, long rectangular head, fair wrinkled skin, a long flowing white beard and bushy white eyebrows, small round spectacles low on his nose, half-lidded weary sceptical eyes. He wears a plain black judicial robe and black shoes and holds a wooden gavel. Standing, slightly hunched. Key colour background: solid leaf green. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-212",
+      "category": "human",
+      "role": "Rider carrying the court order (January 1900)",
+      "description": "",
+      "identity_lock": "Young messenger on a galloping brown horse; long dark overcoat; flat cap; red scarf flying; bundle of papers tied with red ribbon raised in one hand.",
+      "wardrobe_lock": null,
+      "reference": "CHI_CHAR212_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "CHI-S19"
+      ],
+      "prompt": "Create a single original cartoon messenger on horseback in Illinois in January 1900: a young man in a long dark overcoat, flat cap and a red scarf flying behind him, galloping on a sturdy brown horse with a white blaze, holding up a bundle of cream papers tied with a red ribbon, determined face, snow kicking up from the hooves. Full horse and rider visible, side three-quarter view, recognisable horse anatomy. Key colour background: solid hot pink. Single isolated object, entire object visible with margin on all sides, flat solid background in the stated key colour, no ground shadow, no other objects. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-213",
+      "category": "human",
+      "role": "Newsboy (1890s)",
+      "description": "",
+      "identity_lock": "Boy about twelve; oversized newsboy cap; freckles; gap-toothed shout; canvas paper satchel; waving a folded blank newspaper.",
+      "wardrobe_lock": null,
+      "reference": "CHI_CHAR213_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "CHI-S13"
+      ],
+      "prompt": "Create a single full-body original cartoon newsboy in the 1890s, a boy about twelve years old, about three and a half heads tall, round head, fair freckled skin, messy ginger hair under an oversized grey newsboy cap, big round eyes, a gap-toothed open-mouthed shout. He wears a too-big brown jacket, a striped shirt, short trousers with patched knees, long socks and scuffed boots, a canvas satchel stuffed with newspapers, and waves one folded newspaper with blank columns and no lettering above his head. Key colour background: solid violet. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-214",
+      "category": "human",
+      "role": "St. Louis onlookers (crowd, 3 distinct people)",
+      "description": "",
+      "identity_lock": "Three different 1890s St. Louis residents reacting in shock: a woman with a parasol, an elderly man with a cane, a dock worker with rolled sleeves.",
+      "wardrobe_lock": null,
+      "reference": "CHI_CHAR214_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "CHI-S15"
+      ],
+      "prompt": "Create a group of three distinct original cartoon St. Louis residents in the 1890s reacting in comic shock side by side: a young woman in a lavender dress and feathered hat clutching a parasol, gasping; an elderly man with white side-whiskers, a top hat and a cane, eyebrows shot up; a burly dock worker with rolled sleeves and a flat cap, jaw dropped. Different heights, builds and colours, full bodies with feet visible, no text. Key colour background: solid sun yellow. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
+    },
+    {
+      "asset_id": "CHAR-215",
+      "category": "human",
+      "role": "Chief engineer, winter variant (S19 gate scene)",
+      "description": "",
+      "identity_lock": "Same identity as CHAR-201 (head, moustache, hair, eyes) in a long dark overcoat over the teal waistcoat; brown scarf; checking a brass pocket watch.",
+      "wardrobe_lock": null,
+      "reference": "CHI_CHAR215_FRONT_v01.png",
+      "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
+      "status": "PROPOSED / v01 - awaiting approval",
+      "used_in": [
+        "CHI-S19"
+      ],
+      "prompt": "Create a single full-body original cartoon character: the same tall lean 1890s civil engineer with an elongated rounded head, glossy chestnut side-parted hair, a big curled handlebar moustache and round open eyes, now dressed for a freezing January dawn in a long dark charcoal overcoat over his dark teal waistcoat, a brown wool scarf, leather gloves and oversized brown shoes, his breath visible, calmly checking an open brass pocket watch. If the approved engineer image is attached, keep his face and proportions identical. Key colour background: solid sun yellow. Single character only, full body from head to both feet, relaxed natural standing pose, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, shadow-free background, so it can be keyed out. Character design language of the studio cast sheet: thick bold black marker-like outer contour with thinner interior lines, bright saturated flat colours with one crisp cel-shadow tone, clean white glossy highlight streaks on hair, hat brims, eyes and shoes, small rosy blush marks on the cheeks, a slightly oversized expressive head (about one quarter of body height), large readable eyes and bold eyebrows, chunky hands and oversized footwear, a strong recognisable silhouette and playful exaggerated proportions, personality readable from pose and expression alone. If a cast sheet image is attached, match that character's design, outline weight and colouring exactly. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture."
     },
     {
       "asset_id": "LOC-201",
@@ -623,7 +726,7 @@
       "image_prompt": "A young 1890s mother in a cream shirtwaist, long green skirt and grey apron, dark hair in a high bun, stands in the foreground on a stone breakwater holding up a glass of cloudy brownish water and frowning at it; behind her Lake Michigan stretches blue to the horizon with a brown plume from the river mouth and a small round water intake crib offshore. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC202_PLATE_v01.png",
-        "CHI_CHAR208_FRONT_v01.png",
+        "CHI_CHAR208_FRONT_v02.png",
         "CHI_PROP204_FRONT_v01.png"
       ],
       "animation_action": "She raises the glass; specks swirl; brows lift into worry.",
@@ -660,7 +763,7 @@
       "image_prompt": "A quiet 1890s Chicago street of brick row houses near a murky river on a hazy summer day, shutters closed, a black mourning wreath hanging on one door, an empty street with a single abandoned hoop toy, and a young mother in a cream shirtwaist and grey apron standing small in a doorway with her head bowed. Serious, respectful, non-graphic, no sick people. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC201_PLATE_v01.png",
-        "CHI_CHAR208_FRONT_v01.png"
+        "CHI_CHAR208_FRONT_v02.png"
       ],
       "animation_action": "Almost still: a slow heat shimmer, a shutter closes, the hoop settles.",
       "camera_motion": "Very slow push-in (dist 1600 → 1480), no roll. Hold.",
@@ -699,8 +802,8 @@
       "image_prompt": "Inside a wood-panelled 1890s Chicago council chamber with arched windows and brass chandeliers, a tall lean engineer with a curled moustache, teal waistcoat and rolled-sleeve cream shirt strides in from the left carrying a rolled plan, while a stocky bald alderman with grey mutton-chops, a bowler hat and checked waistcoat sits in the front row with arms folded and one brow raised. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC204_PLATE_v01.png",
-        "CHI_CHAR201_FRONT_v01.png",
-        "CHI_CHAR202_FRONT_v01.png",
+        "CHI_CHAR201_FRONT_v02.png",
+        "CHI_CHAR202_FRONT_v02.png",
         "CHI_PROP201_FRONT_v01.png"
       ],
       "animation_action": "Engineer walks in (cut-out walk, 3 steps); alderman's brow rises.",
@@ -740,7 +843,7 @@
       "image_prompt": "Medium shot in a wood-panelled 1890s council chamber: a tall lean engineer with a curled moustache, teal waistcoat and rolled-sleeve cream shirt stands beside an easel pointing confidently at a large unrolled cream engineering plan showing a lake on the right and a long straight blue canal line heading left. Clear space on the plan for editor-added labels. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC204_PLATE_v01.png",
-        "CHI_CHAR201_FRONT_v01.png",
+        "CHI_CHAR201_FRONT_v02.png",
         "CHI_PROP201_FRONT_v01.png"
       ],
       "animation_action": "Plan unrolls; blue canal line draws on left-to-right with PathMeasure (0.6 s); a flow arrow flips direction on 'the other way'.",
@@ -779,8 +882,8 @@
       "image_prompt": "A comic pause in a wood-panelled 1890s council chamber: in the left foreground a stocky bald alderman with grey mutton-chops, bowler hat and checked waistcoat stares blankly, and in the right background a tall engineer with a curled moustache and teal waistcoat stands by an easel; empty space between them, dust motes in the window light. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC204_PLATE_v01.png",
-        "CHI_CHAR202_FRONT_v01.png",
-        "CHI_CHAR201_FRONT_v01.png"
+        "CHI_CHAR202_FRONT_v02.png",
+        "CHI_CHAR201_FRONT_v02.png"
       ],
       "animation_action": "Total stillness except a single blink and a drifting dust mote.",
       "camera_motion": "Locked off. No movement for the full beat.",
@@ -807,7 +910,8 @@
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
       "location_id": "LOC-204",
       "character_ids": [
-        "CHAR-202"
+        "CHAR-202",
+        "CHAR-210"
       ],
       "prop_ids": [],
       "visual_goal": "The joke, plus a tiny gag insert of a dancing lake wave.",
@@ -816,7 +920,8 @@
       "image_prompt": "Medium close-up of a stocky bald alderman with grey mutton-chop sideburns, a brown bowler hat and a checked waistcoat, leaning back with a big sarcastic grin and one eyebrow cocked, thumbs in his waistcoat pockets, in a wood-panelled 1890s council chamber; council members behind him laughing. A small separate cartoon bubble shows a blue lake wave wearing a tiny top hat dancing. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC204_PLATE_v01.png",
-        "CHI_CHAR202_FRONT_v01.png"
+        "CHI_CHAR202_FRONT_v02.png",
+        "CHI_CHAR210_FRONT_v01.png"
       ],
       "animation_action": "Alderman delivers line (mouth flap), belly bounce on laugh; background crowd laugh cycle; wave bubble pops in with easeOutBack.",
       "camera_motion": "Quick dolly in (0.4 s) then settle; tiny camera shake on 'Everybody laughs'.",
@@ -852,7 +957,7 @@
       "image_prompt": "Close-up portrait of a tall lean engineer with an elongated rounded head, neat chestnut side-parted hair, a prominent curled moustache and round alert eyes, giving a small calm knowing smile, teal waistcoat collar visible, warm window light from the left. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC204_PLATE_v01.png",
-        "CHI_CHAR201_FRONT_v01.png"
+        "CHI_CHAR201_FRONT_v02.png"
       ],
       "animation_action": "Moustache lifts slightly as the smile forms; a single sparkle on the eye.",
       "camera_motion": "Slow push-in (dist 1300 → 1150).",
@@ -962,8 +1067,8 @@
       "image_prompt": "A deep straight 1890s canal construction trench receding to a vanishing point, layered grey limestone and brown earth walls, a steam shovel and a timber derrick in the distance and many small varied workers. In the left foreground a young broad-shouldered labourer in a grey flat cap and suspenders shovels thick mud; in the right foreground a wiry older labourer with a grey beard and slouch hat swings a pickaxe at limestone, chips flying. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC203_PLATE_v01.png",
-        "CHI_CHAR203_FRONT_v01.png",
-        "CHI_CHAR204_FRONT_v01.png",
+        "CHI_CHAR203_FRONT_v02.png",
+        "CHI_CHAR204_FRONT_v02.png",
         "CHI_PROP207_FRONT_v01.png"
       ],
       "animation_action": "Two-beat montage: 'mud' (shovel loop, mud splats) then 'rock' (pick strike, stone chips, small shake).",
@@ -993,7 +1098,9 @@
       "scene_type": "in-world cartoon insert",
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
       "location_id": null,
-      "character_ids": [],
+      "character_ids": [
+        "CHAR-213"
+      ],
       "prop_ids": [
         "PROP-203",
         "CART-201"
@@ -1003,6 +1110,7 @@
       "lighting": "Flat newsprint, slight paper shadow.",
       "image_prompt": "A fan of 1890s cream newspapers with blank grey column bars, the top paper showing a large ink cartoon of a small man in a bowler hat pushing a wavy ribbon of river up a steep hill with a broom while the water spills back over him. No readable words. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
+        "CHI_CHAR213_FRONT_v01.png",
         "CHI_PROP203_FRONT_v01.png",
         "CHI_CART201_FRONT_v01.png"
       ],
@@ -1067,7 +1175,8 @@
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
       "location_id": "LOC-205",
       "character_ids": [
-        "CHAR-205"
+        "CHAR-205",
+        "CHAR-214"
       ],
       "prop_ids": [],
       "visual_goal": "Comic outrage on the St. Louis levee.",
@@ -1076,7 +1185,8 @@
       "image_prompt": "On the 1890s St. Louis riverfront with a cobblestone levee, white paddle steamboats and brick warehouses, a short round bald man with small round spectacles, a thick moustache, a brown three-piece suit, red bow tie and straw boater hat shouts upward in comic outrage, shaking his fist at the sky, his boater hat popping off his head. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC205_PLATE_v01.png",
-        "CHI_CHAR205_FRONT_v01.png"
+        "CHI_CHAR205_FRONT_v02.png",
+        "CHI_CHAR214_FRONT_v01.png"
       ],
       "animation_action": "Hat pops off on 'loses it'; fist shake cycle; mouth shout.",
       "camera_motion": "Quick push-in with a small roll wobble (±3) on the shout.",
@@ -1103,7 +1213,8 @@
       "era": "Chicago, Illinois and St. Louis, Missouri, c. 1892-1900 (canal construction to opening); final beat present day.",
       "location_id": "LOC-206",
       "character_ids": [
-        "CHAR-206"
+        "CHAR-206",
+        "CHAR-211"
       ],
       "prop_ids": [
         "PROP-205"
@@ -1114,7 +1225,8 @@
       "image_prompt": "A very tall thin lawyer in a black frock coat, striped trousers, high collar and pince-nez hurries mid-stride into a grand courtroom around 1900 with cream marble columns, a tall dark wooden bench and red drapes, clutching a leather case while a few blank papers flutter behind him. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC206_PLATE_v01.png",
-        "CHI_CHAR206_FRONT_v01.png",
+        "CHI_CHAR206_FRONT_v02.png",
+        "CHI_CHAR211_FRONT_v01.png",
         "CHI_PROP205_FRONT_v01.png"
       ],
       "animation_action": "Fast walk cycle with speed lines; papers flutter out behind.",
@@ -1153,7 +1265,7 @@
       "lighting": "Flat newsprint.",
       "image_prompt": "A cream 1890s newspaper page filling the frame with blank grey column bars and one large ink cartoon: a huge brass faucet at top left pouring a murky stream down onto a tiny round bald man with round spectacles, a moustache, bow tie and boater hat at bottom right holding up a little tin cup with a dismayed face. Faucet has a blank label plate. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
-        "CHI_CHAR205_FRONT_v01.png",
+        "CHI_CHAR205_FRONT_v02.png",
         "CHI_CART202_FRONT_v01.png",
         "CHI_PROP203_FRONT_v01.png"
       ],
@@ -1183,7 +1295,8 @@
       "location_id": "LOC-203",
       "character_ids": [
         "CHAR-206",
-        "CHAR-203"
+        "CHAR-203",
+        "CHAR-211"
       ],
       "prop_ids": [
         "PROP-205",
@@ -1195,8 +1308,9 @@
       "image_prompt": "A vertical split composition: in the top half a tall thin lawyer in a black frock coat yawning beside a growing tower of blank legal papers in a marble courtroom; in the bottom half a young broad-shouldered labourer in a grey flat cap and suspenders keeps shovelling in a deep limestone canal trench. A clean diagonal divider between the halves. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC203_PLATE_v01.png",
-        "CHI_CHAR206_FRONT_v01.png",
-        "CHI_CHAR203_FRONT_v01.png",
+        "CHI_CHAR206_FRONT_v02.png",
+        "CHI_CHAR203_FRONT_v02.png",
+        "CHI_CHAR211_FRONT_v01.png",
         "CHI_PROP205_FRONT_v01.png",
         "CHI_PROP207_FRONT_v01.png"
       ],
@@ -1228,7 +1342,8 @@
       "location_id": "LOC-207",
       "character_ids": [
         "CHAR-207",
-        "CHAR-201"
+        "CHAR-215",
+        "CHAR-212"
       ],
       "prop_ids": [
         "PROP-205"
@@ -1239,8 +1354,9 @@
       "image_prompt": "At a snowy canal control gate at dawn in January 1900, a young gate operator in a navy knit cap, brown wool coat and red scarf strains at a large iron hand-wheel on a wooden walkway, his breath visible, while a tall lean engineer with a curled moustache and a long dark overcoat over a teal waistcoat checks his pocket watch beside him. Far away on a snowy road a tiny rider gallops with a bundle of papers. Pale pink-and-blue dawn sky. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC207_PLATE_v01.png",
-        "CHI_CHAR207_FRONT_v01.png",
-        "CHI_CHAR201_FRONT_v01.png",
+        "CHI_CHAR207_FRONT_v02.png",
+        "CHI_CHAR215_FRONT_v01.png",
+        "CHI_CHAR212_FRONT_v01.png",
         "CHI_PROP205_FRONT_v01.png"
       ],
       "animation_action": "Wheel turns in 3 heavy pulls; gate rises; breath puffs; the distant rider bobs closer.",
@@ -1320,7 +1436,7 @@
       "image_prompt": "The same 1890s Chicago river bend with brick warehouses and an iron swing bridge, now flowing clean blue away from a sparkling Lake Michigan in the background, white flow streaks pointing away from the lake. In the foreground a young mother in a cream shirtwaist and grey apron holds up a glass of clear blue-tinted water with a relieved small smile. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC201_PLATE_v01.png",
-        "CHI_CHAR208_FRONT_v01.png",
+        "CHI_CHAR208_FRONT_v02.png",
         "CHI_PROP204_FRONT_v01.png",
         "CHI_FX201_FRONT_v01.png"
       ],
@@ -1398,7 +1514,7 @@
       "lighting": "Flat diagram light.",
       "image_prompt": "The same educational cross-section of a lake on the right and a low earth bump in the middle, now with a canal notch cut through the bump with its floor lower than the lake surface, blue water flowing through the notch and downhill to the left; a small tall engineer with a curled moustache and teal waistcoat stands on the left edge pointing at the notch. Clean educational diagram art, vertical 9:16, generous empty space for editor-added labels and arrows, no generated words or numbers. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
-        "CHI_CHAR201_FRONT_v01.png",
+        "CHI_CHAR201_FRONT_v02.png",
         "CHI_DIAG201_DIAG_v01.png",
         "CHI_FX201_FRONT_v01.png"
       ],
@@ -1512,8 +1628,8 @@
       "image_prompt": "An underwater cross-section view of a modern concrete canal: a school of silver-grey carp with low-set eyes and big upturned mouths swims determinedly to the right, toward a soft glowing band of cyan-white electric pulses running across the channel floor; above the waterline, a fisheries biologist in an olive field jacket, orange waders and grey beanie with rectangular glasses watches from the bank with a wry smile. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC208_PLATE_v01.png",
-        "CHI_CRT201_FRONT_v01.png",
-        "CHI_CHAR209_FRONT_v01.png",
+        "CHI_CRT201_FRONT_v02.png",
+        "CHI_CHAR209_FRONT_v02.png",
         "CHI_FX202_FRONT_v01.png"
       ],
       "animation_action": "Carp swim cycle toward barrier; on 'electric fence' pulses flicker and the lead carp does a comic double-take and U-turn (no harm shown).",
@@ -1554,7 +1670,7 @@
       "image_prompt": "A wide view of a present-day concrete canal at golden late afternoon, the water flowing to the left with long white flow streaks, while a single silver carp leaps out of the water heading to the right against the current with a cheeky determined expression, water droplets catching the light. Vertical 9:16 portrait frame for a 1080x1920 short, main subject inside the central safe area, upper fifth kept calm and uncluttered for editor-added titles. Original hand-drawn premium 2D editorial cartoon illustration for an animated documentary/SaaS explainer. Bold variable-weight near-black ink contours, smooth organic rounded shapes, clear silhouettes, expressive simplified forms, rich saturated colour blocks, controlled cel-painted shadow shapes, small purposeful glossy highlights, subtle surface detail, convincing perspective and graphic depth. Clean commercial illustration finish, readable at thumbnail size, with a playful but story-appropriate tone. Render as stylized illustration, never photography or plastic 3D. No text, lettering, numbers, logos or watermark; no modern anachronisms; no cropped limbs, duplicated anatomy, extra fingers, incoherent perspective or excessive texture.",
       "references_to_attach": [
         "CHI_LOC208_PLATE_v01.png",
-        "CHI_CRT201_FRONT_v01.png",
+        "CHI_CRT201_FRONT_v02.png",
         "CHI_FX201_FRONT_v01.png"
       ],
       "animation_action": "Carp leap in slow arc; splash; freeze frame on the apex for the button.",
