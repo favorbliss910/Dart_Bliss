@@ -279,7 +279,7 @@ assets:
       laughing heartily: a thin older man with spectacles and a grey goatee in a grey suit; a tall man with a full brown
       beard in a navy frock coat; a short round man in a black top hat and plum waistcoat slapping his knee; a young man
       with a waxed moustache in a tan suit holding his belly. Different heights, builds, head shapes and colours, full
-      bodies with feet visible, no text. Key colour background: solid cyan. {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
+      bodies with feet visible, no text. Key colour background: solid cyan. Only these characters in the image, full bodies from head to feet, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, so it can be keyed out. {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-211
     category: human
     role: Judge (courtroom, c. 1900)
@@ -319,7 +319,7 @@ assets:
       side: a young woman in a lavender dress and feathered hat clutching a parasol, gasping; an elderly man with white
       side-whiskers, a top hat and a cane, eyebrows shot up; a burly dock worker with rolled sleeves and a flat cap,
       jaw dropped. Different heights, builds and colours, full bodies with feet visible, no text. Key colour background:
-      solid sun yellow. {CHAR_FMT} {CAST_STYLE} {STYLE} {NEG}
+      solid sun yellow. Only these characters in the image, full bodies from head to feet, front three-quarter view, generous empty margin on all sides, flat even solid background in the stated key colour with no floor, so it can be keyed out. {CAST_STYLE} {STYLE} {NEG}
   - id: CHAR-215
     category: human
     role: Chief engineer, winter variant (S19 gate scene)
