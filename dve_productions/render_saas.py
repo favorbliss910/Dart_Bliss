@@ -12,6 +12,7 @@ rounded image cards, keyed cartoon cut-outs with constant life, pills and sparkl
 Inputs: <story>/saas.yaml (scene plan), 02_REFERENCE/*.png, 05_ANIMATION/voiceover/{timings.json,narration.wav}.
 """
 import json
+import os
 import math
 import subprocess
 import sys
@@ -24,7 +25,10 @@ import numpy as np
 import yaml
 from PIL import Image, ImageDraw, ImageFont
 
-W, H, FPS = 1080, 1920, 30
+W, H = 1080, 1920                       # layout (design) space
+SS = float(os.environ.get("DVE_SCALE", "1"))   # output supersampling: 1.3333 -> 1440x2560 (2K vertical)
+FPS = int(os.environ.get("DVE_FPS", "30"))
+OW, OH = int(round(W * SS)), int(round(H * SS))
 F = 1600.0
 CX, CY = W / 2, H / 2
 ZSTEP = 3000.0
@@ -89,7 +93,7 @@ def Rz(d):
     return np.array([[c, -s, 0], [s, c, 0], [0, 0, 1]])
 
 
-K = np.array([[F, 0, CX], [0, F, CY], [0, 0, 1]])
+K = np.array([[F * SS, 0, CX * SS], [0, F * SS, CY * SS], [0, 0, 1]])
 
 
 def homography(cam, pos, rot, sx, sy, anchor):
@@ -111,8 +115,8 @@ def composite(frame, rgba, M, alpha):
     if np.any(pr[2] <= 1e-3):
         return
     xs, ys = pr[0] / pr[2], pr[1] / pr[2]
-    x0, x1 = int(max(0, math.floor(xs.min()))), int(min(W, math.ceil(xs.max())))
-    y0, y1 = int(max(0, math.floor(ys.min()))), int(min(H, math.ceil(ys.max())))
+    x0, x1 = int(max(0, math.floor(xs.min()))), int(min(OW, math.ceil(xs.max())))
+    y0, y1 = int(max(0, math.floor(ys.min()))), int(min(OH, math.ceil(ys.max())))
     if x1 <= x0 or y1 <= y0:
         return
     Mr = np.array([[1, 0, -x0], [0, 1, -y0], [0, 0, 1]], float) @ M
@@ -235,8 +239,8 @@ def streak_overlay(img, t, spec):
 
 
 def card_image(spec, t, p):
-    w, h = spec.get("w", 900), spec.get("h", 1060)
-    frame, inner, off = card_frame(w, h)
+    w, h = int(spec.get("w", 900) * SS), int(spec.get("h", 1060) * SS)
+    frame, inner, off = card_frame(w, h, int(46 * SS), int(10 * SS), int(70 * SS))
     src = load_rgb(spec["img"])
     sh, sw = src.shape[:2]
     zoom = path(spec.get("zoom", [1.0, 1.08]), p)
@@ -302,7 +306,8 @@ def headline_layout(text, size, maxw):
 def headline_image(text, t, size=98, maxw=920):
     lines = headline_layout(text, size, maxw)
     lh = int(size * 1.24)
-    out = np.zeros((lh * len(lines) + 70, maxw + 40, 4), np.float32)
+    u = size / 98.0
+    out = np.zeros((lh * len(lines) + int(70 * u), maxw + int(40 * u), 4), np.float32)
     k = 0
     for li, line in enumerate(lines):
         top = li * lh
@@ -335,17 +340,17 @@ def headline_image(text, t, size=98, maxw=920):
         if q <= 0:
             continue
         yb = li * lh + int(size * 1.17)
-        n = max(6, int((xb - xa) / 34))
-        pts = [(xa + (xb - xa) * i / n, yb + (8 if i % 2 else -8)) for i in range(n + 1)]
+        n = max(6, int((xb - xa) / (34 * u)))
+        pts = [(xa + (xb - xa) * i / n, yb + (8 * u if i % 2 else -8 * u)) for i in range(n + 1)]
         fine = []
         for i in range(n):
             for s in np.linspace(0, 1, 8, endpoint=False):
                 (xA, yA), (xB, yB) = pts[i], pts[i + 1]
-                xm, ym = (xA + xB) / 2, (yA + yB) / 2 + (6 if i % 2 else -6)
+                xm, ym = (xA + xB) / 2, (yA + yB) / 2 + (6 * u if i % 2 else -6 * u)
                 fine.append(((1 - s) ** 2 * xA + 2 * (1 - s) * s * xm + s * s * xB, (1 - s) ** 2 * yA + 2 * (1 - s) * s * ym + s * s * yB))
         fine = fine[: max(2, int(len(fine) * q))]
         m = np.zeros(out.shape[:2], np.uint8)
-        cv2.polylines(m, [np.array(fine, np.int32)], False, 255, 11, cv2.LINE_AA)
+        cv2.polylines(m, [np.array(fine, np.int32)], False, 255, int(round(11 * u)), cv2.LINE_AA)
         a = m.astype(np.float32)[..., None] / 255
         out[..., :3] = out[..., :3] * (1 - a) + np.array(YELLOW, np.float32) / 255 * a
         out[..., 3:4] = np.maximum(out[..., 3:4], a)
@@ -380,26 +385,28 @@ def draw_icon(img, kind, cx, cy, r):
 
 
 @lru_cache(maxsize=None)
-def pill_img(text, icon):
-    f = font(FONT_PILL, 42)
+def pill_img(text, icon, ss=1.0):
+    f = font(FONT_PILL, int(round(42 * ss)))
     tw = int(f.getlength(text))
-    h, chip, pad = 100, 72, 70
-    w = 14 + chip + 22 + tw + 40
+    h, chip, pad = int(100 * ss), int(72 * ss), int(70 * ss)
+    g1, g2, g3 = int(14 * ss), int(22 * ss), int(40 * ss)
+    w = g1 + chip + g2 + tw + g3
     im = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), (0, 0, 0, 0))
     arr = np.zeros((h + 2 * pad, w + 2 * pad, 4), np.float32)
     sh = np.zeros(arr.shape[:2], np.float32)
-    cv2.rectangle(sh, (pad + h // 2, pad + 18), (pad + w - h // 2, pad + h + 18), 1.0, -1)
-    cv2.circle(sh, (pad + h // 2, pad + h // 2 + 18), h // 2, 1.0, -1)
-    cv2.circle(sh, (pad + w - h // 2, pad + h // 2 + 18), h // 2, 1.0, -1)
+    o = int(18 * ss)
+    cv2.rectangle(sh, (pad + h // 2, pad + o), (pad + w - h // 2, pad + h + o), 1.0, -1)
+    cv2.circle(sh, (pad + h // 2, pad + h // 2 + o), h // 2, 1.0, -1)
+    cv2.circle(sh, (pad + w - h // 2, pad + h // 2 + o), h // 2, 1.0, -1)
     arr[..., :3] = NAVY
-    arr[..., 3] = cv2.GaussianBlur(sh, (0, 0), 18) * 0.3
+    arr[..., 3] = cv2.GaussianBlur(sh, (0, 0), 18 * ss) * 0.3
     d = ImageDraw.Draw(im)
     d.rounded_rectangle((pad, pad, pad + w, pad + h), radius=h // 2, fill=(255, 255, 255, 255))
-    d.ellipse((pad + 14, pad + 14, pad + 14 + chip, pad + 14 + chip), fill=(22, 92, 255, 255))
-    d.text((pad + 14 + chip + 22, pad + h / 2), text, font=f, fill=INK + (255,), anchor="lm")
+    d.ellipse((pad + g1, pad + g1, pad + g1 + chip, pad + g1 + chip), fill=(22, 92, 255, 255))
+    d.text((pad + g1 + chip + g2, pad + h / 2), text, font=f, fill=INK + (255,), anchor="lm")
     top = np.asarray(im, np.float32) / 255
     icon_layer = np.zeros(top.shape[:2] + (3,), np.uint8)
-    draw_icon(icon_layer, icon, pad + 14 + chip // 2, pad + 14 + chip // 2, chip)
+    draw_icon(icon_layer, icon, pad + g1 + chip // 2, pad + g1 + chip // 2, chip)
     ic = icon_layer.astype(np.float32)[..., :1] / 255
     top[..., :3] = top[..., :3] * (1 - ic) + ic
     a = top[..., 3:4]
@@ -444,7 +451,7 @@ def silk(t, yaw, pitch, roll, z):
     col = col + (light - base) * 0.55 * (np.clip((f - 0.7) / 0.3, 0, 1) ** 2.2)[..., None]
     vig = 1 - 0.28 * np.clip(np.sqrt((xx / gw - 0.5) ** 2 + (yy / gh - 0.5) ** 2) * 1.6 - 0.25, 0, 1)
     col *= vig[..., None]
-    return cv2.resize(col, (W, H), interpolation=cv2.INTER_LINEAR)
+    return cv2.resize(col, (OW, OH), interpolation=cv2.INTER_LINEAR)
 
 
 # ------------------------------------------------------------------ timeline and camera
@@ -536,16 +543,16 @@ def scene_layers(s, t):
         if e > 0:
             dz = c.get("dz", 260)
             pos, k = place(s, c.get("x", 540), c.get("y", 1120) + (1 - e) * 120, dz)
-            sc = k * (0.9 + 0.1 * e)
+            sc = k * (0.9 + 0.1 * e) / SS
             hh, ww = img.shape[:2]
             ry = c.get("ry", 6 * s["orbit"]) + (1 - e) * 22
             fl = math.sin(t * 1.2 + seed) * 1.2
             L.append((img, pos, (fl, ry, c.get("rz", 0)), sc, sc, (ww / 2, hh / 2), e))
 
     if s.get("head"):
-        img = headline_image(s["head"], rt - 0.15)
+        img = headline_image(s["head"], rt - 0.15, size=int(round(98 * SS)), maxw=int(920 * SS))
         pos, k = place(s, 80, s.get("head_y", 150), -120)
-        L.append((img, pos, (0, 0, 0), k, k, (0, 0), 1.0))
+        L.append((img, pos, (0, 0, 0), k / SS, k / SS, (0, 0), 1.0))
 
     for j, ch in enumerate(s.get("chars", [])):
         t_in = ch.get("t_in", 0.35 + 0.25 * j)
@@ -589,11 +596,11 @@ def scene_layers(s, t):
         lt = rt - pl.get("t_in", 0.9 + 0.35 * j)
         if lt <= 0:
             continue
-        img, anc = pill_img(pl["text"], pl.get("icon", "arrow"))
+        img, anc = pill_img(pl["text"], pl.get("icon", "arrow"), SS)
         pop = out_back(lt / 0.45)
         fy = 10 * math.sin(t * 1.5 + j * 2 + seed)
         pos, k = place(s, pl["x"], pl["y"] + fy, pl.get("dz", -240))
-        L.append((img, pos, (0, 0, 2.5 * math.sin(t * 1.1 + j + seed)), k * pop, k * pop, anc, clamp(lt / 0.22)))
+        L.append((img, pos, (0, 0, 2.5 * math.sin(t * 1.1 + j + seed)), k * pop / SS, k * pop / SS, anc, clamp(lt / 0.22)))
 
     rng = np.random.default_rng(seed)
     for j in range(s.get("sparkles", 5)):
@@ -605,10 +612,11 @@ def scene_layers(s, t):
         lt = rt - 0.8 - 0.1 * j
         if lt <= 0:
             continue
-        img = sparkle_img(sz, col)
+        szs = int(sz * SS)
+        img = sparkle_img(szs, col)
         pos, k = place(s, x, y, dz)
-        sc = k * tw * out_back(lt / 0.4)
-        L.append((img, pos, (0, 0, t * 25 + j * 40), sc, sc, (sz, sz), clamp(tw * 1.3)))
+        sc = k * tw * out_back(lt / 0.4) / SS
+        L.append((img, pos, (0, 0, t * 25 + j * 40), sc, sc, (szs, szs), clamp(tw * 1.3)))
     return L
 
 
@@ -639,7 +647,7 @@ def frame_at(t):
     s = scene_at(scenes, t)
     flying = s["i"] + 1 < len(scenes) and t > s["end"] - FLIGHT * 0.85 and t < s["end"] - FLIGHT * 0.1
     if flying:  # motion blur on the whoosh: average sub-frames across a half-frame shutter
-        img = sum(render_frame(t + d) for d in (-1 / 120, 0, 1 / 120)) / 3
+        img = sum(render_frame(t + d) for d in (-0.25 / FPS, 0, 0.25 / FPS)) / 3
     else:
         img = render_frame(t)
     return np.clip(img * 255, 0, 255).astype(np.uint8)
@@ -671,8 +679,8 @@ def main():
         return
     total = PLAN[1]
     n = int(total * FPS)
-    silent = out / "_saas_silent.mp4"
-    ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+    silent = out / f"_saas_silent_{OW}x{OH}_{FPS}.mp4"
+    ff = subprocess.Popen(["ffmpeg", "-loglevel", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{OW}x{OH}",
                            "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
                            "-pix_fmt", "yuv420p", str(silent)], stdin=subprocess.PIPE)
     with Pool(4, initializer=init, initargs=(name,)) as pool:
@@ -682,7 +690,7 @@ def main():
                 print(f"frame {k}/{n}", flush=True)
     ff.stdin.close()
     ff.wait()
-    final = out / f"{name}_saas_v01.mp4"
+    final = out / f"{name}_saas_{OW}x{OH}_{FPS}fps.mp4"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(silent), "-i",
                     str(STORY / "05_ANIMATION" / "voiceover" / "narration.wav"), "-filter_complex", "[1:a]apad[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{n / FPS:.3f}",
