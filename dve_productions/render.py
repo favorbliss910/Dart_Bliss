@@ -251,6 +251,12 @@ def render_shot(shot, t, dur):
         x = lerp_v(L.get("x", 540), p, "linear" if L.get("walk") else "smooth")
         y = lerp_v(L.get("y", 1800), p, "smooth")
         rot = 0.0
+        if L.get("keys"):  # [[frac, x, y, rot], ...] eased between keys
+            ks = L["keys"]
+            j = max(0, min(len(ks) - 2, next((n for n in range(len(ks) - 1) if p < ks[n + 1][0]), len(ks) - 2)))
+            k0, k1 = ks[j], ks[j + 1]
+            e = ease((p - k0[0]) / max(1e-6, k1[0] - k0[0]), "smooth")
+            x, y, rot = lerp(k0[1], k1[1], e), lerp(k0[2], k1[2], e), lerp(k0[3], k1[3], e)
         if L.get("arc"):  # leap: parabola between x endpoints
             a = ease(min(1, (t - t_in) / L["arc"]["time"]), "linear")
             x = lerp(L["arc"]["x"][0], L["arc"]["x"][1], a)

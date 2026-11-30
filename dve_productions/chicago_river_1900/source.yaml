@@ -114,6 +114,7 @@ assets:
       wool trousers, polished brown leather shoes and a brass pocket-watch chain. He holds a rolled engineering plan
       under one arm. Key colour background: solid cobalt blue. {CHAR_FMT} {STYLE} {NEG}
   - id: CHAR-202
+    status: "APPROVED / v01"
     category: human
     role: Sarcastic alderman
     description: Comic sceptic who delivers the 'teach the lake to dance' line.
@@ -154,6 +155,7 @@ assets:
       battered brown slouch hat, a faded blue work shirt, a worn leather vest, canvas trousers and heavy boots. He
       rests a pickaxe on his shoulder. Key colour background: solid violet. {CHAR_FMT} {STYLE} {NEG}
   - id: CHAR-205
+    status: "APPROVED / v01"
     category: human
     role: St. Louis citizen (outraged, and the tiny man with the cup)
     description: Comic everyman of St. Louis; appears in person and inside the faucet cartoon.
@@ -299,6 +301,7 @@ assets:
       wood, deep red drapes, a long counsel table at the front, high windows with dusty shafts of light, brass
       railings. Dignified, slightly theatrical, no people, no readable text or seals. {PLATE_FMT} {STYLE} {NEG}
   - id: LOC-207
+    status: "APPROVED / v01"
     category: location
     role: Canal control gate at dawn, January 1900
     view: PLATE
@@ -321,6 +324,7 @@ assets:
       {PLATE_FMT} {STYLE} {NEG}
   # ---------------- props, diagrams, effects ----------------
   - id: PROP-208
+    status: "APPROVED / v01"
     category: prop
     role: Pancake-flat city (visual gag for S10)
     view: PLATE
@@ -375,6 +379,7 @@ assets:
       as if carried in a hurry. No text, only blank lines. Key colour background: solid leaf green. {PROP_FMT} {STYLE}
       {NEG}
   - id: PROP-206
+    status: "APPROVED / v01"
     category: prop
     role: The stick / twig (recurring)
     identity_lock: "Short forked brown twig with one small green leaf; optional two tiny dot eyes for close-ups; floats flat."

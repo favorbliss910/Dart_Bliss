@@ -7,6 +7,8 @@ shots:
     plate: LOC-201
     cam: { zoom: [1.35, 1.08], pan: [[0, 120], [0, 0]], roll: [-5, 0] }
     streaks: { y: [1250, 1850], dir: 1, reverse_at: 0.75, speed: 70 }
+    layers:
+      - { asset: PROP-206, x: [470, 560], y: 1520, w: 320, anchor: center, shadow: false, t_in: 0.4 }
 
   - scene: CHI-S02
     plate: LOC-201
@@ -26,10 +28,12 @@ shots:
     layers:
       - { asset: CHAR-208, x: 330, y: 1640, h: 620, t_in: 0.3 }
 
-  # Council chamber: the engineer (CHAR-201) and alderman (CHAR-202) are not generated yet, so the room plays empty.
+  # Council chamber: the engineer (CHAR-201) is not generated yet; the alderman is in.
   - scene: CHI-S05
     plate: LOC-204
     cam: { zoom: [1.12, 1.05], pan: [[-140, 0], [120, 0]], roll: [3, -2] }
+    layers:
+      - { asset: CHAR-202, x: 760, y: 1880, h: 1000, t_in: 0.4, k: 1.1 }
 
   - scene: CHI-S06
     plate: LOC-204
@@ -42,26 +46,29 @@ shots:
     cam: { zoom: 1.45, pan: [-60, 260] }
     layers:
       - { asset: PROP-201, x: 505, y: 1080, w: 330, anchor: center, shadow: false, pop: false }
+      - { asset: CHAR-202, x: 287, y: 1868, h: 790, pop: false }
 
   - scene: CHI-S08
     plate: LOC-204
     cam: { zoom: [1.3, 1.15], pan: [[60, 0], [0, 0]] }
     shake: 6
+    layers:
+      - { asset: CHAR-202, x: 560, y: 1880, h: 950, pop: false }
 
   - scene: CHI-S09
     plate: LOC-204
     cam: { zoom: [1.15, 1.3], pan: [[0, 0], [-200, -100]] }
 
-  # Pancake-flat city: no dedicated art yet; a level, wide drift over the river city.
   - scene: CHI-S10
-    plate: LOC-201
-    cam: { zoom: 1.12, pan: [[-160, -200], [160, -200]] }
+    plate: PROP-208
+    cam: { zoom: [1.0, 1.15], pan: [[-120, 0], [120, 60]] }
 
-  # The stick (PROP-206) is not generated yet: a slow overhead drift on the still water.
   - scene: CHI-S11
     plate: LOC-201
     cam: { zoom: [1.7, 1.8], pan: [[0, 700], [0, 700]] }
     streaks: { y: [0, 1920], dir: 1, speed: 12, alpha: 0.3, count: 10 }
+    layers:
+      - { asset: PROP-206, x: [520, 560], y: 1772, w: 400, anchor: center, shadow: false, t_in: 0.3 }
 
   - scene: CHI-S12
     plate: LOC-203
@@ -84,11 +91,12 @@ shots:
     plate: LOC-205
     cam: { zoom: [1.4, 1.1], pan: [[-200, -500], [0, 150]] }
 
-  # St. Louis citizen (CHAR-205) not generated yet.
   - scene: CHI-S15
     plate: LOC-205
     cam: { zoom: [1.1, 1.35], pan: [[0, 150], [200, 300]] }
     shake: 8
+    layers:
+      - { asset: CHAR-205, x: 640, y: 1930, h: 940, t_in: 0.1 }
 
   - scene: CHI-S16
     plate: LOC-206
@@ -115,21 +123,20 @@ shots:
     layers:
       - { asset: CHAR-203, x: 540, y: 1900, h: 1150, pop: false }
 
-  # Gate plate (LOC-207) not generated yet: the canal cut in a cold dawn grade with snow.
   - scene: CHI-S19
-    plate: LOC-203
-    tint: cold
+    plate: LOC-207
     snow: true
-    cam: { zoom: [1.35, 1.15], pan: [[0, -200], [0, 0]] }
+    cam: { zoom: [1.25, 1.1], pan: [[0, -150], [0, 0]] }
     layers:
-      - { asset: CHAR-207, x: 540, y: 1880, h: 1180, t_in: 0.2 }
+      - { asset: CHAR-207, x: 390, y: 1900, h: 950, t_in: 0.2 }
 
-  # Twig (PROP-206) not generated yet: the water itself stops and turns.
+  # The twig drifts, stops, turns around and drifts the wrong way.
   - scene: CHI-S20
-    plate: LOC-201
-    tint: cold
-    cam: { zoom: [1.8, 1.85], pan: [[0, 700], [-40, 700]] }
-    streaks: { y: [0, 1920], dir: 1, reverse_at: 0.55, speed: 90, alpha: 0.6, count: 18 }
+    plate: LOC-207
+    cam: { zoom: 1.6, pan: [0, 600] }
+    streaks: { y: [0, 1920], dir: 1, reverse_at: 0.55, speed: 90, alpha: 0.5, count: 16 }
+    layers:
+      - { asset: PROP-206, keys: [[0, 390, 1772, 0], [0.4, 640, 1772, 0], [0.62, 640, 1772, 180], [1.0, 370, 1772, 180]], w: 375, anchor: center, shadow: false, pop: false }
 
   - scene: CHI-S21
     plate: LOC-201

@@ -15,7 +15,7 @@ Still to make: **27 of 27**.
 > In nineteen hundred, Chicago made a river run backwards, and the whole country called it insane.
 
 - **Save as:** `CHI_S01_KEY_v01.png`
-- **Attach first:** `CHI_LOC201_PLATE_v01.png`
+- **Attach first:** `CHI_LOC201_PLATE_v01.png`, `CHI_PROP206_FRONT_v01.png`
 - **Shows:** High wide view down the river bend; river fills the lower two thirds; tiny stick in the centre water.
 
 ```text
@@ -63,7 +63,7 @@ Generate an image: A quiet 1890s Chicago street of brick row houses near a murky
 > So the city does what any sane person would do. It hires engineers and tells them to fix it.
 
 - **Save as:** `CHI_S05_KEY_v01.png`
-- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_PROP201_FRONT_v01.png`
+- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR202_FRONT_v01.png`, `CHI_PROP201_FRONT_v01.png`
 - **Shows:** Wide chamber; CHAR-201 entering from left with the rolled plan; CHAR-202 seated front row, arms folded.
 
 ```text
@@ -87,7 +87,7 @@ Generate an image: Medium shot in a wood-panelled 1890s council chamber: a tall 
 > The room goes quiet.
 
 - **Save as:** `CHI_S07_KEY_v01.png`
-- **Attach first:** `CHI_LOC204_PLATE_v01.png`
+- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR202_FRONT_v01.png`
 - **Shows:** Medium two-shot with empty space between them; alderman foreground left, engineer background right.
 
 ```text
@@ -99,7 +99,7 @@ Generate an image: A comic pause in a wood-panelled 1890s council chamber: in th
 > Then an alderman goes, "Sure. And next week, we'll teach the lake to dance." Everybody laughs.
 
 - **Save as:** `CHI_S08_KEY_v01.png`
-- **Attach first:** `CHI_LOC204_PLATE_v01.png`
+- **Attach first:** `CHI_LOC204_PLATE_v01.png`, `CHI_CHAR202_FRONT_v01.png`
 - **Shows:** Medium close-up on CHAR-202 smirking; a small inset thought-bubble of a lake wave in a top hat doing a jig.
 
 ```text
@@ -123,7 +123,7 @@ Generate an image: Close-up portrait of a tall lean engineer with an elongated r
 > Now, here's the funny thing nobody mentions. Chicago is flat. Pancake flat.
 
 - **Save as:** `CHI_S10_KEY_v01.png`
-- **Attach first:** nothing (no approved references in this shot yet)
+- **Attach first:** `CHI_PROP208_PLATE_v01.png`
 - **Shows:** Miniature 1890s Chicago skyline sitting on top of a giant golden pancake on a plate; level horizon.
 
 ```text
@@ -135,7 +135,7 @@ Generate an image: A playful visual metaphor: a miniature 1890s Chicago with bri
 > On a calm day, the river barely moves at all. A stick dropped in the water just sits there, thinking about its life.
 
 - **Save as:** `CHI_S11_KEY_v01.png`
-- **Attach first:** `CHI_LOC201_PLATE_v01.png`
+- **Attach first:** `CHI_LOC201_PLATE_v01.png`, `CHI_PROP206_FRONT_v01.png`
 - **Shows:** Top-down close-up on murky water; PROP-206 centred with its tiny eyes, a small thought bubble with a question mark.
 
 ```text
@@ -183,7 +183,7 @@ Generate an image: A simple illustrated parchment-style map of the state of Illi
 > St. Louis loses it. "Chicago is going to flush its toilet on our heads!"
 
 - **Save as:** `CHI_S15_KEY_v01.png`
-- **Attach first:** `CHI_LOC205_PLATE_v01.png`
+- **Attach first:** `CHI_LOC205_PLATE_v01.png`, `CHI_CHAR205_FRONT_v01.png`
 - **Shows:** CHAR-205 centre, shouting upward and shaking a fist; steamboats and levee behind.
 
 ```text
@@ -207,7 +207,7 @@ Generate an image: A very tall thin lawyer in a black frock coat, striped trouse
 > A cartoon shows a giant faucet labeled Chicago, and a tiny man in St. Louis holding a cup.
 
 - **Save as:** `CHI_S17_KEY_v01.png`
-- **Attach first:** `CHI_CART202_FRONT_v01.png`
+- **Attach first:** `CHI_CHAR205_FRONT_v01.png`, `CHI_CART202_FRONT_v01.png`
 - **Shows:** Newspaper fills frame; CART-202 panel centred.
 
 ```text
@@ -231,7 +231,7 @@ Generate an image: A vertical split composition: in the top half a tall thin law
 > Then, one cold January morning, with a court order on the way, the engineers quietly lift the last gate.
 
 - **Save as:** `CHI_S19_KEY_v01.png`
-- **Attach first:** `CHI_CHAR207_FRONT_v01.png`
+- **Attach first:** `CHI_LOC207_PLATE_v01.png`, `CHI_CHAR207_FRONT_v01.png`
 - **Shows:** Wide shot of the gate; CHAR-207 at the wheel left; CHAR-201 watching with pocket watch; a tiny rider with papers far on the road.
 
 ```text
@@ -243,7 +243,7 @@ Generate an image: At a snowy canal control gate at dawn in January 1900, a youn
 > Nothing happens. Then the water slows. A twig stops. Then it turns, and drifts the wrong way.
 
 - **Save as:** `CHI_S20_KEY_v01.png`
-- **Attach first:** nothing (no approved references in this shot yet)
+- **Attach first:** `CHI_LOC207_PLATE_v01.png`, `CHI_PROP206_FRONT_v01.png`
 - **Shows:** Top-down on water by the gate; PROP-206 centre with a thin ice edge.
 
 ```text

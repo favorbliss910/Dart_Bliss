@@ -35,7 +35,7 @@
       "wardrobe_lock": "Brown bowler hat, mustard-and-brown checked waistcoat, dark frock coat, gold watch fob, black boots.",
       "reference": "CHI_CHAR202_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S05",
         "CHI-S07",
@@ -83,7 +83,7 @@
       "wardrobe_lock": "Brown three-piece suit slightly too small, white collar, red bow tie, straw boater hat; signature prop: tin drinking cup.",
       "reference": "CHI_CHAR205_FRONT_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S15",
         "CHI-S17"
@@ -277,7 +277,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_LOC207_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S19",
         "CHI-S20"
@@ -310,7 +310,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_PROP208_PLATE_v01.png",
       "allowed_changes": "Pose, expression, camera, lighting; no design changes unless requested.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S10"
       ],
@@ -405,7 +405,7 @@
       "wardrobe_lock": null,
       "reference": "CHI_PROP206_FRONT_v01.png",
       "allowed_changes": "With or without the tiny eyes; rotation on the water. Shape and leaf never change.",
-      "status": "PROPOSED / v01 - awaiting approval",
+      "status": "APPROVED / v01",
       "used_in": [
         "CHI-S01",
         "CHI-S11",
