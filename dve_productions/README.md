@@ -49,6 +49,32 @@ python3 build.py salad_oil_1963
 The build fails if the scene excerpts, joined in order, don't reproduce `01_SCRIPT/script.txt` word for word, or if a
 scene references an asset ID that doesn't exist. Edit `source.yaml` and rebuild. Never edit `PRODUCTION.md` directly.
 
+## Voiceover (free, local)
+
+`voiceover.py` narrates a story with [Chatterbox](https://github.com/resemble-ai/chatterbox), an MIT-licensed
+model that runs on your own machine at no cost. It makes one clip per scene, joins them with pauses (longer at
+chapter changes, to leave room for the camera fly-through) and writes real timecodes that `build.py` merges into
+`records.json` and `PRODUCTION.md`.
+
+```bash
+pip install chatterbox-tts "setuptools<81" pyyaml
+```
+
+```bash
+HF_HUB_DISABLE_XET=1 python3 voiceover.py chicago_river_1900 --style expressive
+```
+
+```bash
+python3 build.py chicago_river_1900
+```
+
+- **Output:** `<story>/05_ANIMATION/voiceover/` (`<SCENE_ID>.wav`, `narration.wav`, `narration.mp3`, `timings.json`).
+- **Voice:** the built-in voice by default. Add `--voice my_voice.wav` (about 10 s of clean speech) to narrate in
+  another voice. Only use your own voice or one you have permission to use.
+- **Speed:** about 4-5 s of processing per second of audio on a 4-core CPU, and much faster on an NVIDIA GPU.
+- **Watermark:** Chatterbox adds an inaudible watermark that marks the audio as AI-generated.
+- **If you edit a scene's narration:** regenerate the voiceover, then rebuild.
+
 ## Workflow per story (style bible p. 2)
 
 1. **Analyse.** Read section 1 and resolve every row marked *NEEDS RESEARCH*, *Unverified* or *Simplified* before
@@ -78,7 +104,7 @@ off-plane props, `RGBA_8888` surfaces, the 8-worker pool piped into FFmpeg, and 
 | Layer art | Vector drawing callbacks | Keyed PNG illustrations drawn with `canvas.drawImage` through the same matrix. Generate them at about 2x display size (characters about 2000 px tall) and sample with linear filtering and mipmaps so edges stay clean in perspective. |
 | Background | Procedural blue silk | The scene's location plate (`LOC-*`) as the farthest layer of each chapter. Generate plates with extra bleed, because the camera orbits. |
 | Length | 15 s, 4 scenes | About 3 min, 26-27 scenes in 6-7 chapters (z = 0, 3000, 6000 ...). The KEYS table is built from voiceover timecodes. |
-| Audio | None | Narrated. Render silent, then mux: `ffmpeg -i video.mp4 -i vo.wav -c:v copy -c:a aac -shortest out.mp4`. |
+| Audio | None | Narrated. Render silent, then mux: `ffmpeg -i video.mp4 -i <story>/05_ANIMATION/voiceover/narration.wav -c:v copy -c:a aac -shortest out.mp4`. |
 | Text | Headline plus yellow accent word | No generated text in the art. Add labels, numbers and captions as editor overlays. The guide's masked word-rise and squiggle underline work well for chapter titles. |
 | Character motion | One cut-out with breathe and sway | Same breathe and sway "constant life", plus simple rigs (separate head, arms, mouth shapes) for the gestures listed in each scene. Ask Gemini for rigging parts per style bible p. 15. |
 | Render time | About 4 min | Roughly 45-60 min per story at 60 fps (about 10,800 frames). 30 fps halves that if you need to. |

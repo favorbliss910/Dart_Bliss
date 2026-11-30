@@ -135,6 +135,10 @@ def build(folder: Path):
         view = a.get("view", view)
         return f"{prefix}_{aid.replace('-', '')}_{view}_v01.png"
 
+    vo_path = folder / "05_ANIMATION" / "voiceover" / "timings.json"
+    vo = json.loads(vo_path.read_text()) if vo_path.exists() else None
+    vo_times = {x["scene_id"]: x for x in vo["scenes"]} if vo else {}
+
     records = []
     for s in src["scenes"]:
         ids = [x for x in [s["location_id"]] + s["character_ids"] + s["prop_ids"] if x]
@@ -142,8 +146,8 @@ def build(folder: Path):
         rec = {
             "scene_id": s["scene_id"],
             "narration_excerpt": s["narration_excerpt"],
-            "timecode_in": None,
-            "timecode_out": None,
+            "timecode_in": vo_times.get(s["scene_id"], {}).get("timecode_in"),
+            "timecode_out": vo_times.get(s["scene_id"], {}).get("timecode_out"),
             "est_duration_s_unverified": round(max(1.5, words / WORDS_PER_SECOND), 1),
             "scene_type": s["scene_type"],
             "era": story["era"],
@@ -188,12 +192,13 @@ def build(folder: Path):
 
     # ---- markdown ---------------------------------------------------------
     an, ad = src["analysis"], src["art_direction"]
-    total_est = sum(r["est_duration_s_unverified"] for r in records)
+    total_est = vo["total_s"] if vo else sum(r["est_duration_s_unverified"] for r in records)
     L = []
     L.append(f"# {story['title']}\n")
     L.append(f"**Dynamic Visual Engine production package** · style `DVE-INK-01` · story prefix `{prefix}` · "
              f"{len(records)} scenes · {len(assets)} assets · narration ≈ {len(norm(script).split())} words "
-             f"(≈ {total_est/60:.1f} min at a typical pace; real timing comes from the voiceover).\n")
+             + (f"(voiceover: {total_est:.1f} s, {vo['engine']} {vo['style']}; `05_ANIMATION/voiceover/`).\n" if vo else
+                f"(≈ {total_est/60:.1f} min at a typical pace; real timing comes from the voiceover).\n"))
     L.append("> Generated from `source.yaml` by `../build.py`. Edit the YAML, then rebuild; do not hand-edit this file.\n")
 
     L.append("## 1. Script analysis and uncertainties\n")
@@ -267,8 +272,11 @@ def build(folder: Path):
                     for c in src["chapters"]]))
     L.append("")
     for r in records:
-        L.append(f"**{r['scene_id']}** · duration `[TIMECODES FROM VO]` (rough estimate {r['est_duration_s_unverified']} s) · "
-                 f"chapter {r['engine_chapter']} (z = {r['engine_chapter_z']})")
+        if r["timecode_in"] is not None:
+            when = f"`{r['timecode_in']:.2f}–{r['timecode_out']:.2f} s` ({r['timecode_out'] - r['timecode_in']:.1f} s)"
+        else:
+            when = f"duration `[TIMECODES FROM VO]` (rough estimate {r['est_duration_s_unverified']} s)"
+        L.append(f"**{r['scene_id']}** · {when} · chapter {r['engine_chapter']} (z = {r['engine_chapter_z']})")
         L.append(f"- *Action:* {r['animation_action']}")
         L.append(f"- *Camera:* {r['camera_motion']}")
         L.append(f"- *Transition:* {r['transition']}")
@@ -285,8 +293,10 @@ def build(folder: Path):
              "[FAILED ATTRIBUTE]. Keep the identity, era, wardrobe, palette, composition and every other approved detail "
              f"unchanged. {STYLE} {NEG}\n```\n")
     L.append("**Unresolved limitations.** No images were generated in this session because Gemini is not connected. "
-             "Every asset is a proposal until you generate and approve it. Timecodes are `null` until the voiceover is "
-             "recorded. The fact-check rows in section 1 still need to be checked against sources.\n")
+             "Every asset is a proposal until you generate and approve it. "
+             + ("Timecodes come from the generated voiceover; regenerate it if the narration changes. " if vo else
+                "Timecodes are `null` until the voiceover is recorded. ")
+             + "The fact-check rows in section 1 still need to be checked against sources.\n")
 
     (folder / "PRODUCTION.md").write_text("\n".join(L))
     unused = [k for k, v in used_in.items() if not v]
